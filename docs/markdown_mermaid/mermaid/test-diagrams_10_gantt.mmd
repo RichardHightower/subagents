@@ -1,0 +1,20 @@
+gantt
+    title Project Development Timeline
+    dateFormat YYYY-MM-DD
+    section Planning
+    Requirements Analysis   :a1, 2024-01-01, 10d
+    Design Phase           :a2, after a1, 15d
+    
+    section Development
+    Backend Development    :b1, after a2, 30d
+    Frontend Development   :b2, after a2, 25d
+    Integration           :b3, after b1, 10d
+    
+    section Testing
+    Unit Testing          :c1, after b2, 5d
+    Integration Testing   :c2, after b3, 7d
+    UAT                  :c3, after c2, 5d
+    
+    section Deployment
+    Production Deploy     :d1, after c3, 2d
+    Monitoring Setup     :d2, after d1, 3d

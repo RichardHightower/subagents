@@ -1,0 +1,54 @@
+2025-09-10 10:00:16,170 - INFO - ============================================================
+2025-09-10 10:00:16,170 - INFO - PHASE 3: IMAGE GENERATION
+2025-09-10 10:00:16,170 - INFO - ============================================================
+2025-09-10 10:00:16,170 - INFO - Loaded manifest with 14 diagrams
+2025-09-10 10:00:16,170 - INFO - Processing diagram 1: docs/markdown_mermaid/test-diagrams_01_diagram.mmd
+2025-09-10 10:00:16,170 - INFO - Executing command: mmdc -i docs/markdown_mermaid/test-diagrams_01_diagram.mmd -o docs/markdown_mermaid/test-diagrams_01_diagram.png -w 800 -H 1200 --theme default --backgroundColor white
+2025-09-10 10:00:18,580 - INFO - ✓ Generated: docs/markdown_mermaid/test-diagrams_01_diagram.png (size: 13761 bytes)
+2025-09-10 10:00:18,581 - INFO - Processing diagram 2: docs/markdown_mermaid/test-diagrams_02_diagram.mmd
+2025-09-10 10:00:18,581 - INFO - Executing command: mmdc -i docs/markdown_mermaid/test-diagrams_02_diagram.mmd -o docs/markdown_mermaid/test-diagrams_02_diagram.png -w 800 -H 1200 --theme default --backgroundColor white
+2025-09-10 10:00:20,050 - INFO - ✓ Generated: docs/markdown_mermaid/test-diagrams_02_diagram.png (size: 26878 bytes)
+2025-09-10 10:00:20,050 - INFO - Processing diagram 3: docs/markdown_mermaid/test-diagrams_03_diagram.mmd
+2025-09-10 10:00:20,050 - INFO - Executing command: mmdc -i docs/markdown_mermaid/test-diagrams_03_diagram.mmd -o docs/markdown_mermaid/test-diagrams_03_diagram.png -w 800 -H 1200 --theme default --backgroundColor white
+2025-09-10 10:00:21,563 - INFO - ✓ Generated: docs/markdown_mermaid/test-diagrams_03_diagram.png (size: 17557 bytes)
+2025-09-10 10:00:21,564 - INFO - Processing diagram 4: docs/markdown_mermaid/test-diagrams_04_diagram.mmd
+2025-09-10 10:00:21,564 - INFO - Executing command: mmdc -i docs/markdown_mermaid/test-diagrams_04_diagram.mmd -o docs/markdown_mermaid/test-diagrams_04_diagram.png -w 800 -H 1200 --theme default --backgroundColor white
+2025-09-10 10:00:23,014 - INFO - ✓ Generated: docs/markdown_mermaid/test-diagrams_04_diagram.png (size: 51323 bytes)
+2025-09-10 10:00:23,014 - INFO - Processing diagram 5: docs/markdown_mermaid/test-diagrams_05_diagram.mmd
+2025-09-10 10:00:23,014 - INFO - Executing command: mmdc -i docs/markdown_mermaid/test-diagrams_05_diagram.mmd -o docs/markdown_mermaid/test-diagrams_05_diagram.png -w 800 -H 1200 --theme default --backgroundColor white
+2025-09-10 10:00:24,462 - INFO - ✓ Generated: docs/markdown_mermaid/test-diagrams_05_diagram.png (size: 19916 bytes)
+2025-09-10 10:00:24,462 - INFO - Processing diagram 6: docs/markdown_mermaid/test-diagrams_06_diagram.mmd
+2025-09-10 10:00:24,462 - INFO - Executing command: mmdc -i docs/markdown_mermaid/test-diagrams_06_diagram.mmd -o docs/markdown_mermaid/test-diagrams_06_diagram.png -w 800 -H 1200 --theme default --backgroundColor white
+2025-09-10 10:00:25,912 - INFO - ✓ Generated: docs/markdown_mermaid/test-diagrams_06_diagram.png (size: 39566 bytes)
+2025-09-10 10:00:25,913 - INFO - Processing diagram 7: docs/markdown_mermaid/test-diagrams_07_diagram.mmd
+2025-09-10 10:00:25,913 - INFO - Executing command: mmdc -i docs/markdown_mermaid/test-diagrams_07_diagram.mmd -o docs/markdown_mermaid/test-diagrams_07_diagram.png -w 800 -H 1200 --theme default --backgroundColor white
+2025-09-10 10:00:27,363 - INFO - ✓ Generated: docs/markdown_mermaid/test-diagrams_07_diagram.png (size: 21725 bytes)
+2025-09-10 10:00:27,363 - INFO - Processing diagram 8: docs/markdown_mermaid/test-diagrams_08_diagram.mmd
+2025-09-10 10:00:27,363 - INFO - Executing command: mmdc -i docs/markdown_mermaid/test-diagrams_08_diagram.mmd -o docs/markdown_mermaid/test-diagrams_08_diagram.png -w 800 -H 1200 --theme default --backgroundColor white
+2025-09-10 10:00:28,851 - INFO - ✓ Generated: docs/markdown_mermaid/test-diagrams_08_diagram.png (size: 30570 bytes)
+2025-09-10 10:00:28,851 - INFO - Processing diagram 9: docs/markdown_mermaid/test-diagrams_09_diagram.mmd
+2025-09-10 10:00:28,851 - INFO - Executing command: mmdc -i docs/markdown_mermaid/test-diagrams_09_diagram.mmd -o docs/markdown_mermaid/test-diagrams_09_diagram.png -w 800 -H 1200 --theme default --backgroundColor white
+2025-09-10 10:00:30,344 - INFO - ✓ Generated: docs/markdown_mermaid/test-diagrams_09_diagram.png (size: 37584 bytes)
+2025-09-10 10:00:30,344 - INFO - Processing diagram 10: docs/markdown_mermaid/test-diagrams_10_diagram.mmd
+2025-09-10 10:00:30,344 - INFO - Executing command: mmdc -i docs/markdown_mermaid/test-diagrams_10_diagram.mmd -o docs/markdown_mermaid/test-diagrams_10_diagram.png -w 800 -H 1200 --theme default --backgroundColor white
+2025-09-10 10:00:31,825 - INFO - ✓ Generated: docs/markdown_mermaid/test-diagrams_10_diagram.png (size: 34224 bytes)
+2025-09-10 10:00:31,825 - INFO - Processing diagram 11: docs/markdown_mermaid/test-diagrams_11_diagram.mmd
+2025-09-10 10:00:31,825 - INFO - Executing command: mmdc -i docs/markdown_mermaid/test-diagrams_11_diagram.mmd -o docs/markdown_mermaid/test-diagrams_11_diagram.png -w 800 -H 1200 --theme default --backgroundColor white
+2025-09-10 10:00:33,378 - INFO - ✓ Generated: docs/markdown_mermaid/test-diagrams_11_diagram.png (size: 47240 bytes)
+2025-09-10 10:00:33,378 - INFO - Processing diagram 12: docs/markdown_mermaid/test-diagrams_12_diagram.mmd
+2025-09-10 10:00:33,378 - INFO - Executing command: mmdc -i docs/markdown_mermaid/test-diagrams_12_diagram.mmd -o docs/markdown_mermaid/test-diagrams_12_diagram.png -w 800 -H 1200 --theme default --backgroundColor white
+2025-09-10 10:00:34,861 - INFO - ✓ Generated: docs/markdown_mermaid/test-diagrams_12_diagram.png (size: 29519 bytes)
+2025-09-10 10:00:34,861 - INFO - Processing diagram 13: docs/markdown_mermaid/test-diagrams_13_diagram.mmd
+2025-09-10 10:00:34,861 - INFO - Executing command: mmdc -i docs/markdown_mermaid/test-diagrams_13_diagram.mmd -o docs/markdown_mermaid/test-diagrams_13_diagram.png -w 800 -H 1200 --theme default --backgroundColor white
+2025-09-10 10:00:36,421 - INFO - ✓ Generated: docs/markdown_mermaid/test-diagrams_13_diagram.png (size: 27269 bytes)
+2025-09-10 10:00:36,421 - INFO - Processing diagram 14: docs/markdown_mermaid/test-diagrams_14_diagram.mmd
+2025-09-10 10:00:36,421 - INFO - Executing command: mmdc -i docs/markdown_mermaid/test-diagrams_14_diagram.mmd -o docs/markdown_mermaid/test-diagrams_14_diagram.png -w 800 -H 1200 --theme default --backgroundColor white
+2025-09-10 10:00:37,901 - INFO - ✓ Generated: docs/markdown_mermaid/test-diagrams_14_diagram.png (size: 30606 bytes)
+2025-09-10 10:00:37,902 - INFO - Updated manifest: docs/markdown_mermaid/test-diagrams_manifest.json
+2025-09-10 10:00:37,902 - INFO - ============================================================
+2025-09-10 10:00:37,902 - INFO - IMAGE GENERATION SUMMARY
+2025-09-10 10:00:37,902 - INFO - Total diagrams processed: 14
+2025-09-10 10:00:37,902 - INFO - Successfully generated: 14
+2025-09-10 10:00:37,902 - INFO - Failed: 0
+2025-09-10 10:00:37,902 - INFO - Log file: logs/image_generation_20250910_100016.log
+2025-09-10 10:00:37,902 - INFO - ============================================================

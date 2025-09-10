@@ -1,0 +1,356 @@
+2025-09-10 10:02:22,935 - INFO - ============================================================
+2025-09-10 10:02:22,935 - INFO - PHASE 5: DOCUMENT GENERATION
+2025-09-10 10:02:22,935 - INFO - ============================================================
+2025-09-10 10:02:22,935 - INFO - Input file: docs/markdown_mermaid/test-diagrams.md
+2025-09-10 10:02:22,935 - INFO - Working directory: docs/markdown_mermaid
+2025-09-10 10:02:22,935 - INFO - ----------------------------------------
+2025-09-10 10:02:22,935 - INFO - Generating PDF...
+2025-09-10 10:02:22,935 - INFO - Executing command from docs/markdown_mermaid:
+2025-09-10 10:02:22,935 - INFO -   pandoc test-diagrams.md -o /Users/richardhightower/src/doc-agents/docs/pdf/test-diagrams.pdf --verbose --pdf-engine=xelatex --metadata title=Test Diagrams - Mermaid Showcase --metadata author=Documentation Pipeline --metadata date=2025-09-10 --toc --toc-depth=2
+2025-09-10 10:02:28,017 - INFO - Pandoc verbose output:
+2025-09-10 10:02:28,017 - INFO -   [INFO] Loaded test-diagrams_01_diagram.png from test-diagrams_01_diagram.png
+2025-09-10 10:02:28,018 - INFO -   [INFO] Loaded test-diagrams_02_diagram.png from test-diagrams_02_diagram.png
+2025-09-10 10:02:28,018 - INFO -   [INFO] Loaded test-diagrams_03_diagram.png from test-diagrams_03_diagram.png
+2025-09-10 10:02:28,018 - INFO -   [INFO] Loaded test-diagrams_04_diagram.png from test-diagrams_04_diagram.png
+2025-09-10 10:02:28,018 - INFO -   [INFO] Loaded test-diagrams_05_diagram.png from test-diagrams_05_diagram.png
+2025-09-10 10:02:28,018 - INFO -   [INFO] Loaded test-diagrams_06_diagram.png from test-diagrams_06_diagram.png
+2025-09-10 10:02:28,018 - INFO -   [INFO] Loaded test-diagrams_07_diagram.png from test-diagrams_07_diagram.png
+2025-09-10 10:02:28,018 - INFO -   [INFO] Loaded test-diagrams_08_diagram.png from test-diagrams_08_diagram.png
+2025-09-10 10:02:28,018 - INFO -   [INFO] Loaded test-diagrams_09_diagram.png from test-diagrams_09_diagram.png
+2025-09-10 10:02:28,018 - INFO -   [INFO] Loaded test-diagrams_10_diagram.png from test-diagrams_10_diagram.png
+2025-09-10 10:02:28,018 - INFO -   [INFO] Loaded test-diagrams_11_diagram.png from test-diagrams_11_diagram.png
+2025-09-10 10:02:28,018 - INFO -   [INFO] Loaded test-diagrams_12_diagram.png from test-diagrams_12_diagram.png
+2025-09-10 10:02:28,018 - INFO -   [INFO] Loaded test-diagrams_13_diagram.png from test-diagrams_13_diagram.png
+2025-09-10 10:02:28,018 - INFO -   [INFO] Loaded test-diagrams_14_diagram.png from test-diagrams_14_diagram.png
+2025-09-10 10:02:28,018 - INFO -   [INFO] Extracting /private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/test-diagrams_01_diagram.png...
+2025-09-10 10:02:28,018 - INFO -   [INFO] Extracting /private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/test-diagrams_02_diagram.png...
+2025-09-10 10:02:28,018 - INFO -   [INFO] Extracting /private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/test-diagrams_03_diagram.png...
+2025-09-10 10:02:28,018 - INFO -   [INFO] Extracting /private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/test-diagrams_04_diagram.png...
+2025-09-10 10:02:28,018 - INFO -   [INFO] Extracting /private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/test-diagrams_05_diagram.png...
+2025-09-10 10:02:28,018 - INFO -   [INFO] Extracting /private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/test-diagrams_06_diagram.png...
+2025-09-10 10:02:28,018 - INFO -   [INFO] Extracting /private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/test-diagrams_07_diagram.png...
+2025-09-10 10:02:28,018 - INFO -   [INFO] Extracting /private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/test-diagrams_08_diagram.png...
+2025-09-10 10:02:28,018 - INFO -   [INFO] Extracting /private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/test-diagrams_09_diagram.png...
+2025-09-10 10:02:28,018 - INFO -   [INFO] Extracting /private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/test-diagrams_10_diagram.png...
+2025-09-10 10:02:28,018 - INFO -   [INFO] Extracting /private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/test-diagrams_11_diagram.png...
+2025-09-10 10:02:28,018 - INFO -   [INFO] Extracting /private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/test-diagrams_12_diagram.png...
+2025-09-10 10:02:28,018 - INFO -   [INFO] Extracting /private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/test-diagrams_13_diagram.png...
+2025-09-10 10:02:28,018 - INFO -   [INFO] Extracting /private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/test-diagrams_14_diagram.png...
+2025-09-10 10:02:28,018 - INFO -   [INFO] [makePDF] Temp dir:
+2025-09-10 10:02:28,018 - INFO -     /private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2
+2025-09-10 10:02:28,018 - INFO -   [INFO] [makePDF] Command line:
+2025-09-10 10:02:28,018 - INFO -     xelatex "-halt-on-error" "-interaction" "nonstopmode" "-output-directory" "/private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2" "/private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/input.tex"
+2025-09-10 10:02:28,018 - INFO -   [INFO] [makePDF] Relevant environment variables:
+2025-09-10 10:02:28,018 - INFO -     ("TEXINPUTS","/private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2:")
+2025-09-10 10:02:28,018 - INFO -     ("TEXMFOUTPUT","/private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2")
+2025-09-10 10:02:28,018 - INFO -     ("SHELL","/bin/zsh")
+2025-09-10 10:02:28,018 - INFO -     ("TMPDIR","/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/")
+2025-09-10 10:02:28,018 - INFO -     ("PATH","/Users/richardhightower/.pyenv/versions/3.13.2/bin:/opt/homebrew/Cellar/pyenv/2.5.4/libexec:/opt/homebrew/Cellar/pyenv/2.5.4/plugins/python-build/bin:/opt/homebrew/Cellar/pyenv-virtualenv/1.2.4/shims:/Users/richardhightower/.pyenv/shims:/Users/richardhightower/.local/bin:/Users/richardhightower/.codeium/windsurf/bin:/opt/homebrew/opt/curl/bin:/Users/richardhightower/.nvm/versions/node/v20.18.3/bin:/Users/richardhightower/miniconda3/condabin:/Users/richardhightower/.sdkman/candidates/java/current/bin:/Users/richardhightower/.sdkman/candidates/gradle/current/bin:/Users/richardhightower/go/bin:/usr/local/opt/ruby/bin:/opt/homebrew/bin:/opt/homebrew/sbin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/Library/Apple/usr/bin:/usr/local/MacGPG2/bin:/Library/TeX/texbin:/usr/local/share/dotnet:~/.dotnet/tools:/opt/podman/bin:/Users/richardhightower/.local/bin:/Users/richardhightower/.cargo/bin:/usr/local/bin:/Users/richardhightower/node_modules/.bin:/Applications/Docker.app/Contents/Resources/bin:/Applications/IntelliJ IDEA.app/Contents/MacOS:/Users/richardhightower/.lmstudio/bin")
+2025-09-10 10:02:28,018 - INFO -     ("PWD","/Users/richardhightower/src/doc-agents")
+2025-09-10 10:02:28,018 - INFO -     ("LANG","en_US.UTF-8")
+2025-09-10 10:02:28,018 - INFO -     ("HOME","/Users/richardhightower")
+2025-09-10 10:02:28,018 - INFO -   [INFO] [makePDF] Source:
+2025-09-10 10:02:28,018 - INFO -     % Options for packages loaded elsewhere
+2025-09-10 10:02:28,018 - INFO -     \PassOptionsToPackage{unicode}{hyperref}
+2025-09-10 10:02:28,018 - INFO -     \PassOptionsToPackage{hyphens}{url}
+2025-09-10 10:02:28,018 - INFO -     \documentclass[
+2025-09-10 10:02:28,018 - INFO -     ]{article}
+2025-09-10 10:02:28,018 - INFO -     \usepackage{xcolor}
+2025-09-10 10:02:28,018 - INFO -     \usepackage{amsmath,amssymb}
+2025-09-10 10:02:28,018 - INFO -     \setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+2025-09-10 10:02:28,018 - INFO -     \usepackage{iftex}
+2025-09-10 10:02:28,018 - INFO -     \ifPDFTeX
+2025-09-10 10:02:28,018 - INFO -       \usepackage[T1]{fontenc}
+2025-09-10 10:02:28,018 - INFO -       \usepackage[utf8]{inputenc}
+2025-09-10 10:02:28,018 - INFO -       \usepackage{textcomp} % provide euro and other symbols
+2025-09-10 10:02:28,018 - INFO -     \else % if luatex or xetex
+2025-09-10 10:02:28,019 - INFO -       \usepackage{unicode-math} % this also loads fontspec
+2025-09-10 10:02:28,019 - INFO -       \defaultfontfeatures{Scale=MatchLowercase}
+2025-09-10 10:02:28,019 - INFO -       \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+2025-09-10 10:02:28,019 - INFO -     \fi
+2025-09-10 10:02:28,019 - INFO -     \usepackage{lmodern}
+2025-09-10 10:02:28,019 - INFO -     \ifPDFTeX\else
+2025-09-10 10:02:28,019 - INFO -       % xetex/luatex font selection
+2025-09-10 10:02:28,019 - INFO -     \fi
+2025-09-10 10:02:28,019 - INFO -     % Use upquote if available, for straight quotes in verbatim environments
+2025-09-10 10:02:28,019 - INFO -     \IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+2025-09-10 10:02:28,019 - INFO -     \IfFileExists{microtype.sty}{% use microtype if available
+2025-09-10 10:02:28,019 - INFO -       \usepackage[]{microtype}
+2025-09-10 10:02:28,019 - INFO -       \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+2025-09-10 10:02:28,019 - INFO -     }{}
+2025-09-10 10:02:28,019 - INFO -     \makeatletter
+2025-09-10 10:02:28,019 - INFO -     \@ifundefined{KOMAClassName}{% if non-KOMA class
+2025-09-10 10:02:28,019 - INFO -       \IfFileExists{parskip.sty}{%
+2025-09-10 10:02:28,019 - INFO -         \usepackage{parskip}
+2025-09-10 10:02:28,019 - INFO -       }{% else
+2025-09-10 10:02:28,019 - INFO -         \setlength{\parindent}{0pt}
+2025-09-10 10:02:28,019 - INFO -         \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+2025-09-10 10:02:28,019 - INFO -     }{% if KOMA class
+2025-09-10 10:02:28,019 - INFO -       \KOMAoptions{parskip=half}}
+2025-09-10 10:02:28,019 - INFO -     \makeatother
+2025-09-10 10:02:28,019 - INFO -     \usepackage{graphicx}
+2025-09-10 10:02:28,019 - INFO -     \makeatletter
+2025-09-10 10:02:28,019 - INFO -     \newsavebox\pandoc@box
+2025-09-10 10:02:28,019 - INFO -     \newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+2025-09-10 10:02:28,019 - INFO -       \sbox\pandoc@box{#1}%
+2025-09-10 10:02:28,019 - INFO -       \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+2025-09-10 10:02:28,019 - INFO -       \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+2025-09-10 10:02:28,019 - INFO -       \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+2025-09-10 10:02:28,019 - INFO -       \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+2025-09-10 10:02:28,019 - INFO -       \else\usebox{\pandoc@box}%
+2025-09-10 10:02:28,019 - INFO -       \fi%
+2025-09-10 10:02:28,019 - INFO -     }
+2025-09-10 10:02:28,019 - INFO -     % Set default figure placement to htbp
+2025-09-10 10:02:28,019 - INFO -     \def\fps@figure{htbp}
+2025-09-10 10:02:28,019 - INFO -     \makeatother
+2025-09-10 10:02:28,019 - INFO -     \setlength{\emergencystretch}{3em} % prevent overfull lines
+2025-09-10 10:02:28,019 - INFO -     \providecommand{\tightlist}{%
+2025-09-10 10:02:28,019 - INFO -       \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+2025-09-10 10:02:28,019 - INFO -     \usepackage{bookmark}
+2025-09-10 10:02:28,019 - INFO -     \IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+2025-09-10 10:02:28,019 - INFO -     \urlstyle{same}
+2025-09-10 10:02:28,019 - INFO -     \hypersetup{
+2025-09-10 10:02:28,019 - INFO -       pdftitle={Test Diagrams - Mermaid Showcase},
+2025-09-10 10:02:28,019 - INFO -       pdfauthor={Documentation Pipeline},
+2025-09-10 10:02:28,019 - INFO -       hidelinks,
+2025-09-10 10:02:28,019 - INFO -       pdfcreator={LaTeX via pandoc}}
+2025-09-10 10:02:28,019 - INFO -     \title{Test Diagrams - Mermaid Showcase}
+2025-09-10 10:02:28,019 - INFO -     \author{Documentation Pipeline}
+2025-09-10 10:02:28,019 - INFO -     \date{2025-09-10}
+2025-09-10 10:02:28,019 - INFO -     \begin{document}
+2025-09-10 10:02:28,019 - INFO -     \maketitle
+2025-09-10 10:02:28,019 - INFO -     {
+2025-09-10 10:02:28,019 - INFO -     \setcounter{tocdepth}{2}
+2025-09-10 10:02:28,019 - INFO -     \tableofcontents
+2025-09-10 10:02:28,019 - INFO -     }
+2025-09-10 10:02:28,019 - INFO -     \section{Test Diagrams - Mermaid
+2025-09-10 10:02:28,019 - INFO -     Showcase}\label{test-diagrams---mermaid-showcase}
+2025-09-10 10:02:28,019 - INFO -     This document contains various types of Mermaid diagrams for testing the
+2025-09-10 10:02:28,019 - INFO -     conversion pipeline.
+2025-09-10 10:02:28,019 - INFO -     \subsection{1. Flowchart Examples}\label{flowchart-examples}
+2025-09-10 10:02:28,019 - INFO -     \subsubsection{Basic Flowchart}\label{basic-flowchart}
+2025-09-10 10:02:28,019 - INFO -     \begin{figure}
+2025-09-10 10:02:28,019 - INFO -     \centering
+2025-09-10 10:02:28,019 - INFO -     \includegraphics[width=0.7\linewidth,height=\textheight,keepaspectratio]{/private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/test-diagrams_01_diagram.png}
+2025-09-10 10:02:28,020 - INFO -     \caption{Diagram 1}
+2025-09-10 10:02:28,020 - INFO -     \end{figure}
+2025-09-10 10:02:28,020 - INFO -     \subsubsection{Complex Flowchart with
+2025-09-10 10:02:28,020 - INFO -     Subgraphs}\label{complex-flowchart-with-subgraphs}
+2025-09-10 10:02:28,020 - INFO -     \begin{figure}
+2025-09-10 10:02:28,020 - INFO -     \centering
+2025-09-10 10:02:28,020 - INFO -     \includegraphics[width=0.7\linewidth,height=\textheight,keepaspectratio]{/private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/test-diagrams_02_diagram.png}
+2025-09-10 10:02:28,020 - INFO -     \caption{Diagram 2}
+2025-09-10 10:02:28,020 - INFO -     \end{figure}
+2025-09-10 10:02:28,020 - INFO -     \subsection{2. Sequence Diagrams}\label{sequence-diagrams}
+2025-09-10 10:02:28,020 - INFO -     \subsubsection{Simple Sequence}\label{simple-sequence}
+2025-09-10 10:02:28,020 - INFO -     \begin{figure}
+2025-09-10 10:02:28,020 - INFO -     \centering
+2025-09-10 10:02:28,020 - INFO -     \includegraphics[width=0.7\linewidth,height=\textheight,keepaspectratio]{/private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/test-diagrams_03_diagram.png}
+2025-09-10 10:02:28,020 - INFO -     \caption{Diagram 3}
+2025-09-10 10:02:28,020 - INFO -     \end{figure}
+2025-09-10 10:02:28,020 - INFO -     \subsubsection{Sequence with Loops and
+2025-09-10 10:02:28,020 - INFO -     Notes}\label{sequence-with-loops-and-notes}
+2025-09-10 10:02:28,020 - INFO -     \begin{figure}
+2025-09-10 10:02:28,020 - INFO -     \centering
+2025-09-10 10:02:28,020 - INFO -     \includegraphics[width=\linewidth,height=0.6\textheight,keepaspectratio]{/private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/test-diagrams_04_diagram.png}
+2025-09-10 10:02:28,020 - INFO -     \caption{Diagram 4}
+2025-09-10 10:02:28,020 - INFO -     \end{figure}
+2025-09-10 10:02:28,020 - INFO -     \subsection{3. Class Diagrams}\label{class-diagrams}
+2025-09-10 10:02:28,020 - INFO -     \subsubsection{Basic Class Diagram}\label{basic-class-diagram}
+2025-09-10 10:02:28,020 - INFO -     \begin{figure}
+2025-09-10 10:02:28,020 - INFO -     \centering
+2025-09-10 10:02:28,020 - INFO -     \includegraphics[width=0.7\linewidth,height=\textheight,keepaspectratio]{/private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/test-diagrams_05_diagram.png}
+2025-09-10 10:02:28,020 - INFO -     \caption{Diagram 5}
+2025-09-10 10:02:28,020 - INFO -     \end{figure}
+2025-09-10 10:02:28,020 - INFO -     \subsubsection{Complex Class
+2025-09-10 10:02:28,020 - INFO -     Relationships}\label{complex-class-relationships}
+2025-09-10 10:02:28,020 - INFO -     \begin{figure}
+2025-09-10 10:02:28,020 - INFO -     \centering
+2025-09-10 10:02:28,020 - INFO -     \includegraphics[width=\linewidth,height=0.6\textheight,keepaspectratio]{/private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/test-diagrams_06_diagram.png}
+2025-09-10 10:02:28,020 - INFO -     \caption{Diagram 6}
+2025-09-10 10:02:28,020 - INFO -     \end{figure}
+2025-09-10 10:02:28,020 - INFO -     \subsection{4. State Diagrams}\label{state-diagrams}
+2025-09-10 10:02:28,020 - INFO -     \subsubsection{Simple State Machine}\label{simple-state-machine}
+2025-09-10 10:02:28,020 - INFO -     \begin{figure}
+2025-09-10 10:02:28,020 - INFO -     \centering
+2025-09-10 10:02:28,020 - INFO -     \includegraphics[width=0.7\linewidth,height=\textheight,keepaspectratio]{/private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/test-diagrams_07_diagram.png}
+2025-09-10 10:02:28,020 - INFO -     \caption{Diagram 7}
+2025-09-10 10:02:28,020 - INFO -     \end{figure}
+2025-09-10 10:02:28,020 - INFO -     \subsubsection{Complex State with Nested
+2025-09-10 10:02:28,020 - INFO -     States}\label{complex-state-with-nested-states}
+2025-09-10 10:02:28,020 - INFO -     \begin{figure}
+2025-09-10 10:02:28,020 - INFO -     \centering
+2025-09-10 10:02:28,020 - INFO -     \includegraphics[width=\linewidth,height=0.6\textheight,keepaspectratio]{/private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/test-diagrams_08_diagram.png}
+2025-09-10 10:02:28,020 - INFO -     \caption{Diagram 8}
+2025-09-10 10:02:28,020 - INFO -     \end{figure}
+2025-09-10 10:02:28,020 - INFO -     \subsection{5. Entity Relationship
+2025-09-10 10:02:28,020 - INFO -     Diagrams}\label{entity-relationship-diagrams}
+2025-09-10 10:02:28,020 - INFO -     \subsubsection{Database Schema}\label{database-schema}
+2025-09-10 10:02:28,020 - INFO -     \begin{figure}
+2025-09-10 10:02:28,020 - INFO -     \centering
+2025-09-10 10:02:28,020 - INFO -     \includegraphics[width=\linewidth,height=0.7\textheight,keepaspectratio]{/private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/test-diagrams_09_diagram.png}
+2025-09-10 10:02:28,020 - INFO -     \caption{Diagram 9}
+2025-09-10 10:02:28,020 - INFO -     \end{figure}
+2025-09-10 10:02:28,020 - INFO -     \subsection{6. Gantt Charts}\label{gantt-charts}
+2025-09-10 10:02:28,020 - INFO -     \subsubsection{Project Timeline}\label{project-timeline}
+2025-09-10 10:02:28,020 - INFO -     \begin{figure}
+2025-09-10 10:02:28,020 - INFO -     \centering
+2025-09-10 10:02:28,020 - INFO -     \includegraphics[width=0.7\linewidth,height=\textheight,keepaspectratio]{/private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/test-diagrams_10_diagram.png}
+2025-09-10 10:02:28,020 - INFO -     \caption{Diagram 10}
+2025-09-10 10:02:28,020 - INFO -     \end{figure}
+2025-09-10 10:02:28,020 - INFO -     \subsection{7. Pie Charts}\label{pie-charts}
+2025-09-10 10:02:28,020 - INFO -     \subsubsection{Market Share
+2025-09-10 10:02:28,020 - INFO -     Distribution}\label{market-share-distribution}
+2025-09-10 10:02:28,020 - INFO -     \begin{figure}
+2025-09-10 10:02:28,020 - INFO -     \centering
+2025-09-10 10:02:28,021 - INFO -     \includegraphics[width=0.7\linewidth,height=\textheight,keepaspectratio]{/private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/test-diagrams_11_diagram.png}
+2025-09-10 10:02:28,021 - INFO -     \caption{Diagram 11}
+2025-09-10 10:02:28,021 - INFO -     \end{figure}
+2025-09-10 10:02:28,021 - INFO -     \subsection{8. Git Graph}\label{git-graph}
+2025-09-10 10:02:28,021 - INFO -     \subsubsection{Branch Strategy}\label{branch-strategy}
+2025-09-10 10:02:28,021 - INFO -     \begin{figure}
+2025-09-10 10:02:28,021 - INFO -     \centering
+2025-09-10 10:02:28,021 - INFO -     \includegraphics[width=0.7\linewidth,height=\textheight,keepaspectratio]{/private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/test-diagrams_12_diagram.png}
+2025-09-10 10:02:28,021 - INFO -     \caption{Diagram 12}
+2025-09-10 10:02:28,021 - INFO -     \end{figure}
+2025-09-10 10:02:28,021 - INFO -     \subsection{9. Journey Map}\label{journey-map}
+2025-09-10 10:02:28,021 - INFO -     \subsubsection{User Experience Flow}\label{user-experience-flow}
+2025-09-10 10:02:28,021 - INFO -     \begin{figure}
+2025-09-10 10:02:28,021 - INFO -     \centering
+2025-09-10 10:02:28,021 - INFO -     \includegraphics[width=0.7\linewidth,height=\textheight,keepaspectratio]{/private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/test-diagrams_13_diagram.png}
+2025-09-10 10:02:28,021 - INFO -     \caption{Diagram 13}
+2025-09-10 10:02:28,021 - INFO -     \end{figure}
+2025-09-10 10:02:28,021 - INFO -     \subsection{10. Quadrant Chart}\label{quadrant-chart}
+2025-09-10 10:02:28,021 - INFO -     \subsubsection{Priority Matrix}\label{priority-matrix}
+2025-09-10 10:02:28,021 - INFO -     \begin{figure}
+2025-09-10 10:02:28,021 - INFO -     \centering
+2025-09-10 10:02:28,021 - INFO -     \includegraphics[width=0.7\linewidth,height=\textheight,keepaspectratio]{/private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/test-diagrams_14_diagram.png}
+2025-09-10 10:02:28,021 - INFO -     \caption{Diagram 14}
+2025-09-10 10:02:28,021 - INFO -     \end{figure}
+2025-09-10 10:02:28,021 - INFO -     \subsection{Testing Notes}\label{testing-notes}
+2025-09-10 10:02:28,021 - INFO -     This document is designed to test: 1. Multiple diagram types 2. Various
+2025-09-10 10:02:28,021 - INFO -     complexity levels 3. Different syntax features 4. UTF-8 character
+2025-09-10 10:02:28,021 - INFO -     handling 5. Image embedding in PDF/Word 6. Proper diagram numbering and
+2025-09-10 10:02:28,021 - INFO -     organization
+2025-09-10 10:02:28,021 - INFO -     Each diagram should be extracted, converted to PNG, and properly
+2025-09-10 10:02:28,021 - INFO -     embedded in the final PDF and Word documents.
+2025-09-10 10:02:28,021 - INFO -     \end{document}
+2025-09-10 10:02:28,021 - INFO -   [INFO] [makePDF] LaTeX run number 1
+2025-09-10 10:02:28,021 - INFO -   [INFO] [makePDF] LaTeX output
+2025-09-10 10:02:28,021 - INFO -     This is XeTeX, Version 3.141592653-2.6-0.999995 (TeX Live 2023) (preloaded format=xelatex)
+2025-09-10 10:02:28,021 - INFO -      restricted \write18 enabled.
+2025-09-10 10:02:28,021 - INFO -     entering extended mode
+2025-09-10 10:02:28,021 - INFO -     (/private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/input.tex
+2025-09-10 10:02:28,021 - INFO -     LaTeX2e <2023-06-01> patch level 1
+2025-09-10 10:02:28,021 - INFO -     L3 programming layer <2023-06-30>
+2025-09-10 10:02:28,021 - INFO -     (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/base/article.cls
+2025-09-10 10:02:28,021 - INFO -     Document Class: article 2023/05/17 v1.4n Standard LaTeX document class
+2025-09-10 10:02:28,021 - INFO -     (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/base/size10.clo)) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/xcolor/xcolor.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/graphics-cfg/color.cfg) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/graphics-def/xetex.def) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/graphics/mathcolor.ltx)) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/amsmath/amsmath.sty
+2025-09-10 10:02:28,021 - INFO -     For additional information on amsmath, use the `?' option.
+2025-09-10 10:02:28,021 - INFO -     (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/amsmath/amstext.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/amsmath/amsgen.sty)) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/amsmath/amsbsy.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/amsmath/amsopn.sty)) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/amsfonts/amssymb.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/amsfonts/amsfonts.sty)) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/iftex/iftex.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/unicode-math/unicode-math.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/l3kernel/expl3.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/l3backend/l3backend-xetex.def)) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/unicode-math/unicode-math-xetex.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/l3packages/xparse/xparse.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/l3packages/l3keys2e/l3keys2e.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/fontspec/fontspec.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/fontspec/fontspec-xetex.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/base/fontenc.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/fontspec/fontspec.cfg))) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/base/fix-cm.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/base/ts1enc.def)) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/unicode-math/unicode-math-table.tex))) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/lm/lmodern.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/upquote/upquote.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/base/textcomp.sty)) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/graphics/graphicx.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/graphics/keyval.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/graphics/graphics.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/graphics/trig.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/graphics-cfg/graphics.cfg))) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/bookmark/bookmark.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/hyperref/hyperref.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/infwarerr/infwarerr.sty)) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/pdfescape/pdfescape.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/hycolor/hycolor.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/letltxmacro/letltxmacro.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/auxhook/auxhook.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/hyperref/nameref.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/refcount/refcount.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/kvoptions/kvoptions.sty))) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/etoolbox/etoolbox.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/hyperref/pd1enc.def) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/intcalc/intcalc.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/hyperref/puenc.def) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/url/url.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/bitset/bitset.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty)) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/base/atbegshi-ltx.sty)) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/hyperref/hxetex.def (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/stringenc/stringenc.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/base/atveryend-ltx.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty))) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/bookmark/bkm-dvipdfm.def))
+2025-09-10 10:02:28,021 - INFO -     No file input.aux.
+2025-09-10 10:02:28,021 - INFO -     Package hyperref Warning: Rerun to get /PageLabels entry.
+2025-09-10 10:02:28,021 - INFO -     (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/lm/omllmm.fd) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/amsfonts/umsa.fd) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/amsfonts/umsb.fd)
+2025-09-10 10:02:28,021 - INFO -     No file input.toc.
+2025-09-10 10:02:28,021 - INFO -     LaTeX Warning: Float too large for page by 14.91777pt on input line 91.
+2025-09-10 10:02:28,021 - INFO -     [1] [2] [3] [4] [5] [6] [7] [8]
+2025-09-10 10:02:28,021 - INFO -     Overfull \vbox (78.62491pt too high) has occurred while \output is active [9] [10] [11] [12] (/private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/input.aux)
+2025-09-10 10:02:28,021 - INFO -     LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+2025-09-10 10:02:28,021 - INFO -      )
+2025-09-10 10:02:28,021 - INFO -     (see the transcript file for additional information)
+2025-09-10 10:02:28,021 - INFO -     Output written on /private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/input.pdf (12 pages).
+2025-09-10 10:02:28,021 - INFO -     Transcript written on /private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/input.log.
+2025-09-10 10:02:28,021 - INFO -   [INFO] [makePDF] Rerun needed
+2025-09-10 10:02:28,021 - INFO -     Package hyperref Warning: Rerun to get /PageLabels entry.
+2025-09-10 10:02:28,021 - INFO -     LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+2025-09-10 10:02:28,021 - INFO -     TOC is present
+2025-09-10 10:02:28,021 - INFO -   [INFO] [makePDF] LaTeX run number 2
+2025-09-10 10:02:28,021 - INFO -   [INFO] [makePDF] LaTeX output
+2025-09-10 10:02:28,021 - INFO -     This is XeTeX, Version 3.141592653-2.6-0.999995 (TeX Live 2023) (preloaded format=xelatex)
+2025-09-10 10:02:28,021 - INFO -      restricted \write18 enabled.
+2025-09-10 10:02:28,021 - INFO -     entering extended mode
+2025-09-10 10:02:28,021 - INFO -     (/private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/input.tex
+2025-09-10 10:02:28,021 - INFO -     LaTeX2e <2023-06-01> patch level 1
+2025-09-10 10:02:28,021 - INFO -     L3 programming layer <2023-06-30>
+2025-09-10 10:02:28,021 - INFO -     (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/base/article.cls
+2025-09-10 10:02:28,021 - INFO -     Document Class: article 2023/05/17 v1.4n Standard LaTeX document class
+2025-09-10 10:02:28,022 - INFO -     (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/base/size10.clo)) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/xcolor/xcolor.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/graphics-cfg/color.cfg) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/graphics-def/xetex.def) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/graphics/mathcolor.ltx)) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/amsmath/amsmath.sty
+2025-09-10 10:02:28,022 - INFO -     For additional information on amsmath, use the `?' option.
+2025-09-10 10:02:28,022 - INFO -     (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/amsmath/amstext.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/amsmath/amsgen.sty)) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/amsmath/amsbsy.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/amsmath/amsopn.sty)) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/amsfonts/amssymb.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/amsfonts/amsfonts.sty)) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/iftex/iftex.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/unicode-math/unicode-math.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/l3kernel/expl3.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/l3backend/l3backend-xetex.def)) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/unicode-math/unicode-math-xetex.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/l3packages/xparse/xparse.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/l3packages/l3keys2e/l3keys2e.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/fontspec/fontspec.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/fontspec/fontspec-xetex.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/base/fontenc.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/fontspec/fontspec.cfg))) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/base/fix-cm.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/base/ts1enc.def)) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/unicode-math/unicode-math-table.tex))) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/lm/lmodern.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/upquote/upquote.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/base/textcomp.sty)) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/graphics/graphicx.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/graphics/keyval.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/graphics/graphics.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/graphics/trig.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/graphics-cfg/graphics.cfg))) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/bookmark/bookmark.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/hyperref/hyperref.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/infwarerr/infwarerr.sty)) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/pdfescape/pdfescape.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/hycolor/hycolor.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/letltxmacro/letltxmacro.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/auxhook/auxhook.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/hyperref/nameref.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/refcount/refcount.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/kvoptions/kvoptions.sty))) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/etoolbox/etoolbox.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/hyperref/pd1enc.def) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/intcalc/intcalc.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/hyperref/puenc.def) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/url/url.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/bitset/bitset.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty)) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/base/atbegshi-ltx.sty)) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/hyperref/hxetex.def (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/stringenc/stringenc.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/base/atveryend-ltx.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty))) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/bookmark/bkm-dvipdfm.def)) (/private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/input.aux) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/lm/omllmm.fd) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/amsfonts/umsa.fd) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/amsfonts/umsb.fd) (/private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/input.toc)
+2025-09-10 10:02:28,022 - INFO -     LaTeX Warning: Float too large for page by 14.91777pt on input line 91.
+2025-09-10 10:02:28,022 - INFO -     [1] [2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12] (/private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/input.aux)
+2025-09-10 10:02:28,022 - INFO -     LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+2025-09-10 10:02:28,022 - INFO -      )
+2025-09-10 10:02:28,022 - INFO -     Output written on /private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/input.pdf (12 pages).
+2025-09-10 10:02:28,022 - INFO -     Transcript written on /private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/input.log.
+2025-09-10 10:02:28,022 - INFO -   [INFO] [makePDF] Rerun needed
+2025-09-10 10:02:28,022 - INFO -     LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+2025-09-10 10:02:28,022 - INFO -     TOC is present
+2025-09-10 10:02:28,022 - INFO -   [INFO] [makePDF] LaTeX run number 3
+2025-09-10 10:02:28,022 - INFO -   [INFO] [makePDF] LaTeX output
+2025-09-10 10:02:28,022 - INFO -     This is XeTeX, Version 3.141592653-2.6-0.999995 (TeX Live 2023) (preloaded format=xelatex)
+2025-09-10 10:02:28,022 - INFO -      restricted \write18 enabled.
+2025-09-10 10:02:28,022 - INFO -     entering extended mode
+2025-09-10 10:02:28,022 - INFO -     (/private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/input.tex
+2025-09-10 10:02:28,022 - INFO -     LaTeX2e <2023-06-01> patch level 1
+2025-09-10 10:02:28,022 - INFO -     L3 programming layer <2023-06-30>
+2025-09-10 10:02:28,022 - INFO -     (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/base/article.cls
+2025-09-10 10:02:28,022 - INFO -     Document Class: article 2023/05/17 v1.4n Standard LaTeX document class
+2025-09-10 10:02:28,022 - INFO -     (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/base/size10.clo)) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/xcolor/xcolor.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/graphics-cfg/color.cfg) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/graphics-def/xetex.def) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/graphics/mathcolor.ltx)) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/amsmath/amsmath.sty
+2025-09-10 10:02:28,022 - INFO -     For additional information on amsmath, use the `?' option.
+2025-09-10 10:02:28,022 - INFO -     (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/amsmath/amstext.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/amsmath/amsgen.sty)) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/amsmath/amsbsy.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/amsmath/amsopn.sty)) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/amsfonts/amssymb.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/amsfonts/amsfonts.sty)) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/iftex/iftex.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/unicode-math/unicode-math.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/l3kernel/expl3.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/l3backend/l3backend-xetex.def)) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/unicode-math/unicode-math-xetex.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/l3packages/xparse/xparse.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/l3packages/l3keys2e/l3keys2e.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/fontspec/fontspec.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/fontspec/fontspec-xetex.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/base/fontenc.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/fontspec/fontspec.cfg))) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/base/fix-cm.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/base/ts1enc.def)) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/unicode-math/unicode-math-table.tex))) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/lm/lmodern.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/upquote/upquote.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/base/textcomp.sty)) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/graphics/graphicx.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/graphics/keyval.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/graphics/graphics.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/graphics/trig.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/graphics-cfg/graphics.cfg))) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/bookmark/bookmark.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/hyperref/hyperref.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/infwarerr/infwarerr.sty)) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/pdfescape/pdfescape.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/hycolor/hycolor.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/letltxmacro/letltxmacro.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/auxhook/auxhook.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/hyperref/nameref.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/refcount/refcount.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/kvoptions/kvoptions.sty))) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/etoolbox/etoolbox.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/hyperref/pd1enc.def) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/intcalc/intcalc.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/hyperref/puenc.def) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/url/url.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/bitset/bitset.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty)) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/base/atbegshi-ltx.sty)) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/hyperref/hxetex.def (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/stringenc/stringenc.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/base/atveryend-ltx.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty))) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/bookmark/bkm-dvipdfm.def)) (/private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/input.aux) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/lm/omllmm.fd) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/amsfonts/umsa.fd) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/amsfonts/umsb.fd) (/private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/input.toc)
+2025-09-10 10:02:28,022 - INFO -     LaTeX Warning: Float too large for page by 14.91777pt on input line 91.
+2025-09-10 10:02:28,022 - INFO -     [1] [2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12] (/private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/input.aux) )
+2025-09-10 10:02:28,022 - INFO -     Output written on /private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/input.pdf (12 pages).
+2025-09-10 10:02:28,022 - INFO -     Transcript written on /private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/input.log.
+2025-09-10 10:02:28,022 - INFO -   [INFO] [makePDF] Rerun needed
+2025-09-10 10:02:28,022 - INFO -     TOC is present
+2025-09-10 10:02:28,022 - INFO -   [INFO] [makePDF] LaTeX run number 4
+2025-09-10 10:02:28,022 - INFO -   [INFO] [makePDF] LaTeX output
+2025-09-10 10:02:28,022 - INFO -     This is XeTeX, Version 3.141592653-2.6-0.999995 (TeX Live 2023) (preloaded format=xelatex)
+2025-09-10 10:02:28,022 - INFO -      restricted \write18 enabled.
+2025-09-10 10:02:28,022 - INFO -     entering extended mode
+2025-09-10 10:02:28,022 - INFO -     (/private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/input.tex
+2025-09-10 10:02:28,022 - INFO -     LaTeX2e <2023-06-01> patch level 1
+2025-09-10 10:02:28,022 - INFO -     L3 programming layer <2023-06-30>
+2025-09-10 10:02:28,022 - INFO -     (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/base/article.cls
+2025-09-10 10:02:28,022 - INFO -     Document Class: article 2023/05/17 v1.4n Standard LaTeX document class
+2025-09-10 10:02:28,022 - INFO -     (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/base/size10.clo)) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/xcolor/xcolor.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/graphics-cfg/color.cfg) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/graphics-def/xetex.def) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/graphics/mathcolor.ltx)) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/amsmath/amsmath.sty
+2025-09-10 10:02:28,022 - INFO -     For additional information on amsmath, use the `?' option.
+2025-09-10 10:02:28,022 - INFO -     (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/amsmath/amstext.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/amsmath/amsgen.sty)) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/amsmath/amsbsy.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/amsmath/amsopn.sty)) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/amsfonts/amssymb.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/amsfonts/amsfonts.sty)) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/iftex/iftex.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/unicode-math/unicode-math.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/l3kernel/expl3.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/l3backend/l3backend-xetex.def)) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/unicode-math/unicode-math-xetex.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/l3packages/xparse/xparse.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/l3packages/l3keys2e/l3keys2e.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/fontspec/fontspec.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/fontspec/fontspec-xetex.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/base/fontenc.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/fontspec/fontspec.cfg))) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/base/fix-cm.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/base/ts1enc.def)) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/unicode-math/unicode-math-table.tex))) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/lm/lmodern.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/upquote/upquote.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/base/textcomp.sty)) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/graphics/graphicx.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/graphics/keyval.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/graphics/graphics.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/graphics/trig.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/graphics-cfg/graphics.cfg))) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/bookmark/bookmark.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/hyperref/hyperref.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/infwarerr/infwarerr.sty)) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/pdfescape/pdfescape.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/hycolor/hycolor.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/letltxmacro/letltxmacro.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/auxhook/auxhook.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/hyperref/nameref.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/refcount/refcount.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/kvoptions/kvoptions.sty))) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/etoolbox/etoolbox.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/hyperref/pd1enc.def) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/intcalc/intcalc.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/hyperref/puenc.def) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/url/url.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/bitset/bitset.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty)) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/base/atbegshi-ltx.sty)) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/hyperref/hxetex.def (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/stringenc/stringenc.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/base/atveryend-ltx.sty) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty))) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/bookmark/bkm-dvipdfm.def)) (/private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/input.aux) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/lm/omllmm.fd) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/amsfonts/umsa.fd) (/Users/richardhightower/Library/TinyTeX/texmf-dist/tex/latex/amsfonts/umsb.fd) (/private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/input.toc)
+2025-09-10 10:02:28,022 - INFO -     LaTeX Warning: Float too large for page by 14.91777pt on input line 91.
+2025-09-10 10:02:28,022 - INFO -     [1] [2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12] (/private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/input.aux) )
+2025-09-10 10:02:28,022 - INFO -     Output written on /private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/input.pdf (12 pages).
+2025-09-10 10:02:28,022 - INFO -     Transcript written on /private/var/folders/tm/chrvt43s3rbdld20ghw1qtc40000gn/T/tex2pdf.-4cc2cb1de4b8bbc2/input.log.
+2025-09-10 10:02:28,022 - INFO -   [WARNING] [makePDF] LaTeX Warning: Float too large for page by 14.91777pt on
+2025-09-10 10:02:28,022 - INFO -     input line 91.
+2025-09-10 10:02:28,022 - INFO - ✓ Generated: docs/pdf/test-diagrams.pdf (size: 414,795 bytes)
+2025-09-10 10:02:28,022 - INFO - ----------------------------------------
+2025-09-10 10:02:28,022 - INFO - Generating Word document...
+2025-09-10 10:02:28,022 - INFO - Executing command from docs/markdown_mermaid:
+2025-09-10 10:02:28,022 - INFO -   pandoc test-diagrams.md -o /Users/richardhightower/src/doc-agents/docs/word/test-diagrams.docx --verbose --metadata title=Test Diagrams - Mermaid Showcase --metadata author=Documentation Pipeline --metadata date=2025-09-10 --toc --toc-depth=2
+2025-09-10 10:02:28,103 - INFO - Pandoc verbose output:
+2025-09-10 10:02:28,103 - INFO -   [INFO] Loaded test-diagrams_01_diagram.png from test-diagrams_01_diagram.png
+2025-09-10 10:02:28,103 - INFO -   [INFO] Loaded test-diagrams_02_diagram.png from test-diagrams_02_diagram.png
+2025-09-10 10:02:28,103 - INFO -   [INFO] Loaded test-diagrams_03_diagram.png from test-diagrams_03_diagram.png
+2025-09-10 10:02:28,103 - INFO -   [INFO] Loaded test-diagrams_04_diagram.png from test-diagrams_04_diagram.png
+2025-09-10 10:02:28,103 - INFO -   [INFO] Loaded test-diagrams_05_diagram.png from test-diagrams_05_diagram.png
+2025-09-10 10:02:28,103 - INFO -   [INFO] Loaded test-diagrams_06_diagram.png from test-diagrams_06_diagram.png
+2025-09-10 10:02:28,103 - INFO -   [INFO] Loaded test-diagrams_07_diagram.png from test-diagrams_07_diagram.png
+2025-09-10 10:02:28,103 - INFO -   [INFO] Loaded test-diagrams_08_diagram.png from test-diagrams_08_diagram.png
+2025-09-10 10:02:28,103 - INFO -   [INFO] Loaded test-diagrams_09_diagram.png from test-diagrams_09_diagram.png
+2025-09-10 10:02:28,103 - INFO -   [INFO] Loaded test-diagrams_10_diagram.png from test-diagrams_10_diagram.png
+2025-09-10 10:02:28,103 - INFO -   [INFO] Loaded test-diagrams_11_diagram.png from test-diagrams_11_diagram.png
+2025-09-10 10:02:28,103 - INFO -   [INFO] Loaded test-diagrams_12_diagram.png from test-diagrams_12_diagram.png
+2025-09-10 10:02:28,103 - INFO -   [INFO] Loaded test-diagrams_13_diagram.png from test-diagrams_13_diagram.png
+2025-09-10 10:02:28,103 - INFO -   [INFO] Loaded test-diagrams_14_diagram.png from test-diagrams_14_diagram.png
+2025-09-10 10:02:28,103 - INFO - ✓ Generated: docs/word/test-diagrams.docx (size: 414,562 bytes)
+2025-09-10 10:02:28,103 - INFO - ============================================================
+2025-09-10 10:02:28,103 - INFO - DOCUMENT GENERATION SUMMARY
+2025-09-10 10:02:28,103 - INFO - Total documents generated: 2
+2025-09-10 10:02:28,103 - INFO - Successful: 2
+2025-09-10 10:02:28,103 - INFO - Failed: 0
+2025-09-10 10:02:28,103 - INFO -   ✓ PDF: docs/pdf/test-diagrams.pdf (414,795 bytes)
+2025-09-10 10:02:28,103 - INFO -   ✓ DOCX: docs/word/test-diagrams.docx (414,562 bytes)
+2025-09-10 10:02:28,103 - INFO - Log file: logs/document_generation_20250910_100222.log
+2025-09-10 10:02:28,103 - INFO - ============================================================

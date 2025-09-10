@@ -1,0 +1,164 @@
+# OpenCode Enhanced Pipeline Configuration
+# Updated with production insights from workflow logs
+
+# Subagent definitions with enhanced capabilities
+subagents:
+  workflow-orchestrator:
+    description: "Enhanced coordinator with parallel execution and checkpointing"
+    capabilities:
+      - "Coordinate parallel subagent execution"
+      - "Monitor pipeline progress with ETA"
+      - "Checkpoint/resume on failure"
+      - "Validate output quality"
+    tools: ["Task", "Read", "Write", "Bash", "Glob"]
+    enhancements:
+      - "Parallel processing for 70% time reduction"
+      - "Manifest-driven architecture"
+      - "Phase-level checkpointing"
+
+  mermaid-extractor-v2:
+    description: "Extract mermaid diagrams with intelligent naming and deduplication"
+    capabilities:
+      - "Parse markdown for mermaid blocks"
+      - "Generate descriptive .mmd filenames"
+      - "Create comprehensive extraction manifests"
+      - "Detect and skip duplicate/example diagrams"
+      - "Analyze diagram complexity"
+    tools: ["Read", "Write", "Glob"]
+    naming_pattern: "{source}_{number:02d}_{descriptive_type}.mmd"
+
+  image-generator-v2:
+    description: "Generate PNG images with proper scaling and parallel processing"
+    capabilities:
+      - "Execute mmdc with CORRECT parameters (-H not -h)"
+      - "Apply mandatory scaling attributes"
+      - "Parallel batch processing (4 workers)"
+      - "Retry with exponential backoff"
+    tools: ["Bash", "Glob", "Read"]
+    critical_fix: "Use -H for height, not -h"
+    scaling_mandatory: true
+
+  size-validator:
+    description: "Validate file sizes to ensure proper embedding"
+    capabilities:
+      - "Verify PDF > sum(image_sizes)"
+      - "Check for 0-byte files"
+      - "Validate expected size ranges"
+    validation_rule: "PDF must be > 100KB and > sum of images"
+
+  progress-reporter:
+    description: "Real-time progress updates with ETA"
+    capabilities:
+      - "Phase-level progress tracking"
+      - "ETA calculations"
+      - "Performance bottleneck detection"
+      - "Visual progress indicators"
+    update_interval: 30  # seconds
+
+  pipeline-validator:
+    description: "Comprehensive output validation"
+    capabilities:
+      - "Verify all files generated"
+      - "Check image embedding via --verbose"
+      - "Validate markdown references"
+      - "Size-based validation"
+    tools: ["Read", "Bash", "Glob"]
+
+  command-logger:
+    description: "Log EXACT commands for reproducibility"
+    capabilities:
+      - "Capture full command with parameters"
+      - "Log working directory"
+      - "Track execution time"
+      - "Store in JSON format"
+
+# Enhanced pipeline configuration
+pipeline:
+  # CRITICAL: Directory structure must be exact
+  input_dir: "docs/markdown/"
+  processing_dir: "docs/markdown_mermaid/"
+  output_dirs:
+    pdf: "docs/pdf/"
+    word: "docs/word/"
+    images: "docs/markdown_mermaid/images/"
+    mermaid: "docs/markdown_mermaid/mermaid/"
+  
+  # Performance optimizations
+  parallel_workers: 4
+  cache_enabled: true
+  checkpoint_enabled: true
+  
+  # Retry configuration
+  retry_attempts: 3
+  retry_delay: 2  # exponential backoff
+  
+  # Progress reporting
+  progress_reporting: true
+  progress_interval: 30
+
+# Tool requirements with version info
+prerequisites:
+  - name: "mermaid-cli"
+    command: "mmdc --version"
+    min_version: "10.2.4"
+    install: "npm install -g @mermaid-js/mermaid-cli"
+  - name: "pandoc"
+    command: "pandoc --version"
+    min_version: "3.6.4"
+    install: "brew install pandoc"
+  - name: "xelatex"
+    command: "xelatex --version"
+    install: "brew install --cask mactex-no-gui"
+
+# Critical execution parameters
+execution:
+  # MUST run pandoc from markdown_mermaid directory!
+  pandoc_working_dir: "docs/markdown_mermaid/"
+  pandoc_flags:
+    - "--pdf-engine=xelatex"
+    - "--toc"
+    - "--toc-depth=3"
+    - "--number-sections"
+    - "--highlight-style=tango"
+    - "-V geometry:margin=1in"
+    - "-V colorlinks=true"
+    - "--verbose"  # Essential for validation
+  
+  # mmdc parameters (CRITICAL: -H not -h)
+  mmdc_params:
+    width: 800
+    height: 600  # Use -H flag!
+    theme: "default"
+    background: "white"
+
+# Validation thresholds
+validation:
+  min_pdf_size_kb: 100
+  min_image_size_bytes: 1000
+  max_image_dimensions: [2000, 2000]
+  scaling_rules:
+    - height_gt_700: "{height=60%}"
+    - height_gt_600: "{height=70%}"
+    - width_gt_600: "{width=70%}"
+    - default: "{width=70%}"
+
+# Error handling with recovery
+error_handling:
+  retry_attempts: 3
+  utf_fallback: true
+  continue_on_error: false
+  save_checkpoint: true
+  provide_recovery_commands: true
+
+# Logging configuration
+logging:
+  format: "json"
+  level: "info"
+  log_commands: true
+  log_timing: true
+  log_sizes: true
+  use_emojis: true
+  files:
+    workflow: "logs/workflow_{timestamp}.json"
+    progress: "logs/progress_{timestamp}.json"
+    commands: "logs/commands_{timestamp}.json"

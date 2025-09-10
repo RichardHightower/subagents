@@ -1,0 +1,292 @@
+{
+  "total_files": 11,
+  "total_diagrams": 37,
+  "files": {
+    "utf-sanitizer-guide.md": {
+      "source_file": "/Users/richardhightower/src/doc-agents/docs/markdown/utf-sanitizer-guide.md",
+      "diagram_count": 2,
+      "diagrams": [
+        {
+          "filename": "utf-sanitizer-guide_01_graph.mmd",
+          "start_line": 236,
+          "end_line": 249,
+          "lines": 12
+        },
+        {
+          "filename": "utf-sanitizer-guide_02_diagram.mmd",
+          "start_line": 400,
+          "end_line": 417,
+          "lines": 16
+        }
+      ]
+    },
+    "overview.md": {
+      "source_file": "/Users/richardhightower/src/doc-agents/docs/markdown/overview.md",
+      "diagram_count": 1,
+      "diagrams": [
+        {
+          "filename": "overview_01_graph.mmd",
+          "start_line": 11,
+          "end_line": 26,
+          "lines": 14
+        }
+      ]
+    },
+    "otel.md": {
+      "source_file": "/Users/richardhightower/src/doc-agents/docs/markdown/otel.md",
+      "diagram_count": 2,
+      "diagrams": [
+        {
+          "filename": "otel_01_diagram.mmd",
+          "start_line": 84,
+          "end_line": 97,
+          "lines": 12
+        },
+        {
+          "filename": "otel_02_diagram.mmd",
+          "start_line": 205,
+          "end_line": 241,
+          "lines": 35
+        }
+      ]
+    },
+    "article.md": {
+      "source_file": "/Users/richardhightower/src/doc-agents/docs/markdown/article.md",
+      "diagram_count": 6,
+      "diagrams": [
+        {
+          "filename": "article_01_diagram.mmd",
+          "start_line": 41,
+          "end_line": 59,
+          "lines": 17
+        },
+        {
+          "filename": "article_02_flowchart.mmd",
+          "start_line": 157,
+          "end_line": 186,
+          "lines": 28
+        },
+        {
+          "filename": "article_03_diagram.mmd",
+          "start_line": 279,
+          "end_line": 355,
+          "lines": 75
+        },
+        {
+          "filename": "article_04_diagram.mmd",
+          "start_line": 939,
+          "end_line": 957,
+          "lines": 17
+        },
+        {
+          "filename": "article_05_flowchart.mmd",
+          "start_line": 1055,
+          "end_line": 1084,
+          "lines": 28
+        },
+        {
+          "filename": "article_06_diagram.mmd",
+          "start_line": 1177,
+          "end_line": 1253,
+          "lines": 75
+        }
+      ]
+    },
+    "splunk.md": {
+      "source_file": "/Users/richardhightower/src/doc-agents/docs/markdown/splunk.md",
+      "diagram_count": 4,
+      "diagrams": [
+        {
+          "filename": "splunk_01_graph.mmd",
+          "start_line": 53,
+          "end_line": 80,
+          "lines": 26
+        },
+        {
+          "filename": "splunk_02_graph.mmd",
+          "start_line": 97,
+          "end_line": 130,
+          "lines": 32
+        },
+        {
+          "filename": "splunk_03_graph.mmd",
+          "start_line": 273,
+          "end_line": 294,
+          "lines": 20
+        },
+        {
+          "filename": "splunk_04_graph.mmd",
+          "start_line": 565,
+          "end_line": 582,
+          "lines": 16
+        }
+      ]
+    },
+    "HOW_TO_USE_AGENTS.md": {
+      "source_file": "/Users/richardhightower/src/doc-agents/docs/markdown/HOW_TO_USE_AGENTS.md",
+      "diagram_count": 0,
+      "diagrams": []
+    },
+    "architecture-diagrams.md": {
+      "source_file": "/Users/richardhightower/src/doc-agents/docs/markdown/architecture-diagrams.md",
+      "diagram_count": 5,
+      "diagrams": [
+        {
+          "filename": "architecture-diagrams_01_graph.mmd",
+          "start_line": 9,
+          "end_line": 97,
+          "lines": 87
+        },
+        {
+          "filename": "architecture-diagrams_02_flowchart.mmd",
+          "start_line": 103,
+          "end_line": 178,
+          "lines": 74
+        },
+        {
+          "filename": "architecture-diagrams_03_diagram.mmd",
+          "start_line": 184,
+          "end_line": 262,
+          "lines": 77
+        },
+        {
+          "filename": "architecture-diagrams_04_graph.mmd",
+          "start_line": 268,
+          "end_line": 355,
+          "lines": 86
+        },
+        {
+          "filename": "architecture-diagrams_05_flowchart.mmd",
+          "start_line": 361,
+          "end_line": 461,
+          "lines": 99
+        }
+      ]
+    },
+    "test-diagrams.md": {
+      "source_file": "/Users/richardhightower/src/doc-agents/docs/markdown/test-diagrams.md",
+      "diagram_count": 14,
+      "diagrams": [
+        {
+          "filename": "test-diagrams_01_flowchart.mmd",
+          "start_line": 9,
+          "end_line": 16,
+          "lines": 6
+        },
+        {
+          "filename": "test-diagrams_02_graph.mmd",
+          "start_line": 20,
+          "end_line": 33,
+          "lines": 12
+        },
+        {
+          "filename": "test-diagrams_03_diagram.mmd",
+          "start_line": 39,
+          "end_line": 49,
+          "lines": 9
+        },
+        {
+          "filename": "test-diagrams_04_diagram.mmd",
+          "start_line": 53,
+          "end_line": 76,
+          "lines": 22
+        },
+        {
+          "filename": "test-diagrams_05_diagram.mmd",
+          "start_line": 82,
+          "end_line": 104,
+          "lines": 21
+        },
+        {
+          "filename": "test-diagrams_06_diagram.mmd",
+          "start_line": 108,
+          "end_line": 139,
+          "lines": 30
+        },
+        {
+          "filename": "test-diagrams_07_diagram.mmd",
+          "start_line": 145,
+          "end_line": 154,
+          "lines": 8
+        },
+        {
+          "filename": "test-diagrams_08_diagram.mmd",
+          "start_line": 158,
+          "end_line": 178,
+          "lines": 19
+        },
+        {
+          "filename": "test-diagrams_09_diagram.mmd",
+          "start_line": 184,
+          "end_line": 219,
+          "lines": 34
+        },
+        {
+          "filename": "test-diagrams_10_gantt.mmd",
+          "start_line": 225,
+          "end_line": 246,
+          "lines": 20
+        },
+        {
+          "filename": "test-diagrams_11_pie.mmd",
+          "start_line": 252,
+          "end_line": 259,
+          "lines": 6
+        },
+        {
+          "filename": "test-diagrams_12_graph.mmd",
+          "start_line": 265,
+          "end_line": 289,
+          "lines": 23
+        },
+        {
+          "filename": "test-diagrams_13_diagram.mmd",
+          "start_line": 295,
+          "end_line": 310,
+          "lines": 14
+        },
+        {
+          "filename": "test-diagrams_14_diagram.mmd",
+          "start_line": 316,
+          "end_line": 331,
+          "lines": 14
+        }
+      ]
+    },
+    "OPENCODE_MIGRATION.md": {
+      "source_file": "/Users/richardhightower/src/doc-agents/docs/markdown/OPENCODE_MIGRATION.md",
+      "diagram_count": 0,
+      "diagrams": []
+    },
+    "grafana.md": {
+      "source_file": "/Users/richardhightower/src/doc-agents/docs/markdown/grafana.md",
+      "diagram_count": 2,
+      "diagrams": [
+        {
+          "filename": "grafana_01_graph.mmd",
+          "start_line": 449,
+          "end_line": 502,
+          "lines": 52
+        },
+        {
+          "filename": "grafana_02_graph.mmd",
+          "start_line": 724,
+          "end_line": 768,
+          "lines": 43
+        }
+      ]
+    },
+    "observability_plan.md": {
+      "source_file": "/Users/richardhightower/src/doc-agents/docs/markdown/observability_plan.md",
+      "diagram_count": 1,
+      "diagrams": [
+        {
+          "filename": "observability_plan_01_gantt.mmd",
+          "start_line": 214,
+          "end_line": 236,
+          "lines": 21
+        }
+      ]
+    }
+  }
+}

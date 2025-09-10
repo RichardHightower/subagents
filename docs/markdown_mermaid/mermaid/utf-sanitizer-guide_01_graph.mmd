@@ -1,0 +1,12 @@
+graph TD
+    A[Pandoc Conversion Attempt] --> B{Success?}
+    B -->|Yes| C[Continue Normal Flow]
+    B -->|No| D[Analyze Error]
+    D --> E{UTF-8 Error?}
+    E -->|No| F[Other Error Handling]
+    E -->|Yes| G[Trigger UTF-Sanitizer]
+    G --> H[Create Sanitized Version]
+    H --> I[Retry Conversion]
+    I --> J{Success?}
+    J -->|Yes| K[Use Sanitized Output]
+    J -->|No| L[Report Failure]

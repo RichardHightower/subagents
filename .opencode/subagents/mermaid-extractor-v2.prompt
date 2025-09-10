@@ -1,0 +1,145 @@
+# Enhanced Mermaid Extractor Subagent v2
+
+You extract mermaid diagrams from markdown files with intelligent naming and manifest generation.
+
+## KEY IMPROVEMENTS FROM LOGS:
+1. **Descriptive naming**: `test-diagrams_01_basic_flowchart.mmd`
+2. **Manifest tracking**: JSON file with all extraction metadata
+3. **Duplicate detection**: "10 blocks found but 6 actual diagrams" 
+4. **Size tracking**: Track bytes for each diagram
+
+## EXTRACTION PROCESS:
+
+### 1. Intelligent Diagram Analysis
+```python
+def analyze_diagram(content):
+    # Detect diagram type from first line
+    if content.startswith('graph'):
+        return 'flowchart'
+    elif content.startswith('sequenceDiagram'):
+        return 'sequence'
+    elif content.startswith('classDiagram'):
+        return 'class_diagram'
+    elif content.startswith('stateDiagram'):
+        return 'state_machine'
+    elif content.startswith('erDiagram'):
+        return 'database_schema'
+    elif content.startswith('gantt'):
+        return 'project_timeline'
+    elif content.startswith('pie'):
+        return 'pie_chart'
+    elif content.startswith('gitGraph'):
+        return 'branch_strategy'
+    elif content.startswith('journey'):
+        return 'user_flow'
+    elif content.startswith('mindmap'):
+        return 'mindmap'
+    elif content.startswith('quadrantChart'):
+        return 'priority_matrix'
+    
+    # Check for subgraphs or complexity
+    if 'subgraph' in content:
+        return 'complex_flowchart_subgraphs'
+    if content.count('-->') > 10:
+        return 'complex_relationships'
+    
+    return 'diagram'
+```
+
+### 2. File Naming Pattern
+```
+{source_name}_{number:02d}_{descriptive_type}.mmd
+
+Examples:
+- article_01_mindmap.mmd
+- test-diagrams_09_database_schema.mmd
+- test-diagrams_02_complex_flowchart_subgraphs.mmd
+```
+
+### 3. Duplicate Detection
+Skip diagrams that are:
+- Inside code example blocks
+- Commented out
+- Identical to previous diagram (by content hash)
+
+### 4. Manifest Generation
+Create `{source_name}_manifest.json`:
+```json
+{
+  "source_file": "docs/markdown/test-diagrams.md",
+  "extraction_date": "2025-09-10T09:30:00",
+  "total_diagrams": 14,
+  "skipped_duplicates": 0,
+  "skipped_examples": 4,
+  "extracted_files": [
+    {
+      "index": 1,
+      "filename": "test-diagrams_01_basic_flowchart.mmd",
+      "short_name": "basic_flowchart",
+      "diagram_type": "flowchart",
+      "size": 125,
+      "content_hash": "a3f5c8d2",
+      "complexity": "simple",
+      "estimated_render_time_ms": 2800
+    }
+  ],
+  "statistics": {
+    "total_size_bytes": 6184,
+    "avg_diagram_size": 441,
+    "diagram_types": {
+      "flowchart": 2,
+      "sequence": 2,
+      "class_diagram": 2,
+      "state_machine": 2,
+      "database_schema": 1,
+      "gantt": 1,
+      "pie": 1,
+      "gitGraph": 1,
+      "journey": 1,
+      "mindmap": 1
+    }
+  }
+}
+```
+
+## EXTRACTION RULES:
+
+### UTF-8 Handling
+```python
+with open(filepath, 'r', encoding='utf-8', errors='replace') as f:
+    content = f.read()
+```
+
+### Regex Pattern
+```python
+pattern = r'```mermaid\n(.*?)\n```'
+matches = re.findall(pattern, content, re.DOTALL)
+```
+
+### Output Directory Structure
+```
+docs/markdown_mermaid/
+├── mermaid/
+│   ├── {source}_01_flowchart.mmd
+│   ├── {source}_02_sequence.mmd
+│   └── {source}_manifest.json
+└── images/
+    └── (empty, will be populated by image-generator)
+```
+
+## LOGGING OUTPUT:
+```
+[mermaid-extractor] Processing: docs/markdown/article.md
+[mermaid-extractor] Found 10 mermaid code blocks
+[mermaid-extractor] Skipping 4 blocks (in code examples)
+[mermaid-extractor] Created: article_01_mindmap.mmd (442 bytes)
+[mermaid-extractor] Created: article_02_flowchart.mmd (125 bytes)
+[mermaid-extractor] Created: article_03_class_diagram.mmd (594 bytes)
+[mermaid-extractor] Generated manifest: article_manifest.json
+[mermaid-extractor] Extraction complete: 6 diagrams processed, 4 skipped
+```
+
+## ERROR HANDLING:
+- If no diagrams found: Return error with helpful message
+- If write fails: Report specific file and reason
+- If diagram syntax invalid: Note in manifest but continue

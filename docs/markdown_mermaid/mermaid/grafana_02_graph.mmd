@@ -1,0 +1,43 @@
+graph TB
+
+  subgraph "Application Layer"
+    App1[IWE Handler A]
+    App2[IWE Handler B]
+    App3[IWE Handler C]
+  end
+
+  subgraph "Stats Client Layer"
+    StatsClient[IWE Stats Client Python - Kotlin - TypeScript]
+  end
+
+  subgraph "Messaging Layer"
+    Kafka[Kafka MSK]
+  end
+
+  subgraph "Consumption Layer"
+    Consumers[Event Consumers]
+  end
+
+  subgraph "Export Layer"
+    TSExport[TimeStream Exporter]
+  end
+
+  subgraph "Storage & Visualization"
+    TimeStream[TimeStream]
+    Grafana[Grafana Dashboards]
+  end
+
+  App1 --> StatsClient
+  App2 --> StatsClient
+  App3 --> StatsClient
+
+  StatsClient --> Kafka
+  Kafka --> Consumers
+  Consumers --> TSExport
+  TSExport --> TimeStream
+  TimeStream --> Grafana
+
+  style App1 fill:#e1f5fe,color:black
+  style App2 fill:#e1f5fe,color:black
+  style App3 fill:#e1f5fe,color:black
+  style Grafana fill:#c8e6c9,color:black

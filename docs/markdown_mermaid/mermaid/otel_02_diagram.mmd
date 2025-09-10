@@ -1,0 +1,35 @@
+classDiagram
+    class OtelBaseConsumer {
+        +OpenTelemetry openTelemetry
+        +Tracer tracer
+        +Meter meter
+        +processRecord(record)
+        +createSpanFromRecord(record, operationName)
+    }
+    
+    class OtelJobEventConsumer {
+        +Counter jobProcessingCounter
+        +Histogram jobDurationHistogram
+        +processJobEvent(record)
+    }
+    
+    class OtelStatEventConsumer {
+        +Map<String, Counter> statMetrics
+        +processStatEvent(record)
+        +getOrCreateMetric(statName)
+    }
+    
+    class OtelLogEventConsumer {
+        +Counter logCounter
+        +processLogEvent(record)
+    }
+    
+    OtelBaseConsumer <|-- OtelJobEventConsumer
+    OtelBaseConsumer <|-- OtelStatEventConsumer
+    OtelBaseConsumer <|-- OtelLogEventConsumer
+    
+    note for OtelBaseConsumer "Abstract base class with common OTEL functionality"
+    note for OtelJobEventConsumer "Processes job status events from Kafka"
+    note for OtelStatEventConsumer "Processes statistics events from Kafka"
+    note for OtelLogEventConsumer "Processes log events from Kafka"
+

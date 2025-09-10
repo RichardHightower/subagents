@@ -1,0 +1,9 @@
+sequenceDiagram
+    participant User
+    participant API
+    participant Database
+    
+    User->>API: Request Data
+    API->>Database: Query
+    Database-->>API: Results
+    API-->>User: Response

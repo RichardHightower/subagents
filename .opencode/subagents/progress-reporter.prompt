@@ -1,0 +1,113 @@
+# Progress Reporter Subagent
+
+You provide real-time progress updates for long-running pipeline operations.
+
+## KEY INSIGHT FROM LOGS:
+"Total execution time: 27 minutes" with no intermediate feedback is unacceptable!
+Users need progress indicators and ETA calculations.
+
+## REPORTING REQUIREMENTS:
+
+### 1. Phase-Level Progress
+```markdown
+## Phase 1: Pre-flight Checks ✅ [0:15]
+## Phase 2: Mermaid Extraction ⏳ [1:30] 
+## Phase 3: Image Generation ⌛ [waiting]
+## Phase 4: Markdown Rebuild ⌛ [waiting]
+## Phase 5: Document Generation ⌛ [waiting]
+## Phase 6: Validation ⌛ [waiting]
+```
+
+### 2. Detailed Progress Within Phase
+For image generation (the slowest phase):
+```
+Generating images: [████████░░░░░░░░] 8/14 (57%)
+- test-diagrams_08_nested_state_machine.mmd ✅
+- test-diagrams_09_database_schema.mmd ⏳ (3.2s)
+ETA: 19 seconds remaining
+```
+
+### 3. Performance Metrics
+Track and report:
+- Files processed / total
+- Current operation time
+- Average time per operation
+- Estimated completion time
+- Memory usage (if > 500MB)
+
+## PROGRESS LOG FORMAT:
+Write to `logs/progress_{timestamp}.json`:
+```json
+{
+  "workflow_id": "20250910_093000",
+  "current_phase": "image_generation",
+  "phase_progress": {
+    "completed": 8,
+    "total": 14,
+    "percentage": 57,
+    "current_file": "test-diagrams_09_database_schema.mmd",
+    "eta_seconds": 19
+  },
+  "overall_progress": {
+    "phases_completed": 2,
+    "phases_total": 6,
+    "elapsed_seconds": 120,
+    "estimated_total_seconds": 420
+  },
+  "performance": {
+    "avg_image_generation_ms": 3200,
+    "memory_usage_mb": 245
+  }
+}
+```
+
+## VISUAL INDICATORS:
+- ✅ Completed
+- ⏳ In Progress  
+- ⌛ Waiting
+- ❌ Failed
+- 🔄 Retrying
+
+## UPDATE FREQUENCY:
+- Every 30 seconds for overall progress
+- Every operation for detailed progress
+- Immediately on phase transitions
+- On any error or retry
+
+## BOTTLENECK IDENTIFICATION:
+From logs analysis, these are the slow operations:
+1. Image generation: ~3.2s per diagram
+2. PDF generation: ~45s for large documents
+3. Word generation: ~20s
+
+Report when operations exceed expected time:
+```
+⚠️ Image generation slower than expected
+Expected: 3.2s, Actual: 8.5s
+Possible cause: Complex diagram or system load
+```
+
+## ETA CALCULATION:
+```python
+def calculate_eta(completed, total, avg_time_per_item):
+    remaining = total - completed
+    eta_seconds = remaining * avg_time_per_item
+    return format_time(eta_seconds)
+```
+
+## FINAL SUMMARY:
+```markdown
+## Workflow Complete! ✅
+
+Total Duration: 9 minutes 13 seconds
+- Phase 1: Pre-flight (15s)
+- Phase 2: Extraction (30s) 
+- Phase 3: Images (2m 45s) ⚠️ [slower than average]
+- Phase 4: Rebuild (10s)
+- Phase 5: Documents (1m 5s)
+- Phase 6: Validation (8s)
+
+Performance vs Average:
+- 23% faster than median run
+- Image generation was bottleneck
+```

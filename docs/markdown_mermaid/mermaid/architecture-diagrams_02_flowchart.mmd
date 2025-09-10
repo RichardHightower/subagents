@@ -1,0 +1,74 @@
+flowchart TD
+    %% Input Stage
+    START([User Places MD Files<br/>in docs/markdown/])
+    
+    %% Stage 1: Extraction
+    EXTRACT[mermaid-extractor<br/>Scans markdown files]
+    MERMAID_FILES[*.mmd files<br/>docs/markdown_mermaid/mermaid/]
+    MANIFEST[manifest.json<br/>Diagram metadata]
+    
+    %% Stage 2: Image Generation
+    GENERATE[image-generator<br/>Creates PNG images]
+    IMAGES[*.png files<br/>docs/markdown_mermaid/images/]
+    
+    %% Stage 3: Markdown Rebuilding
+    REBUILD[markdown-rebuilder<br/>Replace diagrams with images]
+    MODIFIED_MD[Modified *.md<br/>docs/markdown_mermaid/]
+    
+    %% Stage 4: Format Conversion
+    CONVERT[pandoc-converter<br/>Generate final formats]
+    PDF_OUT[*.pdf files<br/>docs/pdf/]
+    WORD_OUT[*.docx files<br/>docs/word/]
+    
+    %% Error Handling Branch
+    UTF_ERROR{UTF Encoding<br/>Error?}
+    SANITIZE[utf-sanitizer<br/>Create ASCII-safe version]
+    SANITIZED_MD[*_PDF.md files<br/>ASCII-safe markdown]
+    
+    %% Final Organization
+    ORGANIZE[file-organizer<br/>Final cleanup & verification]
+    COMPLETE([Processing Complete])
+    
+    %% Main Flow
+    START --> EXTRACT
+    EXTRACT --> MERMAID_FILES
+    EXTRACT --> MANIFEST
+    MERMAID_FILES --> GENERATE
+    GENERATE --> IMAGES
+    IMAGES --> REBUILD
+    EXTRACT --> REBUILD
+    REBUILD --> MODIFIED_MD
+    MODIFIED_MD --> CONVERT
+    
+    %% Conversion Outcomes
+    CONVERT --> UTF_ERROR
+    UTF_ERROR -->|No Errors| PDF_OUT
+    UTF_ERROR -->|No Errors| WORD_OUT
+    UTF_ERROR -->|UTF Errors| SANITIZE
+    
+    %% Error Recovery
+    SANITIZE --> SANITIZED_MD
+    SANITIZED_MD --> CONVERT
+    
+    %% Final Steps
+    PDF_OUT --> ORGANIZE
+    WORD_OUT --> ORGANIZE
+    ORGANIZE --> COMPLETE
+    
+    %% File Naming Annotations
+    MERMAID_FILES -.->|filename_NN_description.mmd| GENERATE
+    IMAGES -.->|same base name + .png| REBUILD
+    SANITIZED_MD -.->|original_name_PDF.md| CONVERT
+
+    %% Styling
+    classDef userAction fill:#e8f5e8,stroke:#2e7d32,stroke-width:3px
+    classDef agent fill:#e1f5fe,stroke:#01579b,stroke-width:2px
+    classDef file fill:#f3e5f5,stroke:#7b1fa2,stroke-width:2px
+    classDef decision fill:#fff3e0,stroke:#ef6c00,stroke-width:2px
+    classDef output fill:#fce4ec,stroke:#c2185b,stroke-width:3px
+
+    class START,COMPLETE userAction
+    class EXTRACT,GENERATE,REBUILD,CONVERT,SANITIZE,ORGANIZE agent
+    class MERMAID_FILES,MANIFEST,IMAGES,MODIFIED_MD,SANITIZED_MD file
+    class UTF_ERROR decision
+    class PDF_OUT,WORD_OUT output

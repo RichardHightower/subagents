@@ -1,0 +1,30 @@
+classDiagram
+    class Order {
+        +String orderId
+        +Date orderDate
+        +calculateTotal()
+    }
+    
+    class Customer {
+        +String customerId
+        +String name
+        +String email
+        +placeOrder()
+    }
+    
+    class Product {
+        +String productId
+        +String name
+        +float price
+        +checkStock()
+    }
+    
+    class OrderItem {
+        +int quantity
+        +float subtotal
+        +applyDiscount()
+    }
+    
+    Customer "1" --> "*" Order : places
+    Order "1" --> "*" OrderItem : contains
+    OrderItem "*" --> "1" Product : references

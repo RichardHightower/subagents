@@ -1,0 +1,28 @@
+flowchart TD
+    Start([User Request]) --> Orchestrator[Workflow Orchestrator]
+
+    Orchestrator --> FileOrg1[File Organizer<br>Setup Directories]
+    FileOrg1 --> Extractor[Mermaid Extractor<br>Find Diagrams]
+
+    Extractor --> ImageGen[Image Generator<br>Create PNGs]
+    ImageGen --> Rebuilder[Markdown Rebuilder<br>Update Links]
+
+    Rebuilder --> Pandoc[Pandoc Converter<br>Generate Docs]
+
+    Pandoc --> Decision{UTF-8 Errors?}
+    Decision -->|Yes| Sanitizer[UTF Sanitizer<br>Clean Text]
+    Decision -->|No| FileOrg2[File Organizer<br>Final Cleanup]
+
+    Sanitizer --> Pandoc2[Pandoc Converter<br>Retry]
+    Pandoc2 --> FileOrg2
+
+    FileOrg2 --> End([Complete])
+
+    classDef process fill:#bbdefb,stroke:#1976d2,stroke-width:2px,color:#333333
+    classDef decision fill:#fff9c4,stroke:#fbc02d,stroke-width:2px,color:#333333
+    classDef start fill:#c8e6c9,stroke:#43a047,stroke-width:2px,color:#333333
+
+    class Orchestrator,Extractor,ImageGen,Rebuilder,Pandoc,Pandoc2,Sanitizer,FileOrg1,FileOrg2 process
+    class Decision decision
+    class Start,End start
+

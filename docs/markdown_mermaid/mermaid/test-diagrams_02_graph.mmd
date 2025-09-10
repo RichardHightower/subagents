@@ -1,0 +1,12 @@
+flowchart LR
+    subgraph Production
+        P1[Web Server] --> P2[App Server]
+        P2 --> P3[(Database)]
+    end
+    
+    subgraph Development
+        D1[Local Server] --> D2[Test DB]
+    end
+    
+    D1 -.->|Deploy| P1
+    D2 -.->|Migrate| P3

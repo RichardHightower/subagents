@@ -1,0 +1,33 @@
+exclude_pattern: null
+forbidden_dirs:
+- __pycache__
+- dist
+- node_modules
+- cdk.out
+- env
+- venv
+- .venv
+- .idea
+- build
+include_pattern: null
+log_level: INFO
+max_file_size: 204800
+outfile: project_structure.md
+project_path: .
+supported_extensions:
+  .avsc: avro
+  .cs: csharp
+  .go: go
+  .java: java
+  .js: javascript
+  .kt: kotlin
+  .kts: kotlin
+  .py: python
+  .sh: bash
+  .sql: sql
+  .toml: toml
+  .ts: typescript
+  .xml: xml
+  .yaml: yaml
+  .md: markdown
+

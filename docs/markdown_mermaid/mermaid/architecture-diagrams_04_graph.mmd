@@ -1,0 +1,86 @@
+graph TB
+    subgraph "Doc-Agents System"
+        subgraph "Coordination Layer"
+            WO[workflow-orchestrator<br/>• End-to-end pipeline coordination<br/>• Error recovery and retry logic<br/>• Progress monitoring<br/>• Agent delegation]
+        end
+        
+        subgraph "Content Processing Agents"
+            ME[mermaid-extractor<br/>• Parse markdown files<br/>• Extract mermaid code blocks<br/>• Generate descriptive filenames<br/>• Create diagram manifests]
+            
+            MR[markdown-rebuilder<br/>• Replace mermaid blocks<br/>• Insert image references<br/>• Preserve original formatting<br/>• Maintain document structure]
+        end
+        
+        subgraph "Asset Generation Agents"
+            IG[image-generator<br/>• Execute mermaid CLI<br/>• Generate PNG/SVG images<br/>• Handle CLI errors<br/>• Optimize image quality]
+        end
+        
+        subgraph "Format Conversion Agents"
+            PC[pandoc-converter<br/>• Convert to PDF format<br/>• Convert to Word format<br/>• Detect UTF encoding issues<br/>• Apply conversion parameters]
+            
+            US[utf-sanitizer<br/>• Analyze UTF error messages<br/>• Replace problematic characters<br/>• Create ASCII-safe versions<br/>• Maintain readability]
+        end
+        
+        subgraph "Infrastructure Agents"
+            FO[file-organizer<br/>• Ensure directory structure<br/>• Manage file naming conventions<br/>• Cleanup temporary files<br/>• Generate summary reports]
+        end
+        
+        subgraph "External Dependencies"
+            MMDC[Mermaid CLI<br/>mmdc command]
+            PANDOC[Pandoc<br/>Document converter]
+        end
+        
+        subgraph "File System Structure"
+            INPUT[docs/markdown/<br/>Source files]
+            TEMP[docs/markdown_mermaid/<br/>Processing files]
+            OUTPUT[docs/pdf/ & docs/word/<br/>Final outputs]
+        end
+    end
+    
+    %% Agent Relationships
+    WO --> ME
+    WO --> IG
+    WO --> MR
+    WO --> PC
+    WO --> US
+    WO --> FO
+    
+    %% External Dependencies
+    IG --> MMDC
+    PC --> PANDOC
+    
+    %% File System Access
+    ME --> INPUT
+    ME --> TEMP
+    IG --> TEMP
+    MR --> INPUT
+    MR --> TEMP
+    PC --> TEMP
+    PC --> OUTPUT
+    US --> TEMP
+    FO --> INPUT
+    FO --> TEMP
+    FO --> OUTPUT
+    
+    %% Agent Interactions
+    ME -.->|Extracted files| IG
+    IG -.->|Generated images| MR
+    MR -.->|Modified markdown| PC
+    PC -.->|UTF errors| US
+    US -.->|Sanitized files| PC
+    
+    %% Styling
+    classDef coordinator fill:#ff9800,stroke:#e65100,stroke-width:3px,color:#fff
+    classDef content fill:#2196f3,stroke:#0d47a1,stroke-width:2px,color:#fff
+    classDef asset fill:#4caf50,stroke:#1b5e20,stroke-width:2px,color:#fff
+    classDef format fill:#9c27b0,stroke:#4a148c,stroke-width:2px,color:#fff
+    classDef infra fill:#607d8b,stroke:#263238,stroke-width:2px,color:#fff
+    classDef external fill:#f44336,stroke:#b71c1c,stroke-width:2px,color:#fff
+    classDef filesystem fill:#795548,stroke:#3e2723,stroke-width:2px,color:#fff
+    
+    class WO coordinator
+    class ME,MR content
+    class IG asset
+    class PC,US format
+    class FO infra
+    class MMDC,PANDOC external
+    class INPUT,TEMP,OUTPUT filesystem

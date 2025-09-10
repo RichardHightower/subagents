@@ -1,0 +1,75 @@
+classDiagram
+    class WorkflowOrchestrator {
+        responsibility: Main coordinator for pipeline
+        planExecution()
+        coordinateAgents()
+        manageState()
+        recoverFromErrors()
+        ensureQuality()
+    }
+    
+    class MermaidExtractor {
+        responsibility: Parse and extract diagrams
+        recognizePatterns()
+        extractContent()
+        nameFiles()
+        organizeOutput()
+        performQualityChecks()
+    }
+    
+    class ImageGenerator {
+        responsibility: Convert mermaid to images
+        verifyEnvironment()
+        processBatchFiles()
+        executeCLICommands()
+        controlQuality()
+        manageOutput()
+    }
+    
+    class MarkdownRebuilder {
+        responsibility: Update MD with image links
+        analyzeContent()
+        generateImageLinks()
+        replaceContent()
+        createOutput()
+        assureQuality()
+    }
+    
+    class PandocConverter {
+        responsibility: Generate PDF/Word docs
+        setupEnvironment()
+        generatePDF()
+        generateWord()
+        detectErrors()
+        manageOutput()
+    }
+    
+    class UTFSanitizer {
+        responsibility: Fix encoding issues
+        analyzeErrors()
+        replaceCharacters()
+        processContent()
+        generateOutput()
+    }
+    
+    class FileOrganizer {
+        responsibility: Maintain file structure
+        setupDirectories()
+        organizeOutputs()
+        cleanupTemporary()
+        archiveResults()
+    }
+    
+    WorkflowOrchestrator --> MermaidExtractor: delegates extraction
+    WorkflowOrchestrator --> ImageGenerator: delegates conversion
+    WorkflowOrchestrator --> MarkdownRebuilder: delegates rebuilding
+    WorkflowOrchestrator --> PandocConverter: delegates document generation
+    WorkflowOrchestrator --> UTFSanitizer: delegates when errors occur
+    WorkflowOrchestrator --> FileOrganizer: delegates file management
+    MermaidExtractor ..> FileOrganizer: uses directory structure
+    ImageGenerator ..> MermaidExtractor: processes extracted files
+    MarkdownRebuilder ..> ImageGenerator: references generated images
+    PandocConverter ..> MarkdownRebuilder: converts rebuilt markdown
+    PandocConverter ..> UTFSanitizer: requests sanitization
+    UTFSanitizer ..> FileOrganizer: saves sanitized files
+

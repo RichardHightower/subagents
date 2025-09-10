@@ -1,0 +1,22 @@
+sequenceDiagram
+    participant Client
+    participant Server
+    participant Cache
+    
+    Note over Client,Server: Authentication Flow
+    
+    Client->>Server: Login Request
+    activate Server
+    Server->>Cache: Check Session
+    
+    alt Session Valid
+        Cache-->>Server: Session Data
+        Server-->>Client: Welcome Back
+    else Session Invalid
+        Server->>Server: Validate Credentials
+        loop Retry up to 3 times
+            Server->>Cache: Store Session
+        end
+        Server-->>Client: New Session
+    end
+    deactivate Server

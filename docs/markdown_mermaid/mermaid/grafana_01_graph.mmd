@@ -1,0 +1,52 @@
+graph TB
+    subgraph "User Access Layer"
+        Users[Dashboard Users]
+        API[API Consumers]
+    end
+
+    subgraph "AWS Infrastructure"
+        subgraph "Network Layer"
+            ALB[Application Load Balancer<br/>with SSL Termination]
+            WAF[AWS WAF<br/>Security Rules]
+        end
+
+        subgraph "AWS Fargate"
+            subgraph "Grafana Deployment"
+                GT[Grafana Task<br/>Single Instance]
+            end
+        end
+
+        subgraph "Supporting Services"
+            Cache[ElastiCache Redis<br/>Query Results & Sessions]
+            RDS[RDS PostgreSQL<br/>Grafana Configuration]
+        end
+
+        subgraph "Data Sources"
+            TS[(TimeStream<br/>Time-series Data)]
+            S3[S3 Bucket<br/>Dashboard Backups]
+        end
+
+        subgraph "Authentication"
+            OIDC[OIDC Provider<br/>SSO Integration]
+            IAM[IAM Roles<br/>Task Execution]
+        end
+    end
+
+    Users --> WAF
+    API --> WAF
+    WAF --> ALB
+    ALB --> GT
+
+    GT --> Cache
+    GT --> RDS
+    GT --> TS
+    GT --> S3
+
+    OIDC --> GT
+    IAM --> TS
+    IAM --> S3
+
+    style Users fill:#e1f5fe,color:black
+    style TS fill:#ffcdd2,color:black
+    style GT fill:#c8e6c9,color:black
+

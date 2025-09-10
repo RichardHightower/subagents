@@ -1,0 +1,260 @@
+{
+  "total_files": 37,
+  "successful": 34,
+  "failed": 3,
+  "results": [
+    {
+      "status": "success",
+      "mmd_file": "architecture-diagrams_01_graph.mmd",
+      "png_file": "architecture-diagrams_01_graph.png",
+      "size_bytes": 82761,
+      "height_param": 800
+    },
+    {
+      "status": "failed",
+      "mmd_file": "architecture-diagrams_02_flowchart.mmd",
+      "error": "\nError: Evaluation failed: Error: Parse error on line 2:\n...br/>in docs/markdown/])    EXTRACT[merm\n-----------------------^\nExpecting 'SPACE', 'GRAPH', 'DIR', 'subgraph', 'end', 'AMP', 'STADIUMEND', 'ALPHA', 'COLON', 'TAGEND', 'START_LINK', 'STYLE', 'LINKSTYLE', 'CLASSDEF', 'CLASS', 'CLICK', 'DOWN', 'UP', 'DEFAULT', 'NUM', 'COMMA', 'MINUS', 'BRKT', 'DOT', 'PCT', 'TAGSTART', 'PUNCTUATION', 'UNICODE_TEXT', 'PLUS', 'EQUALS', 'MULT', 'UNDERSCORE', got 'INVTRAPEND'\n    at W0.parseError (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/dist/index.html:99:30358)\n    at W0.parse (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/dist/index.html:101:179)\n    at H0e.parser.parse (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/dist/index.html:81:299)\n    at H0e.parse (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/dist/index.html:81:539)\n    at new H0e (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/dist/index.html:81:421)\n    at _4A (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/dist/index.html:81:845)\n    at async Object.cat [as render] (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/dist/index.html:88:579)\n    at ExecutionContext._ExecutionContext_evaluate (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/node_modules/puppeteer-core/lib/esm/puppeteer/common/ExecutionContext.js:254:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async ExecutionContext.evaluate (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/node_modules/puppeteer-core/lib/esm/puppeteer/common/ExecutionContext.js:143:16)\n    at async CDPJSHandle.evaluate (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/node_modules/puppeteer-core/lib/esm/puppeteer/common/JSHandle.js:56:16)\n    at async CDPElementHandle.$eval (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/node_modules/puppeteer-core/lib/esm/puppeteer/common/ElementHandle.js:86:24)\n    at async renderMermaid (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/src/index.js:246:22)\n    at async parseMMD (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/src/index.js:218:20)\n    at async run (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/src/index.js:477:20)\n    at async cli (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/src/index.js:184:3)\n\n"
+    },
+    {
+      "status": "success",
+      "mmd_file": "architecture-diagrams_03_diagram.mmd",
+      "png_file": "architecture-diagrams_03_diagram.png",
+      "size_bytes": 99731,
+      "height_param": 1200
+    },
+    {
+      "status": "failed",
+      "mmd_file": "architecture-diagrams_04_graph.mmd",
+      "error": "\nError: Evaluation failed: Error: Lexical error on line 4. Unrecognized text.\n...ow-orchestrator<br/>\u2022 End-to-end pipelin\n-----------------------^\n    at W0.parseError (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/dist/index.html:99:30358)\n    at Object.parseError (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/dist/index.html:101:1277)\n    at Object.next (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/dist/index.html:103:1854)\n    at Object.lex (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/dist/index.html:104:92)\n    at Ep (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/dist/index.html:99:30986)\n    at W0.parse (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/dist/index.html:99:31233)\n    at H0e.parser.parse (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/dist/index.html:81:299)\n    at H0e.parse (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/dist/index.html:81:539)\n    at new H0e (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/dist/index.html:81:421)\n    at _4A (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/dist/index.html:81:845)\n    at async Object.cat [as render] (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/dist/index.html:88:579)\n    at ExecutionContext._ExecutionContext_evaluate (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/node_modules/puppeteer-core/lib/esm/puppeteer/common/ExecutionContext.js:254:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async ExecutionContext.evaluate (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/node_modules/puppeteer-core/lib/esm/puppeteer/common/ExecutionContext.js:143:16)\n    at async CDPJSHandle.evaluate (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/node_modules/puppeteer-core/lib/esm/puppeteer/common/JSHandle.js:56:16)\n    at async CDPElementHandle.$eval (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/node_modules/puppeteer-core/lib/esm/puppeteer/common/ElementHandle.js:86:24)\n    at async renderMermaid (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/src/index.js:246:22)\n    at async parseMMD (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/src/index.js:218:20)\n    at async run (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/src/index.js:477:20)\n    at async cli (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/src/index.js:184:3)\n\n"
+    },
+    {
+      "status": "failed",
+      "mmd_file": "architecture-diagrams_05_flowchart.mmd",
+      "error": "\nError: Evaluation failed: Error: Lexical error on line 61. Unrecognized text.\n...ency Validation<br/>\u2022 Check tool availab\n-----------------------^\n    at W0.parseError (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/dist/index.html:99:30358)\n    at Object.parseError (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/dist/index.html:101:1277)\n    at Object.next (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/dist/index.html:103:1854)\n    at Object.lex (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/dist/index.html:104:92)\n    at Ep (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/dist/index.html:99:30986)\n    at W0.parse (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/dist/index.html:99:31233)\n    at H0e.parser.parse (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/dist/index.html:81:299)\n    at H0e.parse (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/dist/index.html:81:539)\n    at new H0e (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/dist/index.html:81:421)\n    at _4A (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/dist/index.html:81:845)\n    at async Object.cat [as render] (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/dist/index.html:88:579)\n    at ExecutionContext._ExecutionContext_evaluate (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/node_modules/puppeteer-core/lib/esm/puppeteer/common/ExecutionContext.js:254:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async ExecutionContext.evaluate (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/node_modules/puppeteer-core/lib/esm/puppeteer/common/ExecutionContext.js:143:16)\n    at async CDPJSHandle.evaluate (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/node_modules/puppeteer-core/lib/esm/puppeteer/common/JSHandle.js:56:16)\n    at async CDPElementHandle.$eval (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/node_modules/puppeteer-core/lib/esm/puppeteer/common/ElementHandle.js:86:24)\n    at async renderMermaid (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/src/index.js:246:22)\n    at async parseMMD (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/src/index.js:218:20)\n    at async run (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/src/index.js:477:20)\n    at async cli (file:///opt/homebrew/lib/node_modules/@mermaid-js/mermaid-cli/src/index.js:184:3)\n\n"
+    },
+    {
+      "status": "success",
+      "mmd_file": "article_01_diagram.mmd",
+      "png_file": "article_01_diagram.png",
+      "size_bytes": 43243,
+      "height_param": 600
+    },
+    {
+      "status": "success",
+      "mmd_file": "article_02_flowchart.mmd",
+      "png_file": "article_02_flowchart.png",
+      "size_bytes": 59142,
+      "height_param": 600
+    },
+    {
+      "status": "success",
+      "mmd_file": "article_03_diagram.mmd",
+      "png_file": "article_03_diagram.png",
+      "size_bytes": 142004,
+      "height_param": 800
+    },
+    {
+      "status": "success",
+      "mmd_file": "article_04_diagram.mmd",
+      "png_file": "article_04_diagram.png",
+      "size_bytes": 43243,
+      "height_param": 600
+    },
+    {
+      "status": "success",
+      "mmd_file": "article_05_flowchart.mmd",
+      "png_file": "article_05_flowchart.png",
+      "size_bytes": 59142,
+      "height_param": 600
+    },
+    {
+      "status": "success",
+      "mmd_file": "article_06_diagram.mmd",
+      "png_file": "article_06_diagram.png",
+      "size_bytes": 142004,
+      "height_param": 800
+    },
+    {
+      "status": "success",
+      "mmd_file": "grafana_01_graph.mmd",
+      "png_file": "grafana_01_graph.png",
+      "size_bytes": 77598,
+      "height_param": 800
+    },
+    {
+      "status": "success",
+      "mmd_file": "grafana_02_graph.mmd",
+      "png_file": "grafana_02_graph.png",
+      "size_bytes": 51813,
+      "height_param": 600
+    },
+    {
+      "status": "success",
+      "mmd_file": "observability_plan_01_gantt.mmd",
+      "png_file": "observability_plan_01_gantt.png",
+      "size_bytes": 43417,
+      "height_param": 600
+    },
+    {
+      "status": "success",
+      "mmd_file": "otel_01_diagram.mmd",
+      "png_file": "otel_01_diagram.png",
+      "size_bytes": 31295,
+      "height_param": 1200
+    },
+    {
+      "status": "success",
+      "mmd_file": "otel_02_diagram.mmd",
+      "png_file": "otel_02_diagram.png",
+      "size_bytes": 43452,
+      "height_param": 600
+    },
+    {
+      "status": "success",
+      "mmd_file": "overview_01_graph.mmd",
+      "png_file": "overview_01_graph.png",
+      "size_bytes": 58433,
+      "height_param": 600
+    },
+    {
+      "status": "success",
+      "mmd_file": "splunk_01_graph.mmd",
+      "png_file": "splunk_01_graph.png",
+      "size_bytes": 56511,
+      "height_param": 600
+    },
+    {
+      "status": "success",
+      "mmd_file": "splunk_02_graph.mmd",
+      "png_file": "splunk_02_graph.png",
+      "size_bytes": 54836,
+      "height_param": 600
+    },
+    {
+      "status": "success",
+      "mmd_file": "splunk_03_graph.mmd",
+      "png_file": "splunk_03_graph.png",
+      "size_bytes": 39878,
+      "height_param": 600
+    },
+    {
+      "status": "success",
+      "mmd_file": "splunk_04_graph.mmd",
+      "png_file": "splunk_04_graph.png",
+      "size_bytes": 32551,
+      "height_param": 600
+    },
+    {
+      "status": "success",
+      "mmd_file": "test-diagrams_01_flowchart.mmd",
+      "png_file": "test-diagrams_01_flowchart.png",
+      "size_bytes": 13761,
+      "height_param": 600
+    },
+    {
+      "status": "success",
+      "mmd_file": "test-diagrams_02_graph.mmd",
+      "png_file": "test-diagrams_02_graph.png",
+      "size_bytes": 26878,
+      "height_param": 600
+    },
+    {
+      "status": "success",
+      "mmd_file": "test-diagrams_03_diagram.mmd",
+      "png_file": "test-diagrams_03_diagram.png",
+      "size_bytes": 17557,
+      "height_param": 1200
+    },
+    {
+      "status": "success",
+      "mmd_file": "test-diagrams_04_diagram.mmd",
+      "png_file": "test-diagrams_04_diagram.png",
+      "size_bytes": 51323,
+      "height_param": 1200
+    },
+    {
+      "status": "success",
+      "mmd_file": "test-diagrams_05_diagram.mmd",
+      "png_file": "test-diagrams_05_diagram.png",
+      "size_bytes": 19916,
+      "height_param": 600
+    },
+    {
+      "status": "success",
+      "mmd_file": "test-diagrams_06_diagram.mmd",
+      "png_file": "test-diagrams_06_diagram.png",
+      "size_bytes": 39566,
+      "height_param": 600
+    },
+    {
+      "status": "success",
+      "mmd_file": "test-diagrams_07_diagram.mmd",
+      "png_file": "test-diagrams_07_diagram.png",
+      "size_bytes": 21725,
+      "height_param": 600
+    },
+    {
+      "status": "success",
+      "mmd_file": "test-diagrams_08_diagram.mmd",
+      "png_file": "test-diagrams_08_diagram.png",
+      "size_bytes": 30570,
+      "height_param": 600
+    },
+    {
+      "status": "success",
+      "mmd_file": "test-diagrams_09_diagram.mmd",
+      "png_file": "test-diagrams_09_diagram.png",
+      "size_bytes": 37584,
+      "height_param": 600
+    },
+    {
+      "status": "success",
+      "mmd_file": "test-diagrams_10_gantt.mmd",
+      "png_file": "test-diagrams_10_gantt.png",
+      "size_bytes": 34224,
+      "height_param": 600
+    },
+    {
+      "status": "success",
+      "mmd_file": "test-diagrams_11_pie.mmd",
+      "png_file": "test-diagrams_11_pie.png",
+      "size_bytes": 47240,
+      "height_param": 600
+    },
+    {
+      "status": "success",
+      "mmd_file": "test-diagrams_12_graph.mmd",
+      "png_file": "test-diagrams_12_graph.png",
+      "size_bytes": 28119,
+      "height_param": 600
+    },
+    {
+      "status": "success",
+      "mmd_file": "test-diagrams_13_diagram.mmd",
+      "png_file": "test-diagrams_13_diagram.png",
+      "size_bytes": 27269,
+      "height_param": 600
+    },
+    {
+      "status": "success",
+      "mmd_file": "test-diagrams_14_diagram.mmd",
+      "png_file": "test-diagrams_14_diagram.png",
+      "size_bytes": 30606,
+      "height_param": 600
+    },
+    {
+      "status": "success",
+      "mmd_file": "utf-sanitizer-guide_01_graph.mmd",
+      "png_file": "utf-sanitizer-guide_01_graph.png",
+      "size_bytes": 55791,
+      "height_param": 600
+    },
+    {
+      "status": "success",
+      "mmd_file": "utf-sanitizer-guide_02_diagram.mmd",
+      "png_file": "utf-sanitizer-guide_02_diagram.png",
+      "size_bytes": 54469,
+      "height_param": 1200
+    }
+  ]
+}

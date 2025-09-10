@@ -1,0 +1,149 @@
+{
+  "timestamp": "2025-09-10T09:59:35.964666",
+  "source_file": "docs/markdown/test-diagrams.md",
+  "total_diagrams": 14,
+  "output_directory": "docs/markdown_mermaid",
+  "diagrams": [
+    {
+      "index": 1,
+      "mermaid_file": "test-diagrams_01_diagram.mmd",
+      "image_file": "test-diagrams_01_diagram.png",
+      "line_count": 6,
+      "status": "extracted",
+      "image_status": "success",
+      "image_size": 13761,
+      "generation_command": "mmdc -i docs/markdown_mermaid/test-diagrams_01_diagram.mmd -o docs/markdown_mermaid/test-diagrams_01_diagram.png -w 800 -H 1200 --theme default --backgroundColor white"
+    },
+    {
+      "index": 2,
+      "mermaid_file": "test-diagrams_02_diagram.mmd",
+      "image_file": "test-diagrams_02_diagram.png",
+      "line_count": 12,
+      "status": "extracted",
+      "image_status": "success",
+      "image_size": 26878,
+      "generation_command": "mmdc -i docs/markdown_mermaid/test-diagrams_02_diagram.mmd -o docs/markdown_mermaid/test-diagrams_02_diagram.png -w 800 -H 1200 --theme default --backgroundColor white"
+    },
+    {
+      "index": 3,
+      "mermaid_file": "test-diagrams_03_diagram.mmd",
+      "image_file": "test-diagrams_03_diagram.png",
+      "line_count": 9,
+      "status": "extracted",
+      "image_status": "success",
+      "image_size": 17557,
+      "generation_command": "mmdc -i docs/markdown_mermaid/test-diagrams_03_diagram.mmd -o docs/markdown_mermaid/test-diagrams_03_diagram.png -w 800 -H 1200 --theme default --backgroundColor white"
+    },
+    {
+      "index": 4,
+      "mermaid_file": "test-diagrams_04_diagram.mmd",
+      "image_file": "test-diagrams_04_diagram.png",
+      "line_count": 22,
+      "status": "extracted",
+      "image_status": "success",
+      "image_size": 51323,
+      "generation_command": "mmdc -i docs/markdown_mermaid/test-diagrams_04_diagram.mmd -o docs/markdown_mermaid/test-diagrams_04_diagram.png -w 800 -H 1200 --theme default --backgroundColor white"
+    },
+    {
+      "index": 5,
+      "mermaid_file": "test-diagrams_05_diagram.mmd",
+      "image_file": "test-diagrams_05_diagram.png",
+      "line_count": 21,
+      "status": "extracted",
+      "image_status": "success",
+      "image_size": 19916,
+      "generation_command": "mmdc -i docs/markdown_mermaid/test-diagrams_05_diagram.mmd -o docs/markdown_mermaid/test-diagrams_05_diagram.png -w 800 -H 1200 --theme default --backgroundColor white"
+    },
+    {
+      "index": 6,
+      "mermaid_file": "test-diagrams_06_diagram.mmd",
+      "image_file": "test-diagrams_06_diagram.png",
+      "line_count": 30,
+      "status": "extracted",
+      "image_status": "success",
+      "image_size": 39566,
+      "generation_command": "mmdc -i docs/markdown_mermaid/test-diagrams_06_diagram.mmd -o docs/markdown_mermaid/test-diagrams_06_diagram.png -w 800 -H 1200 --theme default --backgroundColor white"
+    },
+    {
+      "index": 7,
+      "mermaid_file": "test-diagrams_07_diagram.mmd",
+      "image_file": "test-diagrams_07_diagram.png",
+      "line_count": 8,
+      "status": "extracted",
+      "image_status": "success",
+      "image_size": 21725,
+      "generation_command": "mmdc -i docs/markdown_mermaid/test-diagrams_07_diagram.mmd -o docs/markdown_mermaid/test-diagrams_07_diagram.png -w 800 -H 1200 --theme default --backgroundColor white"
+    },
+    {
+      "index": 8,
+      "mermaid_file": "test-diagrams_08_diagram.mmd",
+      "image_file": "test-diagrams_08_diagram.png",
+      "line_count": 19,
+      "status": "extracted",
+      "image_status": "success",
+      "image_size": 30570,
+      "generation_command": "mmdc -i docs/markdown_mermaid/test-diagrams_08_diagram.mmd -o docs/markdown_mermaid/test-diagrams_08_diagram.png -w 800 -H 1200 --theme default --backgroundColor white"
+    },
+    {
+      "index": 9,
+      "mermaid_file": "test-diagrams_09_diagram.mmd",
+      "image_file": "test-diagrams_09_diagram.png",
+      "line_count": 34,
+      "status": "extracted",
+      "image_status": "success",
+      "image_size": 37584,
+      "generation_command": "mmdc -i docs/markdown_mermaid/test-diagrams_09_diagram.mmd -o docs/markdown_mermaid/test-diagrams_09_diagram.png -w 800 -H 1200 --theme default --backgroundColor white"
+    },
+    {
+      "index": 10,
+      "mermaid_file": "test-diagrams_10_diagram.mmd",
+      "image_file": "test-diagrams_10_diagram.png",
+      "line_count": 20,
+      "status": "extracted",
+      "image_status": "success",
+      "image_size": 34224,
+      "generation_command": "mmdc -i docs/markdown_mermaid/test-diagrams_10_diagram.mmd -o docs/markdown_mermaid/test-diagrams_10_diagram.png -w 800 -H 1200 --theme default --backgroundColor white"
+    },
+    {
+      "index": 11,
+      "mermaid_file": "test-diagrams_11_diagram.mmd",
+      "image_file": "test-diagrams_11_diagram.png",
+      "line_count": 6,
+      "status": "extracted",
+      "image_status": "success",
+      "image_size": 47240,
+      "generation_command": "mmdc -i docs/markdown_mermaid/test-diagrams_11_diagram.mmd -o docs/markdown_mermaid/test-diagrams_11_diagram.png -w 800 -H 1200 --theme default --backgroundColor white"
+    },
+    {
+      "index": 12,
+      "mermaid_file": "test-diagrams_12_diagram.mmd",
+      "image_file": "test-diagrams_12_diagram.png",
+      "line_count": 23,
+      "status": "extracted",
+      "image_status": "success",
+      "image_size": 29519,
+      "generation_command": "mmdc -i docs/markdown_mermaid/test-diagrams_12_diagram.mmd -o docs/markdown_mermaid/test-diagrams_12_diagram.png -w 800 -H 1200 --theme default --backgroundColor white"
+    },
+    {
+      "index": 13,
+      "mermaid_file": "test-diagrams_13_diagram.mmd",
+      "image_file": "test-diagrams_13_diagram.png",
+      "line_count": 14,
+      "status": "extracted",
+      "image_status": "success",
+      "image_size": 27269,
+      "generation_command": "mmdc -i docs/markdown_mermaid/test-diagrams_13_diagram.mmd -o docs/markdown_mermaid/test-diagrams_13_diagram.png -w 800 -H 1200 --theme default --backgroundColor white"
+    },
+    {
+      "index": 14,
+      "mermaid_file": "test-diagrams_14_diagram.mmd",
+      "image_file": "test-diagrams_14_diagram.png",
+      "line_count": 14,
+      "status": "extracted",
+      "image_status": "success",
+      "image_size": 30606,
+      "generation_command": "mmdc -i docs/markdown_mermaid/test-diagrams_14_diagram.mmd -o docs/markdown_mermaid/test-diagrams_14_diagram.png -w 800 -H 1200 --theme default --backgroundColor white"
+    }
+  ],
+  "image_generation_timestamp": "2025-09-10T10:00:37.901958"
+}

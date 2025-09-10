@@ -1,0 +1,16 @@
+sequenceDiagram
+    participant PC as Pandoc Converter
+    participant US as UTF Sanitizer
+    participant FO as File Organizer
+    participant WO as Workflow Orchestrator
+    
+    PC->>PC: Attempt conversion
+    PC->>PC: Detect UTF-8 error
+    PC->>US: Request sanitization
+    US->>US: Analyze file
+    US->>US: Apply replacements
+    US->>US: Validate output
+    US->>PC: Return sanitized file
+    PC->>PC: Retry conversion
+    PC->>WO: Report success/failure
+    WO->>FO: Organize outputs

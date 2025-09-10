@@ -1,0 +1,12 @@
+sequenceDiagram
+    participant Producer as Kafka Producer
+    participant Kafka as Kafka Broker
+    participant Consumer as OTEL Consumer
+    participant Collector as OTEL Collector
+
+    Producer->>Kafka: Message + Trace Context (Headers)
+    Kafka->>Consumer: Message + Headers
+    Consumer->>Consumer: Extract Trace Context
+    Consumer->>Consumer: Create Child Span
+    Consumer->>Collector: OTLP Export (Traces/Metrics/Logs)
+

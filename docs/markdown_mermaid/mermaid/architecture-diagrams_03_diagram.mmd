@@ -1,0 +1,77 @@
+sequenceDiagram
+    participant User
+    participant WO as workflow-orchestrator
+    participant ME as mermaid-extractor
+    participant IG as image-generator
+    participant MR as markdown-rebuilder
+    participant PC as pandoc-converter
+    participant US as utf-sanitizer
+    participant FO as file-organizer
+    participant FS as File System
+
+    %% Initial Setup
+    User->>FS: Place *.md files in docs/markdown/
+    User->>WO: Start conversion workflow
+    
+    %% Phase 1: Directory Setup
+    WO->>FO: Ensure directory structure exists
+    FO->>FS: Create missing directories
+    FO-->>WO: Directories ready
+    
+    %% Phase 2: Mermaid Extraction
+    WO->>ME: Extract mermaid diagrams from source files
+    ME->>FS: Read markdown files from docs/markdown/
+    ME->>FS: Write *.mmd files to docs/markdown_mermaid/mermaid/
+    ME->>FS: Create manifest.json files
+    ME-->>WO: Extraction complete (N diagrams extracted)
+    
+    %% Phase 3: Image Generation
+    WO->>IG: Generate images from *.mmd files
+    IG->>FS: Read *.mmd files
+    IG->>IG: Execute mmdc CLI for each file
+    IG->>FS: Write *.png files to docs/markdown_mermaid/images/
+    IG-->>WO: Image generation complete (N images created)
+    
+    %% Phase 4: Markdown Rebuilding
+    WO->>MR: Replace mermaid blocks with image links
+    MR->>FS: Read original markdown files
+    MR->>FS: Read manifest files for mapping
+    MR->>FS: Write modified markdown to docs/markdown_mermaid/
+    MR-->>WO: Markdown rebuilding complete
+    
+    %% Phase 5: Format Conversion
+    WO->>PC: Convert to PDF and Word formats
+    PC->>FS: Read modified markdown files
+    PC->>PC: Execute pandoc for PDF conversion
+    PC->>PC: Execute pandoc for Word conversion
+    
+    alt UTF Encoding Errors
+        PC-->>WO: UTF encoding errors detected
+        WO->>US: Sanitize problematic files
+        US->>FS: Read problematic markdown
+        US->>FS: Write sanitized *_PDF.md files
+        US-->>WO: Sanitization complete
+        WO->>PC: Retry conversion with sanitized files
+        PC->>FS: Write final outputs
+        PC-->>WO: Conversion complete (with sanitization)
+    else No Errors
+        PC->>FS: Write PDF files to docs/pdf/
+        PC->>FS: Write Word files to docs/word/
+        PC-->>WO: Conversion complete
+    end
+    
+    %% Phase 6: Final Organization
+    WO->>FO: Perform final organization and cleanup
+    FO->>FS: Verify all outputs exist
+    FO->>FS: Clean temporary files
+    FO->>FO: Generate summary statistics
+    FO-->>WO: Organization complete
+    
+    %% Completion
+    WO-->>User: Workflow complete with summary
+    
+    %% Notes
+    Note over WO: Coordinates all agents and handles error recovery
+    Note over ME, IG: Process files in batch for efficiency
+    Note over PC, US: UTF sanitization only occurs on actual errors
+    Note over FO: Maintains file system integrity throughout

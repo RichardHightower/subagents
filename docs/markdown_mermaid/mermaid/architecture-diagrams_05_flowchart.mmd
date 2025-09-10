@@ -1,0 +1,99 @@
+flowchart TD
+    %% Main Process Flow
+    START([Workflow Start])
+    PROCESS[Normal Processing Flow]
+    
+    %% Error Detection Points
+    CHECK_MMDC{Mermaid CLI<br/>Available?}
+    CHECK_PANDOC{Pandoc<br/>Available?}
+    EXTRACT_OK{Extraction<br/>Successful?}
+    GENERATE_OK{Image Generation<br/>Successful?}
+    REBUILD_OK{Markdown Rebuild<br/>Successful?}
+    CONVERT_OK{Format Conversion<br/>Successful?}
+    UTF_ERROR{UTF Encoding<br/>Errors?}
+    
+    %% Error Handlers
+    INSTALL_MMDC[Provide mermaid CLI<br/>installation instructions]
+    INSTALL_PANDOC[Provide Pandoc<br/>installation instructions]
+    RETRY_EXTRACT[Retry extraction with<br/>different parameters]
+    MANUAL_EXTRACT[Log failed extractions<br/>for manual review]
+    RETRY_GENERATE[Retry image generation<br/>with fallback options]
+    SKIP_IMAGES[Continue without<br/>problematic images]
+    REBUILD_ERROR[Report structural<br/>issues in markdown]
+    SANITIZE[utf-sanitizer<br/>Clean problematic characters]
+    RETRY_CONVERT[Retry conversion<br/>with sanitized files]
+    
+    %% Recovery Mechanisms
+    PARTIAL_SUCCESS[Generate partial results<br/>for successful files]
+    ERROR_REPORT[Generate detailed<br/>error report]
+    CLEANUP[file-organizer<br/>Clean temporary files]
+    
+    %% Success Path
+    SUCCESS([Conversion Complete])
+    
+    %% Main Flow with Error Checks
+    START --> CHECK_MMDC
+    CHECK_MMDC -->|No| INSTALL_MMDC
+    CHECK_MMDC -->|Yes| CHECK_PANDOC
+    CHECK_PANDOC -->|No| INSTALL_PANDOC
+    CHECK_PANDOC -->|Yes| PROCESS
+    
+    PROCESS --> EXTRACT_OK
+    EXTRACT_OK -->|No| RETRY_EXTRACT
+    RETRY_EXTRACT -->|Still Fails| MANUAL_EXTRACT
+    RETRY_EXTRACT -->|Success| GENERATE_OK
+    EXTRACT_OK -->|Yes| GENERATE_OK
+    
+    GENERATE_OK -->|No| RETRY_GENERATE
+    RETRY_GENERATE -->|Still Fails| SKIP_IMAGES
+    RETRY_GENERATE -->|Success| REBUILD_OK
+    GENERATE_OK -->|Yes| REBUILD_OK
+    
+    REBUILD_OK -->|No| REBUILD_ERROR
+    REBUILD_OK -->|Yes| CONVERT_OK
+    
+    CONVERT_OK -->|No| UTF_ERROR
+    UTF_ERROR -->|Yes| SANITIZE
+    SANITIZE --> RETRY_CONVERT
+    RETRY_CONVERT -->|Success| SUCCESS
+    RETRY_CONVERT -->|Still Fails| PARTIAL_SUCCESS
+    UTF_ERROR -->|No| PARTIAL_SUCCESS
+    CONVERT_OK -->|Yes| SUCCESS
+    
+    %% Error Termination Paths
+    INSTALL_MMDC --> ERROR_REPORT
+    INSTALL_PANDOC --> ERROR_REPORT
+    MANUAL_EXTRACT --> PARTIAL_SUCCESS
+    SKIP_IMAGES --> REBUILD_OK
+    REBUILD_ERROR --> PARTIAL_SUCCESS
+    PARTIAL_SUCCESS --> ERROR_REPORT
+    
+    %% Cleanup
+    SUCCESS --> CLEANUP
+    ERROR_REPORT --> CLEANUP
+    CLEANUP --> END_PROCESS[End]
+    
+    %% Error Recovery Strategies
+    subgraph "Recovery Strategies"
+        RS1[Dependency Validation<br/>• Check tool availability<br/>• Provide installation guidance]
+        RS2[Graceful Degradation<br/>• Skip problematic files<br/>• Generate partial results]
+        RS3[Automatic Retry<br/>• Retry with different parameters<br/>• Use fallback approaches]
+        RS4[Character Sanitization<br/>• Clean UTF encoding issues<br/>• Create ASCII-safe versions]
+        RS5[Comprehensive Reporting<br/>• Document all errors<br/>• Provide actionable guidance]
+    end
+    
+    %% Styling
+    classDef start fill:#4caf50,stroke:#1b5e20,stroke-width:3px,color:#fff
+    classDef process fill:#2196f3,stroke:#0d47a1,stroke-width:2px,color:#fff
+    classDef decision fill:#ff9800,stroke:#e65100,stroke-width:2px,color:#fff
+    classDef error fill:#f44336,stroke:#b71c1c,stroke-width:2px,color:#fff
+    classDef recovery fill:#9c27b0,stroke:#4a148c,stroke-width:2px,color:#fff
+    classDef success fill:#4caf50,stroke:#1b5e20,stroke-width:3px,color:#fff
+    classDef strategy fill:#607d8b,stroke:#263238,stroke-width:1px
+    
+    class START,SUCCESS,END_PROCESS start
+    class PROCESS process
+    class CHECK_MMDC,CHECK_PANDOC,EXTRACT_OK,GENERATE_OK,REBUILD_OK,CONVERT_OK,UTF_ERROR decision
+    class INSTALL_MMDC,INSTALL_PANDOC,MANUAL_EXTRACT,SKIP_IMAGES,REBUILD_ERROR,ERROR_REPORT error
+    class RETRY_EXTRACT,RETRY_GENERATE,SANITIZE,RETRY_CONVERT,PARTIAL_SUCCESS,CLEANUP recovery
+    class RS1,RS2,RS3,RS4,RS5 strategy

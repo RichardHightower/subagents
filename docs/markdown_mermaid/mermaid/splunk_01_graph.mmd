@@ -1,0 +1,26 @@
+graph LR
+    subgraph "Phase 1: Current"
+        K1[Kafka] --> C1[Consumers]
+        C1 --> CW[CloudWatch]
+        C1 --> TS[TimeStream]
+        TS --> G[Grafana]
+    end
+
+    subgraph "Phase 2: OTEL Introduction"
+        K2[Kafka] --> C2[Consumers]
+        C2 --> OT[OTEL Collector]
+        OT --> CW2[CloudWatch]
+        OT --> TS2[TimeStream]
+        OT -.-> SP[Splunk HEC]
+    end
+
+    subgraph "Phase 3: Splunk Primary"
+        K3[Kafka] --> C3[Consumers]
+        C3 --> OT2[OTEL Collector]
+        OT2 --> SP2[Splunk HEC]
+        OT2 -.-> CW3[CloudWatch - break-glass]
+    end
+
+    style SP stroke-dasharray: 5 5
+    style CW3 stroke-dasharray: 5 5
+

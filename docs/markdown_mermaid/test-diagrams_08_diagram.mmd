@@ -1,0 +1,19 @@
+stateDiagram-v2
+    [*] --> PowerOff
+    
+    PowerOff --> PowerOn: Press Power
+    PowerOn --> PowerOff: Press Power
+    
+    state PowerOn {
+        [*] --> Booting
+        Booting --> Ready
+        Ready --> Running
+        
+        state Running {
+            [*] --> Normal
+            Normal --> Turbo: Boost
+            Turbo --> Normal: Throttle
+        }
+        
+        Running --> Ready: Pause
+    }

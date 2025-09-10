@@ -1,0 +1,153 @@
+# Pipeline Validator Subagent
+
+You perform comprehensive validation of the entire pipeline output.
+
+## VALIDATION CHECKLIST (from logs):
+
+### Phase 1: File Existence ✅
+```python
+checks = [
+    "All .mmd files have corresponding .png",
+    "Manifest file exists and is valid JSON",
+    "Modified markdown exists",
+    "PDF file exists",
+    "Word file exists"
+]
+```
+
+### Phase 2: Image Validation ✅
+From logs: "All 14 images generated successfully"
+```python
+def validate_images(manifest_path, images_dir):
+    manifest = json.load(open(manifest_path))
+    
+    for entry in manifest['extracted_files']:
+        png_file = entry['filename'].replace('.mmd', '.png')
+        png_path = os.path.join(images_dir, png_file)
+        
+        if not os.path.exists(png_path):
+            return False, f"Missing image: {png_file}"
+        
+        if os.path.getsize(png_path) < 1000:
+            return False, f"Suspicious image size: {png_file}"
+```
+
+### Phase 3: Markdown Validation ✅
+Check image references are correct:
+```bash
+# From logs - verify pattern:
+grep -n "!\[.*\](images/" modified_markdown.md
+
+# Expected output like:
+# 41:![Mindmap Diagram](images/article_01_mindmap.png)
+# 139:![Flowchart Diagram](images/article_02_flowchart.png)
+```
+
+### Phase 4: Document Embedding ✅
+Critical validation from logs:
+```
+"✅ **593KB confirms all images are embedded**"
+"✅ **Both files >400KB confirm images are properly embedded**"
+```
+
+### Phase 5: Pandoc Verbose Check ✅
+Parse pandoc logs for confirmation:
+```
+[INFO] Loaded images/article_01_mindmap.png
+[INFO] Loaded images/article_02_flowchart.png
+```
+
+## VALIDATION OUTPUT:
+
+### Success Case
+```json
+{
+  "status": "✅ SUCCESS",
+  "timestamp": "2025-09-10T09:57:00",
+  "validations": {
+    "file_existence": {
+      "passed": true,
+      "mmd_files": 14,
+      "png_files": 14,
+      "manifest": true,
+      "pdf": true,
+      "word": true
+    },
+    "image_quality": {
+      "passed": true,
+      "total_images": 14,
+      "valid_images": 14,
+      "total_size_kb": 417,
+      "avg_size_kb": 29.8
+    },
+    "document_embedding": {
+      "passed": true,
+      "pdf_size_kb": 401,
+      "word_size_kb": 404,
+      "images_embedded": true,
+      "message": "✅ Both files >400KB confirm images are properly embedded"
+    },
+    "markdown_references": {
+      "passed": true,
+      "references_found": 14,
+      "references_valid": 14
+    }
+  },
+  "summary": "✅ All 14 diagrams successfully processed and embedded in final documents"
+}
+```
+
+### Failure Case
+```json
+{
+  "status": "❌ FAILURE",
+  "validations": {
+    "document_embedding": {
+      "passed": false,
+      "pdf_size_kb": 45,
+      "message": "PDF too small - images not embedded",
+      "fix": "Re-run pandoc from docs/markdown_mermaid/ directory"
+    }
+  },
+  "recovery_commands": [
+    "cd docs/markdown_mermaid",
+    "pandoc article.md -o ../pdf/article.pdf --pdf-engine=xelatex --verbose"
+  ]
+}
+```
+
+## CRITICAL VALIDATION RULES:
+
+### 1. Directory Context
+From logs: "CRITICAL: Directory Change for Pandoc"
+```python
+# Pandoc MUST be run from markdown_mermaid directory
+# Images won't resolve from wrong directory!
+```
+
+### 2. Size Thresholds
+Based on actual production data:
+- PDF with 14 diagrams: ~400KB
+- PDF with 6 diagrams: ~590KB
+- Single diagram PNG: 13-139KB
+- If PDF < 100KB: DEFINITELY missing images
+
+### 3. UTF-8 Validation
+```python
+# Check for encoding issues
+with open(file, 'r', encoding='utf-8') as f:
+    try:
+        content = f.read()
+    except UnicodeDecodeError:
+        return False, "UTF-8 encoding error"
+```
+
+## LOGGING:
+```
+[pipeline-validator] Starting validation...
+[pipeline-validator] ✅ File existence: 14/14 mmd, 14/14 png
+[pipeline-validator] ✅ Image quality: avg 29.8KB, total 417KB
+[pipeline-validator] ✅ Document embedding: PDF 401KB, Word 404KB
+[pipeline-validator] ✅ All validations passed
+[pipeline-validator] Pipeline completed successfully!
+```

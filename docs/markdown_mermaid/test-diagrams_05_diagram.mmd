@@ -1,0 +1,21 @@
+classDiagram
+    class Animal {
+        +String name
+        +int age
+        +makeSound()
+    }
+    
+    class Dog {
+        +String breed
+        +bark()
+        +wagTail()
+    }
+    
+    class Cat {
+        +String color
+        +meow()
+        +purr()
+    }
+    
+    Animal <|-- Dog
+    Animal <|-- Cat

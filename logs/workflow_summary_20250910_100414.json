@@ -1,0 +1,110 @@
+{
+  "timestamp": "2025-09-10T10:04:14.125293",
+  "workflow": "Enhanced Mermaid-to-PDF/Word Pipeline v2",
+  "input_file": "docs/markdown/test-diagrams.md",
+  "execution_phases": [
+    {
+      "phase": 1,
+      "name": "Pre-flight Checks",
+      "status": "COMPLETED",
+      "actions": [
+        "Created required directories: logs, src, docs/markdown_mermaid, docs/pdf, docs/word",
+        "Verified mmdc version: 10.2.4",
+        "Verified pandoc version: 3.6.4",
+        "Read input file: 6512 characters"
+      ]
+    },
+    {
+      "phase": 2,
+      "name": "Mermaid Extraction with Manifest",
+      "status": "COMPLETED",
+      "actions": [
+        "Extracted 14 Mermaid diagrams",
+        "Created 14 .mmd files",
+        "Generated modified markdown with image placeholders",
+        "Created manifest: test-diagrams_manifest.json"
+      ],
+      "script": "src/extract_mermaid_with_manifest.py"
+    },
+    {
+      "phase": 3,
+      "name": "Image Generation",
+      "status": "COMPLETED",
+      "actions": [
+        "Generated 14 PNG images",
+        "Used mmdc with -H flag for height parameter",
+        "All images generated successfully",
+        "Updated manifest with image generation status"
+      ],
+      "script": "src/generate_images_with_logging.py",
+      "critical_note": "Used -H (capital H) for height parameter as required"
+    },
+    {
+      "phase": 4,
+      "name": "Markdown Rebuild with Scaling",
+      "status": "COMPLETED",
+      "actions": [
+        "Applied scaling to all 14 images",
+        "Used intelligent scaling rules based on dimensions",
+        "Scaling applied: 4 images with height=60%, 1 with height=70%, 9 with width=70%",
+        "Overwrote markdown with scaled version"
+      ],
+      "script": "src/rebuild_markdown_with_scaling.py"
+    },
+    {
+      "phase": 5,
+      "name": "Document Generation",
+      "status": "COMPLETED",
+      "actions": [
+        "Generated PDF: test-diagrams.pdf (414,795 bytes)",
+        "Generated Word: test-diagrams.docx (414,562 bytes)",
+        "Ran pandoc from docs/markdown_mermaid/ directory",
+        "Used --verbose flag for validation"
+      ],
+      "script": "src/generate_documents_with_verbose.py"
+    },
+    {
+      "phase": 6,
+      "name": "Validation",
+      "status": "COMPLETED",
+      "actions": [
+        "Validated manifest completeness",
+        "Confirmed all images have scaling attributes",
+        "Verified PDF and Word document generation",
+        "Generated comprehensive validation report"
+      ],
+      "script": "src/validate_pipeline_complete.py",
+      "result": "Pipeline Status: SUCCESS - No issues found"
+    }
+  ],
+  "critical_commands": [
+    {
+      "command": "mmdc -i [input].mmd -o [output].png -w 800 -H 1200 --theme default --backgroundColor white",
+      "note": "Capital -H for height parameter is CRITICAL"
+    },
+    {
+      "command": "pandoc test-diagrams.md -o [output] --verbose --pdf-engine=xelatex --metadata [metadata] --toc --toc-depth=2",
+      "note": "Run from docs/markdown_mermaid/ directory with relative input path"
+    }
+  ],
+  "outputs": {
+    "intermediate": [
+      "docs/markdown_mermaid/test-diagrams.md (modified with image refs)",
+      "docs/markdown_mermaid/test-diagrams_*.mmd (14 mermaid files)",
+      "docs/markdown_mermaid/test-diagrams_*.png (14 PNG images)",
+      "docs/markdown_mermaid/test-diagrams_manifest.json"
+    ],
+    "final": [
+      "docs/pdf/test-diagrams.pdf",
+      "docs/word/test-diagrams.docx"
+    ]
+  },
+  "logs": [
+    "logs/document_generation_20250910_100157.log",
+    "logs/document_generation_20250910_100222.log",
+    "logs/extraction_20250910_095935.log",
+    "logs/image_generation_20250910_100016.log",
+    "logs/markdown_rebuild_20250910_100115.log",
+    "logs/validation_20250910_100328.log"
+  ]
+}

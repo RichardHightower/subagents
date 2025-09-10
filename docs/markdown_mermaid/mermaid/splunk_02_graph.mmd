@@ -1,0 +1,32 @@
+graph TB
+    subgraph "IWE Stats Events"
+        E1[JobStatus Events]
+        E2[LogEvent Events]
+        E3[Stat Events]
+    end
+
+    subgraph "OTEL Collector Pipeline"
+        R[Kafka Receiver<br/>w/ Avro Deserialization]
+        P[Processors<br/>- Extract metadata<br/>- Map to OTEL format<br/>- Batch events]
+        E[Splunk HEC Exporter]
+    end
+
+    subgraph "Splunk"
+        HEC[HTTP Event Collector<br/>:8088]
+        I1[iwe_logs index]
+        I2[iwe_metrics index]
+        I3[iwe_traces index]
+    end
+
+    E1 --> R
+    E2 --> R
+    E3 --> R
+
+    R --> P
+    P --> E
+    E --> HEC
+
+    HEC --> I1
+    HEC --> I2
+    HEC --> I3
+

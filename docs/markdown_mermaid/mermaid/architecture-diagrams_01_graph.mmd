@@ -1,0 +1,87 @@
+graph TB
+    %% External Dependencies
+    subgraph "External Tools"
+        MMDC[Mermaid CLI<br/>mmdc]
+        PANDOC[Pandoc<br/>Converter]
+        NPM[Node.js/NPM<br/>Package Manager]
+    end
+
+    %% File System Structure
+    subgraph "File System - docs/"
+        subgraph "Input"
+            MD_SRC[docs/markdown/<br/>*.md files]
+        end
+        
+        subgraph "Processing"
+            MM_DIR[docs/markdown_mermaid/mermaid/<br/>*.mmd files]
+            IMG_DIR[docs/markdown_mermaid/images/<br/>*.png files]
+            MD_PROC[docs/markdown_mermaid/<br/>modified *.md files]
+        end
+        
+        subgraph "Output"
+            PDF_DIR[docs/pdf/<br/>*.pdf files]
+            WORD_DIR[docs/word/<br/>*.docx files]
+        end
+    end
+
+    %% Agent Layer
+    subgraph "Agent Layer"
+        WO[workflow-orchestrator<br/>Main Coordinator]
+        
+        subgraph "Processing Agents"
+            ME[mermaid-extractor<br/>Diagram Extraction]
+            IG[image-generator<br/>PNG Generation]
+            MR[markdown-rebuilder<br/>Link Replacement]
+            PC[pandoc-converter<br/>Format Conversion]
+            US[utf-sanitizer<br/>Encoding Cleanup]
+            FO[file-organizer<br/>File Management]
+        end
+    end
+
+    %% Workflow Connections
+    WO --> ME
+    WO --> IG
+    WO --> MR
+    WO --> PC
+    WO --> US
+    WO --> FO
+
+    %% Data Flow
+    MD_SRC --> ME
+    ME --> MM_DIR
+    MM_DIR --> IG
+    IG --> IMG_DIR
+    MD_SRC --> MR
+    IMG_DIR --> MR
+    MR --> MD_PROC
+    MD_PROC --> PC
+    PC --> PDF_DIR
+    PC --> WORD_DIR
+    PC -.->|UTF Errors| US
+    US -.-> PC
+
+    %% External Tool Dependencies
+    IG --> MMDC
+    PC --> PANDOC
+    MMDC --> NPM
+
+    %% File Organization
+    FO --> MD_SRC
+    FO --> MM_DIR
+    FO --> IMG_DIR
+    FO --> MD_PROC
+    FO --> PDF_DIR
+    FO --> WORD_DIR
+
+    %% Styling
+    classDef agent fill:#e1f5fe,stroke:#01579b,stroke-width:2px
+    classDef external fill:#fff3e0,stroke:#ef6c00,stroke-width:2px
+    classDef input fill:#e8f5e8,stroke:#2e7d32,stroke-width:2px
+    classDef output fill:#fce4ec,stroke:#c2185b,stroke-width:2px
+    classDef processing fill:#f3e5f5,stroke:#7b1fa2,stroke-width:2px
+
+    class WO,ME,IG,MR,PC,US,FO agent
+    class MMDC,PANDOC,NPM external
+    class MD_SRC input
+    class PDF_DIR,WORD_DIR output
+    class MM_DIR,IMG_DIR,MD_PROC processing

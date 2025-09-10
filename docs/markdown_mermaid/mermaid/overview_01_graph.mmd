@@ -1,0 +1,14 @@
+graph TB
+    A[workflow-orchestrator<br/>Main Coordinator] --> B[mermaid-extractor<br/>Content Parser]
+    A --> C[image-generator<br/>CLI Interface]
+    A --> D[markdown-rebuilder<br/>Content Restructure]
+    A --> E[pandoc-converter<br/>Document Generation]
+    A --> F[utf-sanitizer<br/>Error Recovery]
+    A --> G[file-organizer<br/>Structure Management]
+    
+    B --> C
+    C --> D
+    D --> E
+    E --> F
+    F --> E
+    G --> A

@@ -1,0 +1,28 @@
+2025-09-10 09:59:35,962 - INFO - ============================================================
+2025-09-10 09:59:35,962 - INFO - PHASE 2: MERMAID EXTRACTION
+2025-09-10 09:59:35,962 - INFO - ============================================================
+2025-09-10 09:59:35,962 - INFO - Processing: docs/markdown/test-diagrams.md
+2025-09-10 09:59:35,962 - INFO - Read 6512 characters from docs/markdown/test-diagrams.md
+2025-09-10 09:59:35,962 - INFO - Extracted 14 diagrams
+2025-09-10 09:59:35,963 - INFO - Saved diagram to docs/markdown_mermaid/test-diagrams_01_diagram.mmd
+2025-09-10 09:59:35,963 - INFO - Saved diagram to docs/markdown_mermaid/test-diagrams_02_diagram.mmd
+2025-09-10 09:59:35,963 - INFO - Saved diagram to docs/markdown_mermaid/test-diagrams_03_diagram.mmd
+2025-09-10 09:59:35,963 - INFO - Saved diagram to docs/markdown_mermaid/test-diagrams_04_diagram.mmd
+2025-09-10 09:59:35,963 - INFO - Saved diagram to docs/markdown_mermaid/test-diagrams_05_diagram.mmd
+2025-09-10 09:59:35,963 - INFO - Saved diagram to docs/markdown_mermaid/test-diagrams_06_diagram.mmd
+2025-09-10 09:59:35,963 - INFO - Saved diagram to docs/markdown_mermaid/test-diagrams_07_diagram.mmd
+2025-09-10 09:59:35,963 - INFO - Saved diagram to docs/markdown_mermaid/test-diagrams_08_diagram.mmd
+2025-09-10 09:59:35,964 - INFO - Saved diagram to docs/markdown_mermaid/test-diagrams_09_diagram.mmd
+2025-09-10 09:59:35,964 - INFO - Saved diagram to docs/markdown_mermaid/test-diagrams_10_diagram.mmd
+2025-09-10 09:59:35,964 - INFO - Saved diagram to docs/markdown_mermaid/test-diagrams_11_diagram.mmd
+2025-09-10 09:59:35,964 - INFO - Saved diagram to docs/markdown_mermaid/test-diagrams_12_diagram.mmd
+2025-09-10 09:59:35,964 - INFO - Saved diagram to docs/markdown_mermaid/test-diagrams_13_diagram.mmd
+2025-09-10 09:59:35,964 - INFO - Saved diagram to docs/markdown_mermaid/test-diagrams_14_diagram.mmd
+2025-09-10 09:59:35,964 - INFO - Saved modified markdown to docs/markdown_mermaid/test-diagrams.md
+2025-09-10 09:59:35,964 - INFO - Created manifest: docs/markdown_mermaid/test-diagrams_manifest.json
+2025-09-10 09:59:35,964 - INFO - ============================================================
+2025-09-10 09:59:35,964 - INFO - EXTRACTION SUMMARY
+2025-09-10 09:59:35,964 - INFO - Total diagrams extracted: 14
+2025-09-10 09:59:35,964 - INFO - Output directory: docs/markdown_mermaid
+2025-09-10 09:59:35,964 - INFO - Manifest file: docs/markdown_mermaid/test-diagrams_manifest.json
+2025-09-10 09:59:35,964 - INFO - ============================================================

@@ -1,0 +1,56 @@
+2025-09-10 10:01:57,124 - INFO - ============================================================
+2025-09-10 10:01:57,124 - INFO - PHASE 5: DOCUMENT GENERATION
+2025-09-10 10:01:57,124 - INFO - ============================================================
+2025-09-10 10:01:57,124 - INFO - Input file: docs/markdown_mermaid/test-diagrams.md
+2025-09-10 10:01:57,124 - INFO - Working directory: docs/markdown_mermaid
+2025-09-10 10:01:57,124 - INFO - ----------------------------------------
+2025-09-10 10:01:57,124 - INFO - Generating PDF...
+2025-09-10 10:01:57,124 - INFO - Executing command from docs/markdown_mermaid:
+2025-09-10 10:01:57,124 - INFO -   pandoc docs/markdown_mermaid/test-diagrams.md -o docs/pdf/test-diagrams.pdf --verbose --pdf-engine=xelatex --metadata title=Test Diagrams - Mermaid Showcase --metadata author=Documentation Pipeline --metadata date=2025-09-10 --toc --toc-depth=2
+2025-09-10 10:01:57,509 - ERROR - ✗ Error generating PDF: pandoc: docs/markdown_mermaid/test-diagrams.md: withBinaryFile: does not exist (No such file or directory)
+HasCallStack backtrace:
+  collectBacktraces, called at libraries/ghc-internal/src/GHC/Internal/Exception.hs:92:13 in ghc-internal:GHC.Internal.Exception
+  toExceptionWithBacktrace, called at libraries/ghc-internal/src/GHC/Internal/IO.hs:260:11 in ghc-internal:GHC.Internal.IO
+  throwIO, called at libraries/ghc-internal/src/GHC/Internal/IO/Exception.hs:315:19 in ghc-internal:GHC.Internal.IO.Exception
+  ioException, called at libraries/ghc-internal/src/GHC/Internal/IO/Exception.hs:319:20 in ghc-internal:GHC.Internal.IO.Exception
+
+
+
+2025-09-10 10:01:57,510 - INFO - ----------------------------------------
+2025-09-10 10:01:57,510 - INFO - Generating Word document...
+2025-09-10 10:01:57,510 - INFO - Executing command from docs/markdown_mermaid:
+2025-09-10 10:01:57,510 - INFO -   pandoc docs/markdown_mermaid/test-diagrams.md -o docs/word/test-diagrams.docx --verbose --metadata title=Test Diagrams - Mermaid Showcase --metadata author=Documentation Pipeline --metadata date=2025-09-10 --toc --toc-depth=2
+2025-09-10 10:01:57,541 - ERROR - ✗ Error generating DOCX: pandoc: docs/markdown_mermaid/test-diagrams.md: withBinaryFile: does not exist (No such file or directory)
+HasCallStack backtrace:
+  collectBacktraces, called at libraries/ghc-internal/src/GHC/Internal/Exception.hs:92:13 in ghc-internal:GHC.Internal.Exception
+  toExceptionWithBacktrace, called at libraries/ghc-internal/src/GHC/Internal/IO.hs:260:11 in ghc-internal:GHC.Internal.IO
+  throwIO, called at libraries/ghc-internal/src/GHC/Internal/IO/Exception.hs:315:19 in ghc-internal:GHC.Internal.IO.Exception
+  ioException, called at libraries/ghc-internal/src/GHC/Internal/IO/Exception.hs:319:20 in ghc-internal:GHC.Internal.IO.Exception
+
+
+
+2025-09-10 10:01:57,541 - INFO - ============================================================
+2025-09-10 10:01:57,541 - INFO - DOCUMENT GENERATION SUMMARY
+2025-09-10 10:01:57,541 - INFO - Total documents generated: 2
+2025-09-10 10:01:57,541 - INFO - Successful: 0
+2025-09-10 10:01:57,541 - INFO - Failed: 2
+2025-09-10 10:01:57,541 - INFO -   ✗ PDF: Failed - pandoc: docs/markdown_mermaid/test-diagrams.md: withBinaryFile: does not exist (No such file or directory)
+HasCallStack backtrace:
+  collectBacktraces, called at libraries/ghc-internal/src/GHC/Internal/Exception.hs:92:13 in ghc-internal:GHC.Internal.Exception
+  toExceptionWithBacktrace, called at libraries/ghc-internal/src/GHC/Internal/IO.hs:260:11 in ghc-internal:GHC.Internal.IO
+  throwIO, called at libraries/ghc-internal/src/GHC/Internal/IO/Exception.hs:315:19 in ghc-internal:GHC.Internal.IO.Exception
+  ioException, called at libraries/ghc-internal/src/GHC/Internal/IO/Exception.hs:319:20 in ghc-internal:GHC.Internal.IO.Exception
+
+
+
+2025-09-10 10:01:57,541 - INFO -   ✗ DOCX: Failed - pandoc: docs/markdown_mermaid/test-diagrams.md: withBinaryFile: does not exist (No such file or directory)
+HasCallStack backtrace:
+  collectBacktraces, called at libraries/ghc-internal/src/GHC/Internal/Exception.hs:92:13 in ghc-internal:GHC.Internal.Exception
+  toExceptionWithBacktrace, called at libraries/ghc-internal/src/GHC/Internal/IO.hs:260:11 in ghc-internal:GHC.Internal.IO
+  throwIO, called at libraries/ghc-internal/src/GHC/Internal/IO/Exception.hs:315:19 in ghc-internal:GHC.Internal.IO.Exception
+  ioException, called at libraries/ghc-internal/src/GHC/Internal/IO/Exception.hs:319:20 in ghc-internal:GHC.Internal.IO.Exception
+
+
+
+2025-09-10 10:01:57,541 - INFO - Log file: logs/document_generation_20250910_100157.log
+2025-09-10 10:01:57,541 - INFO - ============================================================

@@ -1,0 +1,40 @@
+2025-09-10 10:01:15,964 - INFO - ============================================================
+2025-09-10 10:01:15,964 - INFO - PHASE 4: MARKDOWN REBUILD WITH SCALING
+2025-09-10 10:01:15,964 - INFO - ============================================================
+2025-09-10 10:01:15,964 - INFO - Reading: docs/markdown_mermaid/test-diagrams.md
+2025-09-10 10:01:15,964 - INFO - Read 1711 characters
+2025-09-10 10:01:15,986 - INFO - Image: test-diagrams_01_diagram.png - Dimensions: 192x430 - Scaling: {width=70%}
+2025-09-10 10:01:15,986 - INFO - Image: test-diagrams_02_diagram.png - Dimensions: 687x328 - Scaling: {width=70%}
+2025-09-10 10:01:15,987 - INFO - Image: test-diagrams_03_diagram.png - Dimensions: 650x347 - Scaling: {width=70%}
+2025-09-10 10:01:15,988 - INFO - Image: test-diagrams_04_diagram.png - Dimensions: 650x713 - Scaling: {height=60%}
+2025-09-10 10:01:15,988 - INFO - Image: test-diagrams_05_diagram.png - Dimensions: 284x320 - Scaling: {width=70%}
+2025-09-10 10:01:15,989 - INFO - Image: test-diagrams_06_diagram.png - Dimensions: 166x777 - Scaling: {height=60%}
+2025-09-10 10:01:15,989 - INFO - Image: test-diagrams_07_diagram.png - Dimensions: 224x403 - Scaling: {width=70%}
+2025-09-10 10:01:15,989 - INFO - Image: test-diagrams_08_diagram.png - Dimensions: 268x735 - Scaling: {height=60%}
+2025-09-10 10:01:15,990 - INFO - Image: test-diagrams_09_diagram.png - Dimensions: 379x621 - Scaling: {height=70%}
+2025-09-10 10:01:15,990 - INFO - Image: test-diagrams_10_diagram.png - Dimensions: 784x340 - Scaling: {width=70%}
+2025-09-10 10:01:15,990 - INFO - Image: test-diagrams_11_diagram.png - Dimensions: 784x450 - Scaling: {width=70%}
+2025-09-10 10:01:15,990 - INFO - Image: test-diagrams_12_diagram.png - Dimensions: 737x354 - Scaling: {width=70%}
+2025-09-10 10:01:15,991 - INFO - Image: test-diagrams_13_diagram.png - Dimensions: 784x565 - Scaling: {width=70%}
+2025-09-10 10:01:15,991 - INFO - Image: test-diagrams_14_diagram.png - Dimensions: 500x500 - Scaling: {width=70%}
+2025-09-10 10:01:15,991 - INFO - Saved scaled markdown to: docs/markdown_mermaid/test-diagrams.md
+2025-09-10 10:01:15,991 - INFO - ============================================================
+2025-09-10 10:01:15,991 - INFO - SCALING SUMMARY
+2025-09-10 10:01:15,991 - INFO - Total images processed: 14
+2025-09-10 10:01:15,991 - INFO - Scaling applied:
+2025-09-10 10:01:15,991 - INFO -   - test-diagrams_01_diagram.png: {width=70%} (192x430)
+2025-09-10 10:01:15,991 - INFO -   - test-diagrams_02_diagram.png: {width=70%} (687x328)
+2025-09-10 10:01:15,991 - INFO -   - test-diagrams_03_diagram.png: {width=70%} (650x347)
+2025-09-10 10:01:15,991 - INFO -   - test-diagrams_04_diagram.png: {height=60%} (650x713)
+2025-09-10 10:01:15,991 - INFO -   - test-diagrams_05_diagram.png: {width=70%} (284x320)
+2025-09-10 10:01:15,991 - INFO -   - test-diagrams_06_diagram.png: {height=60%} (166x777)
+2025-09-10 10:01:15,991 - INFO -   - test-diagrams_07_diagram.png: {width=70%} (224x403)
+2025-09-10 10:01:15,991 - INFO -   - test-diagrams_08_diagram.png: {height=60%} (268x735)
+2025-09-10 10:01:15,991 - INFO -   - test-diagrams_09_diagram.png: {height=70%} (379x621)
+2025-09-10 10:01:15,991 - INFO -   - test-diagrams_10_diagram.png: {width=70%} (784x340)
+2025-09-10 10:01:15,991 - INFO -   - test-diagrams_11_diagram.png: {width=70%} (784x450)
+2025-09-10 10:01:15,991 - INFO -   - test-diagrams_12_diagram.png: {width=70%} (737x354)
+2025-09-10 10:01:15,991 - INFO -   - test-diagrams_13_diagram.png: {width=70%} (784x565)
+2025-09-10 10:01:15,991 - INFO -   - test-diagrams_14_diagram.png: {width=70%} (500x500)
+2025-09-10 10:01:15,991 - INFO - Output file: docs/markdown_mermaid/test-diagrams.md
+2025-09-10 10:01:15,991 - INFO - ============================================================

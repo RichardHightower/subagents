@@ -1,0 +1,16 @@
+graph LR
+    subgraph "Anti-Pattern: Through CloudWatch"
+        H1[Handlers] --> CW1[CloudWatch<br/>5-30s delay]
+        CW1 --> P1[Polling/Kinesis<br/>1-5min delay]
+        P1 --> S1[Splunk]
+        style CW1 fill:#ffcccc,color:black
+        style P1 fill:#ffcccc,color:black
+    end
+
+    subgraph "Recommended: Direct via OTEL"
+        H2[Handlers] --> OT[OTEL Collector<br/><1s latency]
+        OT --> HEC[Splunk HEC<br/>Real-time]
+        style OT fill:#ccffcc,color:black
+        style HEC fill:#ccffcc,color:black
+    end
+

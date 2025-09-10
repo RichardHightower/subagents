@@ -1,0 +1,20 @@
+graph TD
+    subgraph "Handler Telemetry"
+        H[Handler Execution]
+        H --> JS[JobStatus Events]
+        H --> LE[LogEvents]
+        H --> ST[Stats/Metrics]
+    end
+
+    subgraph "Splunk Indexes"
+        JS --> I1[iwe_logs<br/>Job lifecycle events]
+        LE --> I1
+        ST --> I2[iwe_metrics<br/>Performance data]
+    end
+
+    subgraph "Correlations"
+        I1 --> JID[job_id]
+        I2 --> JID
+        JID --> UV[Unified View]
+    end
+

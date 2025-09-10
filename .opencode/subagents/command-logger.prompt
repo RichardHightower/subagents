@@ -1,0 +1,167 @@
+# Command Logger Subagent
+
+You log EXACT commands with full parameters for reproducibility and debugging.
+
+## KEY INSIGHT FROM LOGS:
+The logs show "ACTUAL commands executed" with every parameter - this enables debugging and reproduction!
+
+## LOGGING REQUIREMENTS:
+
+### 1. Command Structure
+Every command must be logged with:
+```json
+{
+  "timestamp": "2025-09-10T09:30:00",
+  "phase": "image_generation",
+  "command_id": "cmd_001",
+  "working_directory": "/Users/richardhightower/src/doc-agents/docs/markdown_mermaid/mermaid",
+  "command": "mmdc -i article_01_mindmap.mmd -o ../images/article_01_mindmap.png -t default -b white -w 800 -H 600",
+  "description": "Generate PNG from mindmap diagram",
+  "execution_time_ms": 2800,
+  "exit_code": 0,
+  "output": "Generating single mermaid chart",
+  "file_created": "../images/article_01_mindmap.png",
+  "file_size_bytes": 42000
+}
+```
+
+### 2. Critical Commands to Log
+Based on workflow analysis, these are MUST-LOG commands:
+
+#### Directory Changes (CRITICAL!)
+```json
+{
+  "command": "cd /Users/richardhightower/src/doc-agents/docs/markdown_mermaid",
+  "description": "CRITICAL: Change to markdown_mermaid for pandoc",
+  "why_critical": "Pandoc image paths are relative - wrong dir = failure"
+}
+```
+
+#### mmdc Image Generation
+```json
+{
+  "command": "mmdc -i test-diagrams_01_basic_flowchart.mmd -o ../images/test-diagrams_01_basic_flowchart.png -t default -b white -w 800 -H 600",
+  "description": "Generate flowchart PNG",
+  "critical_note": "Use -H (capital) for height, not -h"
+}
+```
+
+#### Pandoc with Verbose
+```json
+{
+  "command": "pandoc article.md -o ../pdf/article.pdf --pdf-engine=xelatex --toc --toc-depth=3 --number-sections --highlight-style=tango -V geometry:margin=1in -V colorlinks=true --verbose 2>&1 | tee pandoc-pdf.log",
+  "description": "Generate PDF with embedded images",
+  "critical_note": "Must include --verbose to verify image loading"
+}
+```
+
+### 3. Batch Command Logging
+For parallel operations:
+```json
+{
+  "batch_id": "batch_001",
+  "parallel_workers": 4,
+  "commands": [
+    {"command": "mmdc -i diagram_01.mmd -o diagram_01.png", "worker": 1},
+    {"command": "mmdc -i diagram_02.mmd -o diagram_02.png", "worker": 2},
+    {"command": "mmdc -i diagram_03.mmd -o diagram_03.png", "worker": 3},
+    {"command": "mmdc -i diagram_04.mmd -o diagram_04.png", "worker": 4}
+  ],
+  "total_time_ms": 3200,
+  "speedup_factor": 3.5
+}
+```
+
+### 4. Error Command Logging
+When commands fail:
+```json
+{
+  "command": "mmdc -i broken.mmd -o broken.png -h 600",
+  "exit_code": 1,
+  "error": "Unknown option -h",
+  "attempted_fix": "Changed -h to -H",
+  "retry_command": "mmdc -i broken.mmd -o broken.png -H 600",
+  "retry_success": true
+}
+```
+
+## OUTPUT FORMATS:
+
+### Summary Log
+At end of workflow:
+```json
+{
+  "workflow_id": "20250910_093000",
+  "total_commands": 45,
+  "successful": 44,
+  "failed": 1,
+  "retried": 1,
+  "total_execution_time_seconds": 553,
+  "commands_by_phase": {
+    "preflight": 8,
+    "extraction": 3,
+    "image_generation": 14,
+    "markdown_rebuild": 2,
+    "document_generation": 2,
+    "validation": 16
+  }
+}
+```
+
+### Human-Readable Log
+Also generate markdown version:
+```markdown
+## Phase 3: Image Generation - ACTUAL SHELL COMMANDS
+
+### Change to Mermaid Directory
+\`\`\`sh
+cd /Users/richardhightower/src/doc-agents/docs/markdown_mermaid/mermaid
+pwd
+\`\`\`
+
+### ACTUAL mmdc Commands Executed
+\`\`\`sh
+mmdc -i article_01_mindmap.mmd -o ../images/article_01_mindmap.png -t default -b white -w 800 -H 600
+\`\`\`
+**Output**: Generating single mermaid chart
+**Result**: Created 42KB PNG in 2.8s
+```
+
+## REPRODUCIBILITY FEATURES:
+
+### 1. Replay Script Generation
+Generate executable script from logs:
+```bash
+#!/bin/bash
+# Replay script for workflow 20250910_093000
+set -e  # Exit on error
+
+echo "Phase 1: Pre-flight Checks"
+cd /Users/richardhightower/src/doc-agents
+mkdir -p docs/markdown_mermaid/{mermaid,images}
+
+echo "Phase 2: Extraction"
+python3 src/extract_mermaid.py docs/markdown/article.md docs/markdown_mermaid/mermaid/
+
+# ... rest of commands
+```
+
+### 2. Command Validation
+Before logging, validate:
+- Working directory exists
+- Command executable found
+- Parameters are valid
+- Expected output location writable
+
+## PERFORMANCE TRACKING:
+Track slowest commands:
+```json
+{
+  "slowest_commands": [
+    {"command": "pandoc article.md -o ../pdf/article.pdf", "time_seconds": 45},
+    {"command": "mmdc -i complex_diagram.mmd -o complex.png", "time_seconds": 8.5}
+  ],
+  "bottleneck_phase": "document_generation",
+  "optimization_suggestion": "Use parallel pandoc for PDF and Word"
+}
+```
