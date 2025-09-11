@@ -1,0 +1,13 @@
+{
+  "source_file": "docs/markdown/article.md",
+  "extraction_timestamp": 1757378571.333435,
+  "total_diagrams": 6,
+  "extracted_files": [
+    "docs/markdown_mermaid/mermaid/article_01_mindmap.mmd",
+    "docs/markdown_mermaid/mermaid/article_02_flowchart.mmd",
+    "docs/markdown_mermaid/mermaid/article_03_diagram.mmd",
+    "docs/markdown_mermaid/mermaid/article_04_mindmap.mmd",
+    "docs/markdown_mermaid/mermaid/article_05_flowchart.mmd",
+    "docs/markdown_mermaid/mermaid/article_06_diagram.mmd"
+  ]
+}

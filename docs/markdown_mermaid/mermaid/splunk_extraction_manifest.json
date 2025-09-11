@@ -1,0 +1,11 @@
+{
+  "source_file": "docs/markdown/splunk.md",
+  "extraction_timestamp": 1757356821.7732244,
+  "extracted_files": [
+    "splunk_01_graph.mmd",
+    "splunk_02_graph.mmd",
+    "splunk_03_graph.mmd",
+    "splunk_04_graph.mmd"
+  ],
+  "total_diagrams": 4
+}

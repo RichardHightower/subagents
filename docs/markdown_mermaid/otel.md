@@ -81,7 +81,7 @@ implementation("org.apache.kafka:kafka-clients:3.9.1")
 
 ### 2.2 Trace Context Propagation Strategy
 
-![Diagram 1](images/otel_01_diagram.png){width=70%}
+![otel_diagram_1](mermaid/otel_01_diagram.png){width=70%}
 
 **Implementation Details**:
 
@@ -189,7 +189,7 @@ service:
 
 There needs to be a consumer for log messages, stats messages and later trace messages. The above flow would be the same, but the consumption of the message type would vary. 
 
-![Diagram 2](images/otel_02_diagram.png){width=70%}
+![otel_diagram_2](mermaid/otel_02_diagram.png){width=70%}
 
 The diagram above illustrates the conceptual class hierarchy for OpenTelemetry consumers. The `OtelBaseConsumer` serves as the abstract base class providing common OpenTelemetry functionality like trace context extraction and span creation (actual code may not have a base class this is just to understand the concepts). Three specialized implementations extend this base class to handle different message types:
 

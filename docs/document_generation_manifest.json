@@ -1,0 +1,12 @@
+{
+  "pdf_generation": {
+    "source": "docs/markdown_mermaid/article.md",
+    "success": true,
+    "error": null
+  },
+  "word_generation": {
+    "source": "docs/markdown_mermaid/article.md",
+    "success": true,
+    "error": null
+  }
+}

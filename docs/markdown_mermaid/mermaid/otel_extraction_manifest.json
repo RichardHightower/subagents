@@ -1,0 +1,9 @@
+{
+  "source_file": "docs/markdown/otel.md",
+  "extraction_timestamp": 1757356552.774413,
+  "extracted_files": [
+    "otel_01_diagram.mmd",
+    "otel_02_diagram.mmd"
+  ],
+  "total_diagrams": 2
+}

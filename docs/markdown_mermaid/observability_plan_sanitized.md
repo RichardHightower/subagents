@@ -211,7 +211,7 @@ Focus areas for IWE application monitoring:
 
 ### 4.4 Visual Timeline
 
-![Diagram 1](images/observability_plan_01_gantt.png){width=70%}
+![observability_plan_diagram_1](mermaid/observability_plan_01_diagram.png){width=70%}
 
 ---
 

@@ -1,0 +1,9 @@
+{
+  "source_file": "docs/markdown/grafana.md",
+  "extraction_timestamp": 1757356235.604686,
+  "extracted_files": [
+    "grafana_01_graph.mmd",
+    "grafana_02_graph.mmd"
+  ],
+  "total_diagrams": 2
+}

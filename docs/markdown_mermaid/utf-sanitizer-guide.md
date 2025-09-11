@@ -76,20 +76,20 @@ The agent recognizes specific Pandoc error patterns:
 
 ```markdown
 Priority 1: Direct ASCII Equivalents
-- Smart quotes -> straight quotes
-- Special dashes -> standard hyphens
+- Smart quotes → straight quotes
+- Special dashes → standard hyphens
 
 Priority 2: Semantic Equivalents
-- Mathematical symbols -> ASCII representations
-- Currency symbols -> ISO codes
+- Mathematical symbols → ASCII representations
+- Currency symbols → ISO codes
 
 Priority 3: Visual Approximations
-- Arrows -> ASCII art arrows
-- Bullets -> asterisks
+- Arrows → ASCII art arrows
+- Bullets → asterisks
 
 Priority 4: Descriptive Replacements
-- Complex symbols -> text descriptions
-- Emojis -> text equivalents
+- Complex symbols → text descriptions
+- Emojis → text equivalents
 ```
 
 ## Common UTF-8 Issues and ASCII Alternatives
@@ -104,18 +104,18 @@ Priority 4: Descriptive Replacements
 | " | U+201D | " | Closing double quote |
 | ' | U+2018 | ' | Opening single quote |
 | ' | U+2019 | ' | Closing single quote/apostrophe |
-| ? | U+201E | " | German opening quote |
-| ? | U+201A | ' | Single low quote |
+| „ | U+201E | " | German opening quote |
+| ‚ | U+201A | ' | Single low quote |
 
 #### Dashes and Hyphens
 
 | UTF-8 Character | Unicode | ASCII Replacement | Usage Context |
 |-----------------|---------|-------------------|---------------|
-| -- | U+2014 | --- | Em dash (long dash) |
-| - | U+2013 | -- | En dash (medium dash) |
-| ? | U+2212 | - | Minus sign |
-| ? | U+2010 | - | Hyphen |
-| ? | U+00AD | | Soft hyphen (remove) |
+| — | U+2014 | --- | Em dash (long dash) |
+| – | U+2013 | -- | En dash (medium dash) |
+| − | U+2212 | - | Minus sign |
+| ‐ | U+2010 | - | Hyphen |
+| ­ | U+00AD | | Soft hyphen (remove) |
 
 ### Mathematical and Scientific Symbols
 
@@ -123,23 +123,23 @@ Priority 4: Descriptive Replacements
 
 | UTF-8 Character | Unicode | ASCII Replacement | Mathematical Meaning |
 |-----------------|---------|-------------------|---------------------|
-| <= | U+2264 | <= | Less than or equal |
-| >= | U+2265 | >= | Greater than or equal |
-| != | U+2260 | != | Not equal |
-| ~= | U+2248 | ~ | Approximately equal |
-| ? | U+2261 | === | Identical to |
-| infinity | U+221E | inf | Infinity |
+| ≤ | U+2264 | <= | Less than or equal |
+| ≥ | U+2265 | >= | Greater than or equal |
+| ≠ | U+2260 | != | Not equal |
+| ≈ | U+2248 | ~ | Approximately equal |
+| ≡ | U+2261 | === | Identical to |
+| ∞ | U+221E | inf | Infinity |
 
 #### Arithmetic Operators
 
 | UTF-8 Character | Unicode | ASCII Replacement | Operation |
 |-----------------|---------|-------------------|-----------|
-| x | U+00D7 | x | Multiplication |
-| / | U+00F7 | / | Division |
-| +/- | U+00B1 | +/- | Plus or minus |
-| SUM | U+2211 | SUM | Summation |
-| PROD | U+220F | PROD | Product |
-| sqrt | U+221A | sqrt() | Square root |
+| × | U+00D7 | x | Multiplication |
+| ÷ | U+00F7 | / | Division |
+| ± | U+00B1 | +/- | Plus or minus |
+| ∑ | U+2211 | SUM | Summation |
+| ∏ | U+220F | PROD | Product |
+| √ | U+221A | sqrt() | Square root |
 
 ### Special Spaces and Formatting
 
@@ -147,12 +147,12 @@ Priority 4: Descriptive Replacements
 
 | UTF-8 Character | Unicode | ASCII Replacement | Description |
 |-----------------|---------|-------------------|-------------|
-| ` ` | U+00A0 | ` ` | Non-breaking space -> regular space |
-| ` ` | U+2009 | ` ` | Thin space -> regular space |
-| ` ` | U+200B | | Zero-width space -> remove |
-| ` ` | U+2003 | ` ` | Em space -> regular space |
-| ` ` | U+2002 | ` ` | En space -> regular space |
-| `?` | U+3000 | ` ` | Ideographic space -> regular space |
+| ` ` | U+00A0 | ` ` | Non-breaking space → regular space |
+| ` ` | U+2009 | ` ` | Thin space → regular space |
+| ` ` | U+200B | | Zero-width space → remove |
+| ` ` | U+2003 | ` ` | Em space → regular space |
+| ` ` | U+2002 | ` ` | En space → regular space |
+| `　` | U+3000 | ` ` | Ideographic space → regular space |
 
 ### Directional Indicators
 
@@ -160,14 +160,14 @@ Priority 4: Descriptive Replacements
 
 | UTF-8 Character | Unicode | ASCII Replacement | Direction |
 |-----------------|---------|-------------------|-----------|
-| -> | U+2192 | -> | Right arrow |
-| <- | U+2190 | <- | Left arrow |
-| ? | U+2191 | ^ | Up arrow |
-| ? | U+2193 | v | Down arrow |
-| <-> | U+2194 | <-> | Left-right arrow |
-| => | U+21D2 | => | Implies |
-| <= | U+21D0 | <= | Is implied by |
-| <=> | U+21D4 | <=> | If and only if |
+| → | U+2192 | -> | Right arrow |
+| ← | U+2190 | <- | Left arrow |
+| ↑ | U+2191 | ^ | Up arrow |
+| ↓ | U+2193 | v | Down arrow |
+| ↔ | U+2194 | <-> | Left-right arrow |
+| ⇒ | U+21D2 | => | Implies |
+| ⇐ | U+21D0 | <= | Is implied by |
+| ⇔ | U+21D4 | <=> | If and only if |
 
 ### Currency and Commercial Symbols
 
@@ -175,25 +175,25 @@ Priority 4: Descriptive Replacements
 
 | UTF-8 Character | Unicode | ASCII Replacement | Currency |
 |-----------------|---------|-------------------|----------|
-| EUR | U+20AC | EUR | Euro |
-| GBP | U+00A3 | GBP | British Pound |
-| JPY | U+00A5 | JPY | Japanese Yen |
+| € | U+20AC | EUR | Euro |
+| £ | U+00A3 | GBP | British Pound |
+| ¥ | U+00A5 | JPY | Japanese Yen |
 | $ | U+0024 | $ | Dollar (already ASCII) |
-| ? | U+00A2 | c | Cent |
-| ? | U+20B9 | INR | Indian Rupee |
-| ? | U+20BD | RUB | Russian Ruble |
+| ¢ | U+00A2 | c | Cent |
+| ₹ | U+20B9 | INR | Indian Rupee |
+| ₽ | U+20BD | RUB | Russian Ruble |
 
 #### Legal and Commercial
 
 | UTF-8 Character | Unicode | ASCII Replacement | Meaning |
 |-----------------|---------|-------------------|---------|
-| (c) | U+00A9 | (c) | Copyright |
-| (R) | U+00AE | (r) | Registered |
-| (TM) | U+2122 | (tm) | Trademark |
-| ? | U+00A7 | Sec. | Section |
-| ? | U+00B6 | P | Paragraph |
-| ? | U+2020 | [*] | Dagger/footnote |
-| ? | U+2021 | [**] | Double dagger |
+| © | U+00A9 | (c) | Copyright |
+| ® | U+00AE | (r) | Registered |
+| ™ | U+2122 | (tm) | Trademark |
+| § | U+00A7 | Sec. | Section |
+| ¶ | U+00B6 | P | Paragraph |
+| † | U+2020 | [*] | Dagger/footnote |
+| ‡ | U+2021 | [**] | Double dagger |
 
 ### Punctuation and Typography
 
@@ -201,12 +201,12 @@ Priority 4: Descriptive Replacements
 
 | UTF-8 Character | Unicode | ASCII Replacement | Usage |
 |-----------------|---------|-------------------|-------|
-| ... | U+2026 | ... | Ellipsis |
-| * | U+2022 | * | Bullet point |
-| ? | U+00B7 | . | Middle dot |
-| deg | U+00B0 | deg | Degree symbol |
-| ? | U+00AB | << | Left guillemet |
-| ? | U+00BB | >> | Right guillemet |
+| … | U+2026 | ... | Ellipsis |
+| • | U+2022 | * | Bullet point |
+| · | U+00B7 | . | Middle dot |
+| ° | U+00B0 | deg | Degree symbol |
+| « | U+00AB | << | Left guillemet |
+| » | U+00BB | >> | Right guillemet |
 
 ## When and How the Agent is Triggered
 
@@ -218,22 +218,22 @@ Priority 4: Descriptive Replacements
    ```bash
    # Error pattern that triggers sanitization
    pandoc: Error producing PDF
-   ! Package inputenc Error: Unicode character (TM) (U+2122)
+   ! Package inputenc Error: Unicode character ™ (U+2122)
    ```
 
 2. **Explicit Request from pandoc-converter**
    ```markdown
-   pandoc-converter -> "UTF-8 error detected" -> utf-sanitizer
+   pandoc-converter → "UTF-8 error detected" → utf-sanitizer
    ```
 
 3. **Workflow Orchestrator Directive**
    ```markdown
-   workflow-orchestrator -> "Sanitize for compatibility" -> utf-sanitizer
+   workflow-orchestrator → "Sanitize for compatibility" → utf-sanitizer
    ```
 
 ### Trigger Workflow
 
-![Diagram 1](images/utf-sanitizer-guide_01_graph.png){height=60%}
+![utf-sanitizer-guide_diagram_1](mermaid/utf-sanitizer-guide_01_graph.png){height=60%}
 
 ### Non-Triggering Scenarios
 
@@ -384,7 +384,7 @@ docs/
 
 #### Error Recovery Flow
 
-![Diagram 2](images/utf-sanitizer-guide_02_diagram.png){height=60%}
+![utf-sanitizer-guide_diagram_2](mermaid/utf-sanitizer-guide_02_diagram.png){height=60%}
 
 #### Coordination with Other Agents
 
@@ -441,7 +441,7 @@ Level 3: Strict ASCII
       "breakdown": [
         {"char": """, "unicode": "U+201C", "replacement": "\"", "count": 8},
         {"char": """, "unicode": "U+201D", "replacement": "\"", "count": 8},
-        {"char": "--", "unicode": "U+2014", "replacement": "---", "count": 3}
+        {"char": "—", "unicode": "U+2014", "replacement": "---", "count": 3}
       ]
     },
     "validation": {
@@ -504,13 +504,13 @@ DON'T:
 
 ```markdown
 Good Replacement:
-"Hello" -> "Hello"  (preserves quote meaning)
+"Hello" → "Hello"  (preserves quote meaning)
 
 Poor Replacement:
-"Hello" -> Hello    (loses quote indication)
+"Hello" → Hello    (loses quote indication)
 
 Better Alternative:
-"Hello" -> "Hello"  (maintains quotation)
+"Hello" → "Hello"  (maintains quotation)
 ```
 
 ### Performance Optimization
@@ -524,9 +524,11 @@ def fast_sanitize(content):
     translation_table = str.maketrans({
         '"': '"',
         '"': '"',
-        '''''''''--': '---',
-        '-': '--',
-        '...': '...',
+        ''': "'",
+        ''': "'",
+        '—': '---',
+        '–': '--',
+        '…': '...',
         # ... more mappings
     })
     
@@ -632,8 +634,8 @@ replacements:
     U+201C: '"'    # Custom quote style
     U+2014: ' -- ' # Spaced em dash
   mathematical:
-    U+2248: '~='    # Keep approximation symbol
-    U+221E: 'infinity'    # Keep infinity symbol
+    U+2248: '≈'    # Keep approximation symbol
+    U+221E: '∞'    # Keep infinity symbol
   preserve:
     - U+03B1       # Keep Greek alpha
     - U+03B2       # Keep Greek beta

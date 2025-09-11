@@ -1,6 +1,6 @@
 {
-  "total_files": 11,
-  "files_changed": 9,
+  "total_files": 33,
+  "files_changed": 25,
   "results": [
     {
       "file": "HOW_TO_USE_AGENTS.md",
@@ -11,49 +11,115 @@
       ]
     },
     {
+      "file": "HOW_TO_USE_AGENTS_sanitized.md",
+      "output": "HOW_TO_USE_AGENTS_sanitized_sanitized.md",
+      "changes_count": 1,
+      "changes": [
+        "Replaced 18 instances of '\"' with '\"'"
+      ]
+    },
+    {
+      "file": "HOW_TO_USE_AGENTS_sanitized_sanitized.md",
+      "output": "HOW_TO_USE_AGENTS_sanitized_sanitized_sanitized.md",
+      "changes_count": 1,
+      "changes": [
+        "Replaced 18 instances of '\"' with '\"'"
+      ]
+    },
+    {
       "file": "OPENCODE_MIGRATION.md",
       "output": "OPENCODE_MIGRATION_sanitized.md",
-      "changes_count": 3,
+      "changes_count": 1,
       "changes": [
-        "Replaced 24 instances of '\"' with '\"'",
-        "Sanitized line: - \u2705 Read, Write, Bash, Glob, Task (available)...",
-        "Sanitized line: - \u26a0\ufe0f Verify any custom tools are supported..."
+        "Replaced 24 instances of '\"' with '\"'"
+      ]
+    },
+    {
+      "file": "OPENCODE_MIGRATION_sanitized.md",
+      "output": "OPENCODE_MIGRATION_sanitized_sanitized.md",
+      "changes_count": 1,
+      "changes": [
+        "Replaced 24 instances of '\"' with '\"'"
+      ]
+    },
+    {
+      "file": "OPENCODE_MIGRATION_sanitized_sanitized.md",
+      "output": "OPENCODE_MIGRATION_sanitized_sanitized_sanitized.md",
+      "changes_count": 1,
+      "changes": [
+        "Replaced 24 instances of '\"' with '\"'"
       ]
     },
     {
       "file": "architecture-diagrams.md",
       "output": "architecture-diagrams_sanitized.md",
-      "changes_count": 2,
+      "changes_count": 1,
       "changes": [
-        "Replaced 18 instances of '\"' with '\"'",
-        "Replaced 38 instances of '\u2022' with '*'"
+        "Replaced 18 instances of '\"' with '\"'"
+      ]
+    },
+    {
+      "file": "architecture-diagrams_sanitized.md",
+      "output": "architecture-diagrams_sanitized_sanitized.md",
+      "changes_count": 1,
+      "changes": [
+        "Replaced 18 instances of '\"' with '\"'"
+      ]
+    },
+    {
+      "file": "architecture-diagrams_sanitized_sanitized.md",
+      "output": "architecture-diagrams_sanitized_sanitized_sanitized.md",
+      "changes_count": 1,
+      "changes": [
+        "Replaced 18 instances of '\"' with '\"'"
       ]
     },
     {
       "file": "article.md",
       "output": "article_sanitized.md",
-      "changes_count": 17,
+      "changes_count": 1,
       "changes": [
-        "Replaced 60 instances of '\"' with '\"'",
-        "Replaced 2 instances of '\u2013' with '-'",
-        "Replaced 2 instances of '\u2014' with '--'",
-        "Replaced 2 instances of '\u2026' with '...'",
-        "Replaced 20 instances of '\u2192' with '->'",
-        "Sanitized line: Let\u2019s use Claude Code sub-agents to create a docum...",
-        "Sanitized line: Let\u2019s use Claude Code sub-agents to create a docum...",
-        "Sanitized line: This class diagram visualizes the seven Claude Cod...",
-        "Sanitized line: When I began writing this article, I took a trip t...",
-        "Sanitized line: This class diagram visualizes the seven Claude Cod..."
+        "Replaced 60 instances of '\"' with '\"'"
+      ]
+    },
+    {
+      "file": "article_sanitized.md",
+      "output": "article_sanitized_sanitized.md",
+      "changes_count": 1,
+      "changes": [
+        "Replaced 60 instances of '\"' with '\"'"
+      ]
+    },
+    {
+      "file": "article_sanitized_sanitized.md",
+      "output": "article_sanitized_sanitized_sanitized.md",
+      "changes_count": 1,
+      "changes": [
+        "Replaced 60 instances of '\"' with '\"'"
       ]
     },
     {
       "file": "grafana.md",
       "output": "grafana_sanitized.md",
-      "changes_count": 3,
+      "changes_count": 1,
       "changes": [
-        "Replaced 788 instances of '\"' with '\"'",
-        "Replaced 3 instances of '\u2192' with '->'",
-        "Replaced 1 instances of '\u2264' with '<='"
+        "Replaced 788 instances of '\"' with '\"'"
+      ]
+    },
+    {
+      "file": "grafana_sanitized.md",
+      "output": "grafana_sanitized_sanitized.md",
+      "changes_count": 1,
+      "changes": [
+        "Replaced 788 instances of '\"' with '\"'"
+      ]
+    },
+    {
+      "file": "grafana_sanitized_sanitized.md",
+      "output": "grafana_sanitized_sanitized_sanitized.md",
+      "changes_count": 1,
+      "changes": [
+        "Replaced 788 instances of '\"' with '\"'"
       ]
     },
     {
@@ -74,6 +140,18 @@
       ]
     },
     {
+      "file": "observability_plan_sanitized.md",
+      "output": "observability_plan_sanitized_sanitized.md",
+      "changes_count": 0,
+      "changes": []
+    },
+    {
+      "file": "observability_plan_sanitized_sanitized.md",
+      "output": "observability_plan_sanitized_sanitized_sanitized.md",
+      "changes_count": 0,
+      "changes": []
+    },
+    {
       "file": "otel.md",
       "output": "otel_sanitized.md",
       "changes_count": 3,
@@ -84,8 +162,36 @@
       ]
     },
     {
+      "file": "otel_sanitized.md",
+      "output": "otel_sanitized_sanitized.md",
+      "changes_count": 1,
+      "changes": [
+        "Replaced 402 instances of '\"' with '\"'"
+      ]
+    },
+    {
+      "file": "otel_sanitized_sanitized.md",
+      "output": "otel_sanitized_sanitized_sanitized.md",
+      "changes_count": 1,
+      "changes": [
+        "Replaced 402 instances of '\"' with '\"'"
+      ]
+    },
+    {
       "file": "overview.md",
       "output": "overview_sanitized.md",
+      "changes_count": 0,
+      "changes": []
+    },
+    {
+      "file": "overview_sanitized.md",
+      "output": "overview_sanitized_sanitized.md",
+      "changes_count": 0,
+      "changes": []
+    },
+    {
+      "file": "overview_sanitized_sanitized.md",
+      "output": "overview_sanitized_sanitized_sanitized.md",
       "changes_count": 0,
       "changes": []
     },
@@ -98,26 +204,61 @@
       ]
     },
     {
+      "file": "splunk_sanitized.md",
+      "output": "splunk_sanitized_sanitized.md",
+      "changes_count": 1,
+      "changes": [
+        "Replaced 204 instances of '\"' with '\"'"
+      ]
+    },
+    {
+      "file": "splunk_sanitized_sanitized.md",
+      "output": "splunk_sanitized_sanitized_sanitized.md",
+      "changes_count": 1,
+      "changes": [
+        "Replaced 204 instances of '\"' with '\"'"
+      ]
+    },
+    {
       "file": "test-diagrams.md",
       "output": "test-diagrams_sanitized.md",
       "changes_count": 0,
       "changes": []
     },
     {
+      "file": "test-diagrams_sanitized.md",
+      "output": "test-diagrams_sanitized_sanitized.md",
+      "changes_count": 0,
+      "changes": []
+    },
+    {
+      "file": "test-diagrams_sanitized_sanitized.md",
+      "output": "test-diagrams_sanitized_sanitized_sanitized.md",
+      "changes_count": 0,
+      "changes": []
+    },
+    {
       "file": "utf-sanitizer-guide.md",
       "output": "utf-sanitizer-guide_sanitized.md",
-      "changes_count": 49,
+      "changes_count": 1,
       "changes": [
-        "Replaced 2 instances of ': \"'\",\n        ' with '''",
-        "Replaced 160 instances of '\"' with '\"'",
-        "Replaced 2 instances of '\u2013' with '-'",
-        "Replaced 3 instances of '\u2014' with '--'",
-        "Replaced 2 instances of '\u2026' with '...'",
-        "Replaced 1 instances of '\u2022' with '*'",
-        "Replaced 1 instances of '\u00d7' with 'x'",
-        "Replaced 22 instances of '\u2192' with '->'",
-        "Replaced 1 instances of '\u2190' with '<-'",
-        "Replaced 1 instances of '\u2194' with '<->'"
+        "Replaced 160 instances of '\"' with '\"'"
+      ]
+    },
+    {
+      "file": "utf-sanitizer-guide_sanitized.md",
+      "output": "utf-sanitizer-guide_sanitized_sanitized.md",
+      "changes_count": 1,
+      "changes": [
+        "Replaced 160 instances of '\"' with '\"'"
+      ]
+    },
+    {
+      "file": "utf-sanitizer-guide_sanitized_sanitized.md",
+      "output": "utf-sanitizer-guide_sanitized_sanitized_sanitized.md",
+      "changes_count": 1,
+      "changes": [
+        "Replaced 160 instances of '\"' with '\"'"
       ]
     }
   ]

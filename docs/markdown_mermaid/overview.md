@@ -8,7 +8,7 @@ The Doc-Agents system is a sophisticated documentation processing pipeline that 
 
 The system consists of 7 specialized agents working in coordination to transform documentation:
 
-![Diagram 1](images/overview_01_graph.png){width=70%}
+![overview_diagram_1](mermaid/overview_01_graph.png){width=70%}
 
 ## Complete Documentation Guides
 

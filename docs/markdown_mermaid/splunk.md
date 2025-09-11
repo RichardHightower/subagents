@@ -50,7 +50,7 @@ IWE Stats Collector consists of:
 
 ### Migration Phases
 
-![Diagram 1](images/splunk_01_graph.png){height=60%}
+![splunk_diagram_1](mermaid/splunk_01_graph.png){height=60%}
 
 In Phase 2, we will gradually replace consumers that connect directly to TimeStream, CloudWatch Logs, and CloudWatch Metrics with OTEL. The OTEL collector will then write to TimeStream and CloudWatch. When we need to switch to Splunk, we'll simply reconfigure the OTEL output to point to Splunk HEC.
 
@@ -67,7 +67,7 @@ OTEL will be introduced at the consumer level, not in the client libraries:
 
 ### OTEL to Splunk HEC Data Flow
 
-![Diagram 2](images/splunk_02_graph.png){height=60%}
+![splunk_diagram_2](mermaid/splunk_02_graph.png){height=60%}
 
 ### Key OTEL Components
 
@@ -210,7 +210,7 @@ Each handler execution generates telemetry data including job status transitions
 
 ### Data Model
 
-![Diagram 3](images/splunk_03_graph.png){width=70%}
+![splunk_diagram_3](mermaid/splunk_03_graph.png){width=70%}
 
 ### Using Existing IWE Fields for Handler Monitoring
 
@@ -481,7 +481,7 @@ IWE has invested in building a high-performance telemetry pipeline that delivers
 
 ### Direct OTEL to Splunk HEC Benefits
 
-![Diagram 4](images/splunk_04_graph.png){height=60%}
+![splunk_diagram_4](mermaid/splunk_04_graph.png){height=60%}
 
 ### Why OTEL Instead of Direct Splunk HEC Integration
 

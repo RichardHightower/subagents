@@ -1,202 +1,138 @@
 #!/usr/bin/env python3
 """
-Extract Mermaid diagrams from markdown files.
-Phase 1 of the enhanced Mermaid-to-PDF/Word pipeline.
+Mermaid Diagram Extractor
+Extracts mermaid code blocks from markdown files and saves them as .mmd files
 """
 
-import os
 import re
+import os
 import json
-import logging
 from pathlib import Path
 from typing import List, Dict, Tuple
 
-# Configure logging
-logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
-logger = logging.getLogger(__name__)
-
-
-def extract_mermaid_diagrams(file_path: Path) -> List[Tuple[str, int, int]]:
+def extract_mermaid_diagrams(markdown_file: Path) -> List[Dict]:
     """
-    Extract mermaid code blocks from a markdown file.
+    Extract all mermaid code blocks from a markdown file.
     
     Args:
-        file_path: Path to the markdown file
+        markdown_file: Path to markdown file
         
     Returns:
-        List of tuples (diagram_content, start_line, end_line)
+        List of dictionaries containing diagram content and metadata
     """
+    with open(markdown_file, 'r', encoding='utf-8') as f:
+        content = f.read()
+    
+    # Pattern to match mermaid code blocks
+    pattern = r'```mermaid\n(.*?)\n```'
+    matches = re.findall(pattern, content, re.DOTALL)
+    
     diagrams = []
-    
-    try:
-        with open(file_path, 'r', encoding='utf-8') as f:
-            lines = f.readlines()
+    for idx, diagram_content in enumerate(matches, 1):
+        # Try to identify diagram type from content
+        diagram_type = 'diagram'
+        if 'flowchart' in diagram_content.lower():
+            diagram_type = 'flowchart'
+        elif 'mindmap' in diagram_content.lower():
+            diagram_type = 'mindmap'
+        elif 'classDiagram' in diagram_content.lower():
+            diagram_type = 'class'
+        elif 'sequenceDiagram' in diagram_content.lower():
+            diagram_type = 'sequence'
+        elif 'graph' in diagram_content.lower():
+            diagram_type = 'graph'
         
-        in_mermaid = False
-        start_line = 0
-        current_diagram = []
-        
-        for i, line in enumerate(lines, 1):
-            if line.strip().startswith('```mermaid'):
-                in_mermaid = True
-                start_line = i
-                current_diagram = []
-            elif in_mermaid and line.strip() == '```':
-                in_mermaid = False
-                diagram_content = ''.join(current_diagram)
-                if diagram_content.strip():
-                    diagrams.append((diagram_content, start_line, i))
-            elif in_mermaid:
-                current_diagram.append(line)
-    
-    except Exception as e:
-        logger.error(f"Error reading {file_path}: {e}")
+        diagrams.append({
+            'content': diagram_content,
+            'type': diagram_type,
+            'index': idx,
+            'source_file': markdown_file.name
+        })
     
     return diagrams
 
-
-def generate_diagram_filename(base_name: str, index: int, content: str) -> str:
+def save_mermaid_files(diagrams: List[Dict], output_dir: Path) -> List[Path]:
     """
-    Generate a descriptive filename for a mermaid diagram.
+    Save extracted diagrams as .mmd files.
     
     Args:
-        base_name: Base name from the source markdown file
-        index: Diagram index (1-based)
-        content: Diagram content for type detection
+        diagrams: List of diagram dictionaries
+        output_dir: Directory to save .mmd files
         
     Returns:
-        Generated filename
+        List of paths to saved .mmd files
     """
-    # Detect diagram type
-    diagram_type = "diagram"
-    if 'graph' in content[:100].lower():
-        diagram_type = "graph"
-    elif 'flowchart' in content[:100].lower():
-        diagram_type = "flowchart"
-    elif 'sequenceDiagram' in content[:100].lower():
-        diagram_type = "sequence"
-    elif 'classDiagram' in content[:100].lower():
-        diagram_type = "class"
-    elif 'stateDiagram' in content[:100].lower():
-        diagram_type = "state"
-    elif 'gantt' in content[:100].lower():
-        diagram_type = "gantt"
-    elif 'pie' in content[:100].lower():
-        diagram_type = "pie"
+    saved_files = []
     
-    return f"{base_name}_{index:02d}_{diagram_type}.mmd"
+    for diagram in diagrams:
+        # Create filename
+        source_name = Path(diagram['source_file']).stem
+        filename = f"{source_name}_{diagram['index']:02d}_{diagram['type']}.mmd"
+        filepath = output_dir / filename
+        
+        # Save diagram content
+        with open(filepath, 'w', encoding='utf-8') as f:
+            f.write(diagram['content'])
+        
+        saved_files.append(filepath)
+        print(f"Extracted: {filename}")
+    
+    return saved_files
 
-
-def process_markdown_file(file_path: Path, output_dir: Path) -> Dict:
+def create_extraction_manifest(source_file: Path, extracted_files: List[Path], manifest_dir: Path):
     """
-    Process a single markdown file and extract its mermaid diagrams.
+    Create a manifest file documenting the extraction.
     
     Args:
-        file_path: Path to the markdown file
-        output_dir: Directory to save extracted diagrams
-        
-    Returns:
-        Metadata about extracted diagrams
+        source_file: Original markdown file
+        extracted_files: List of extracted .mmd files
+        manifest_dir: Directory to save manifest
     """
-    logger.info(f"Processing: {file_path}")
-    
-    # Extract diagrams
-    diagrams = extract_mermaid_diagrams(file_path)
-    
-    if not diagrams:
-        logger.info(f"No mermaid diagrams found in {file_path}")
-        return {
-            "source_file": str(file_path),
-            "diagram_count": 0,
-            "diagrams": []
-        }
-    
-    # Create output directory
-    mermaid_dir = output_dir / "mermaid"
-    mermaid_dir.mkdir(parents=True, exist_ok=True)
-    
-    # Process each diagram
-    base_name = file_path.stem
-    diagram_metadata = []
-    
-    for i, (content, start_line, end_line) in enumerate(diagrams, 1):
-        # Generate filename
-        filename = generate_diagram_filename(base_name, i, content)
-        output_path = mermaid_dir / filename
-        
-        # Save diagram
-        try:
-            with open(output_path, 'w', encoding='utf-8') as f:
-                f.write(content)
-            
-            logger.info(f"  Extracted diagram {i}: {filename}")
-            
-            diagram_metadata.append({
-                "filename": filename,
-                "start_line": start_line,
-                "end_line": end_line,
-                "lines": len(content.splitlines())
-            })
-        
-        except Exception as e:
-            logger.error(f"  Error saving diagram {i}: {e}")
-    
-    return {
-        "source_file": str(file_path),
-        "diagram_count": len(diagram_metadata),
-        "diagrams": diagram_metadata
+    manifest = {
+        'source_file': str(source_file),
+        'extraction_timestamp': os.path.getmtime(source_file),
+        'total_diagrams': len(extracted_files),
+        'extracted_files': [str(f) for f in extracted_files]
     }
-
+    
+    manifest_file = manifest_dir / f"{source_file.stem}_extraction_manifest.json"
+    with open(manifest_file, 'w', encoding='utf-8') as f:
+        json.dump(manifest, f, indent=2)
+    
+    print(f"Created manifest: {manifest_file.name}")
 
 def main():
     """Main extraction function."""
     # Setup paths
-    base_dir = Path("/Users/richardhightower/src/doc-agents")
-    input_dir = base_dir / "docs" / "markdown"
-    output_dir = base_dir / "docs" / "markdown_mermaid"
+    markdown_dir = Path('docs/markdown')
+    mermaid_dir = Path('docs/markdown_mermaid/mermaid')
     
-    # Create output directory
-    output_dir.mkdir(parents=True, exist_ok=True)
+    # Ensure output directory exists
+    mermaid_dir.mkdir(parents=True, exist_ok=True)
     
-    # Process all markdown files
-    markdown_files = list(input_dir.glob("*.md"))
+    # Process the article
+    markdown_file = markdown_dir / 'article.md'
     
-    if not markdown_files:
-        logger.warning(f"No markdown files found in {input_dir}")
+    if not markdown_file.exists():
+        print(f"Error: {markdown_file} not found")
         return
     
-    logger.info(f"Found {len(markdown_files)} markdown files to process")
+    print(f"Processing: {markdown_file}")
     
-    # Process each file and collect metadata
-    all_metadata = {}
-    total_diagrams = 0
+    # Extract diagrams
+    diagrams = extract_mermaid_diagrams(markdown_file)
+    print(f"Found {len(diagrams)} mermaid diagrams")
     
-    for md_file in markdown_files:
-        metadata = process_markdown_file(md_file, output_dir)
-        all_metadata[md_file.name] = metadata
-        total_diagrams += metadata["diagram_count"]
-    
-    # Save manifest
-    manifest_path = output_dir / "extraction_manifest.json"
-    try:
-        with open(manifest_path, 'w', encoding='utf-8') as f:
-            json.dump({
-                "total_files": len(markdown_files),
-                "total_diagrams": total_diagrams,
-                "files": all_metadata
-            }, f, indent=2)
+    if diagrams:
+        # Save diagrams
+        saved_files = save_mermaid_files(diagrams, mermaid_dir)
         
-        logger.info(f"Saved extraction manifest to {manifest_path}")
-    
-    except Exception as e:
-        logger.error(f"Error saving manifest: {e}")
-    
-    # Summary
-    logger.info(f"\nExtraction complete:")
-    logger.info(f"  Files processed: {len(markdown_files)}")
-    logger.info(f"  Total diagrams extracted: {total_diagrams}")
-    logger.info(f"  Output directory: {output_dir}")
-
+        # Create manifest
+        create_extraction_manifest(markdown_file, saved_files, mermaid_dir)
+        
+        print(f"\nExtraction complete: {len(saved_files)} diagrams saved to {mermaid_dir}")
+    else:
+        print("No mermaid diagrams found")
 
 if __name__ == "__main__":
     main()

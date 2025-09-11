@@ -446,7 +446,7 @@ The Grafana implementation serves as a learning platform where we can:
 
 Our Grafana deployment uses AWS Fargate for a cost-effective, serverless container deployment optimized for low traffic:
 
-![Diagram 1](images/grafana_01_graph.png){height=70%}
+![grafana_diagram_1](mermaid/grafana_01_graph.png){height=70%}
 
 ### 3.3 Grafana Deployment Configuration
 
@@ -668,7 +668,7 @@ Our dashboard design follows a hierarchical approach, providing different levels
 
 The Job Performance Dashboard provides comprehensive visibility into data processing pipeline efficiency:
 
-![Diagram 2](images/grafana_02_graph.png){height=60%}
+![grafana_diagram_2](mermaid/grafana_02_graph.png){height=60%}
 
 ---
 

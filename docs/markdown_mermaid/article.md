@@ -38,7 +38,7 @@ As is often the case, I was contemplating how far I could take a Claude subagent
 
 Before we dive into the individual agents, let's visualize how this entire system works together. Think of it as a symphony where each musician plays their part in perfect coordination.
 
-![Diagram 1](images/article_01_diagram.png){width=70%}
+![Mindmap diagram 1](images/article_01_mindmap.png){width=70%}
 
 Claude Code Agent Pipeline system
 
@@ -136,7 +136,7 @@ Claude Code subagents represent a paradigm shift: from "code that calls AI" to "
 
 Here's how these agents collaborate to transform your markdown into professional documents:
 
-![Diagram 2](images/article_02_flowchart.png){height=60%}
+![Flowchart diagram 2](images/article_02_flowchart.png){height=60%}
 
 **Step-by-Step Explanation:**
 
@@ -229,7 +229,7 @@ Most importantly, the orchestrator never touches the actual work. It's purely a 
 
 I've created many Claude Code agents before this one with varying degrees of success. Often, they were difficult to invoke properly, and sometimes the agents wouldn't trigger when intended. However, adding the orchestrator agent on top of the other agents (all mentioned in the workflow sequence) has proven to be an excellent pattern. It's made the difference between things working somewhat inconsistently and things working reliably with minimal input from me.
 
-![Diagram 3](images/article_03_diagram.png){height=60%}
+![Diagram diagram 3](images/article_03_diagram.png){height=60%}
 
 This class diagram visualizes the seven Claude Code subagents as a cohesive system. Each "class" represents an agent with its core responsibility and key functions. The solid arrows show direct delegation relationships from the orchestrator, while dotted arrows indicate dependencies between agents. This structure illustrates how the workflow orchestrator oversees the entire process, while specialized agents handle specific tasks within the documentation pipeline. The ?methods? are the responsibilities and actions taken by the agent. 
 
@@ -813,7 +813,7 @@ As is often the case, I was contemplating how far I could take a Claude subagent
 
 Before we dive into the individual agents, let's visualize how this entire system works together. Think of it as a symphony where each musician plays their part in perfect coordination.
 
-![Diagram 4](images/article_04_diagram.png){width=70%}
+![Mindmap diagram 4](images/article_04_mindmap.png){width=70%}
 
 Claude Code Agent Pipeline system
 
@@ -911,7 +911,7 @@ Claude Code subagents represent a paradigm shift: from "code that calls AI" to "
 
 Here's how these agents collaborate to transform your markdown into professional documents:
 
-![Diagram 5](images/article_05_flowchart.png){height=60%}
+![Flowchart diagram 5](images/article_05_flowchart.png){height=60%}
 
 **Step-by-Step Explanation:**
 
@@ -1004,7 +1004,7 @@ Most importantly, the orchestrator never touches the actual work. It's purely a 
 
 I've created many Claude Code agents before this one with varying degrees of success. Often, they were difficult to invoke properly, and sometimes the agents wouldn't trigger when intended. However, adding the orchestrator agent on top of the other agents (all mentioned in the workflow sequence) has proven to be an excellent pattern. It's made the difference between things working somewhat inconsistently and things working reliably with minimal input from me.
 
-![Diagram 6](images/article_06_diagram.png){height=60%}
+![Diagram diagram 6](images/article_06_diagram.png){height=60%}
 
 This class diagram visualizes the seven Claude Code subagents as a cohesive system. Each "class" represents an agent with its core responsibility and key functions. The solid arrows show direct delegation relationships from the orchestrator, while dotted arrows indicate dependencies between agents. This structure illustrates how the workflow orchestrator oversees the entire process, while specialized agents handle specific tasks within the documentation pipeline. The ?methods? are the responsibilities and actions taken by the agent. 
 
